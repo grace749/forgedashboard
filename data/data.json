@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:00:57.157744+00:00",
+  "generated_at": "2026-11-29T15:00:56.736253+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,8 +7,8 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-11-29",
-    "event_count": 8,
-    "urgent_count": 2,
+    "event_count": 9,
+    "urgent_count": 4,
     "enquiry_count": 1,
     "calendar": [
       {
@@ -33,6 +33,19 @@
         "source": "teamup"
       },
       {
+        "title": "Jordan filming",
+        "time": "11:30am",
+        "start_raw": "2026-11-30T11:30:00Z",
+        "day": "Tomorrow",
+        "attendees": [
+          "jojo@theforge.pt",
+          "eilis@theforge.pt"
+        ],
+        "description": "",
+        "location": "",
+        "prep": "Review updated Google Profile details; prepare any copy/messaging to post across socials."
+      },
+      {
         "title": "Post Google Profile Update (Forge)",
         "time": "12:00pm",
         "start_raw": "2026-11-30T12:00:00Z",
@@ -40,7 +53,7 @@
         "attendees": [],
         "description": "",
         "location": "",
-        "prep": "Review updated Google Profile details; prepare any copy/messaging to post across socials."
+        "prep": "Brief Jordan on ad concept/messaging; confirm filming location, props, lighting setup."
       },
       {
         "title": "New Year Ad filming with Jordan",
@@ -53,7 +66,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Brief Jordan on ad concept/messaging; confirm filming location, props, lighting setup."
+        "prep": ""
       },
       {
         "title": "Committed Club Post",
@@ -105,6 +118,16 @@
     ],
     "urgent": [
       {
+        "from": "The Dairy",
+        "from_raw": "The Dairy <hello@thedairygleno.com>",
+        "subject": "Reservation Confirmation for The Dairy",
+        "snippet": "The Dairy Reservation Confirmation Dear Grace Smith This email is to confirm your booking at The Dairy on Sunday, 29 November 2026 at 11:30 AM. Your booking details are below: Ref: BAQRNJK6 Date:",
+        "id": "1a22674261448864",
+        "thread_id": "1a22674261448864",
+        "msg_count": 1,
+        "draft_id": "r-2449492897626381295"
+      },
+      {
         "from": "Amanda Keane",
         "from_raw": "Amanda Keane <info@prambee.ie>",
         "subject": "Owlet",
@@ -112,6 +135,16 @@
         "id": "1a21744253ce8118",
         "thread_id": "1a1e5cfa6f69778c",
         "msg_count": 6
+      },
+      {
+        "from": "Jamie Lowe",
+        "from_raw": "Jamie Lowe <jamie.lowe@sjpp.co.uk>",
+        "subject": "Re Legal and General Applications",
+        "snippet": "Hi Grace, Thanks for your email. I forwarded it to L&amp;G, who have asked you to let them know when it&#39;s processed, please. I&#39;m not sure if your GP will let you know so would you mind chasing",
+        "id": "1a22779676b48597",
+        "thread_id": "1a1f9b376c250dd3",
+        "msg_count": 4,
+        "draft_id": "r-1817117504445586941"
       },
       {
         "from": "jordan swain",
@@ -129,12 +162,6 @@
         "subject": "Making Tax Digital for Income Tax \u2013 help is here ",
         "snippet": "\ufeffView in browser\ufeff Dear customer, The following webinars will help you understand the necessary steps that landlords, joint property owners, and businesses will need to take to prepare for Making Tax",
         "id": "1a213040ed4aebbc"
-      },
-      {
-        "from": "HMRC help and support",
-        "subject": "Are your workers performing salaried hours work for National Minimum Wage purposes?",
-        "snippet": "\ufeffView in browser\ufeff Dear customer, We recently ran several webinars explaining how to complete National Minimum Wage (NMW) calculations for workers performing salaried hours work, but are you sure your",
-        "id": "1a20ddd77e0a6a2f"
       }
     ],
     "enquiries": [
@@ -152,9 +179,9 @@
       "by_email": {
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
+        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
-        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -250,10 +277,37 @@
   },
   "ghl": [
     {
+      "name": "Ramey Adams",
+      "channel": "Phone",
+      "message": "https://www.epicertification.com/youth-sc-course-yscc-belfast-december-2026/",
+      "age": "2h ago",
+      "unread": 3,
+      "conv_id": "9ctCWo8epDUQMMBVjn1K",
+      "contact_id": "1TFJenpdTS98tglvQnzC"
+    },
+    {
+      "name": "Eilis Kearns",
+      "channel": "Phone",
+      "message": "Thank you xx",
+      "age": "3h ago",
+      "unread": 1,
+      "conv_id": "kXcNeQ0vlfPmqLR9O6BD",
+      "contact_id": "SL5iEZ30xiRwJF12kd5S"
+    },
+    {
+      "name": "Sinead Wilson",
+      "channel": "Phone",
+      "message": "Thank you Grace I\u2019m enjoying it so much.",
+      "age": "5h ago",
+      "unread": 1,
+      "conv_id": "3PQ05CKhotipHihWqy8h",
+      "contact_id": "rJuOdqwW3MBtIUNARd3W"
+    },
+    {
       "name": "Jo",
       "channel": "Phone",
       "message": "https://www.instagram.com/reel/Df9jubSMpLf/",
-      "age": "7h ago",
+      "age": "16h ago",
       "unread": 2,
       "conv_id": "SSmsaXAmGesXC4DA1BV3",
       "contact_id": "xa3rPNDLcMKM9VtjK91V"
@@ -262,7 +316,7 @@
       "name": "Lisa McGrillis",
       "channel": "Phone",
       "message": "Its too expensive for me right now. Thanks though",
-      "age": "8h ago",
+      "age": "17h ago",
       "unread": 1,
       "conv_id": "9Sf5Oko69H3mTJMOpbQR",
       "contact_id": "c9A4uAbUr730Wkbz9L3X"
@@ -271,7 +325,7 @@
       "name": "Heather Mcwilliams",
       "channel": "Phone",
       "message": "\ud83d\udd25",
-      "age": "9h ago",
+      "age": "18h ago",
       "unread": 1,
       "conv_id": "dekl7BUX2EDwQQmJb9jP",
       "contact_id": "Gqq52tAs8BJDbM8jaeG5"
@@ -280,7 +334,7 @@
       "name": "Gemma Mcdonagh",
       "channel": "Phone",
       "message": "Sorry Grace tried calling there. I will give you a call again on Monday if thats ok. Jsut going to lye down now and get some sleep. Thnks Gemma",
-      "age": "14h ago",
+      "age": "23h ago",
       "unread": 4,
       "conv_id": "KwlbhjLyzuw2bzwbQnwk",
       "contact_id": "pJQ9J5OsbK9yHoqPxU6c"
@@ -289,7 +343,7 @@
       "name": "Kirt - Fitness Sales & Key Account Manager (UK & Ireland)",
       "channel": "Phone",
       "message": "\ud83d\udc4f",
-      "age": "17h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "zrDIayqw24mh73yKr6U6",
       "contact_id": "HvwdIVInuoeLfHP3Cz4m"
@@ -298,7 +352,7 @@
       "name": "catgavin1",
       "channel": "Phone",
       "message": "Stunning, Eilis \ud83d\udc9c",
-      "age": "21h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "Bki1mdkGGEJTNsO9gxeq",
       "contact_id": "TY5M79DGAzbMPG5ID5lT"
@@ -352,7 +406,7 @@
       "name": "Jillian Boyd",
       "channel": "Phone",
       "message": "Hi there.  I am really enjoying the classes and everyone is so lovely and supportive.   I would really like to improve strength in my legs but find they are so wobbly!  I\u2019ve been increasing my walking",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "GVciQri4tL4lCbVTCNcv",
       "contact_id": "iy8qgyHffsQnOPQUWcws"
@@ -361,7 +415,7 @@
       "name": "Mean Peach Supplements \ud83c\udf51",
       "channel": "Phone",
       "message": "Hi Grace! \ud83c\udf51\n\nI'm Britt, founder of Mean Peach, a female-focused sports nutrition brand specialising in our Peach Creatine. I'm a PT and nutritionist, and you might recognise me from BBC's The Apprenti",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "bm4qejxujLb7bCHFl7fA",
       "contact_id": "nnQFaejQPen6nK52VxUf"
@@ -370,19 +424,10 @@
       "name": "RE:ACADEMY",
       "channel": "Phone",
       "message": "No way, congratulations \ud83e\udd73 \n\nBeautiful time of the year to \ud83c\udf85\ud83c\udffc",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "7JBCn26PsHDlooSBzVJo",
       "contact_id": "fClvUi8KJk4MKjpomw37"
-    },
-    {
-      "name": "Pvc_patches",
-      "channel": "Phone",
-      "message": "\ud83d\udc4f",
-      "age": "2d ago",
-      "unread": 2,
-      "conv_id": "bWkfDFgy86OS2AEH9gKj",
-      "contact_id": "DC1QFICalKYyPZ1B3HVS"
     }
   ],
   "jumpstart": {
@@ -5566,7 +5611,7 @@
         "built": false
       }
     ],
-    "coo_evaluation": "**Gaps \u2014 no SOP yet**\n\n- **Member onboarding flow**: zero doc on how new clients move from signup \u2192 first class \u2192 habit formation (risk: inconsistent experience, early churn)\n- **Churn & win-back**: no process for identifying at-risk members, pause requests, or reactivation campaigns (revenue leakage)\n- **Coaching standards & QA**: \"Class Quality Audit Checklist\" missing\u2014no baseline for consistency across coaches or feedback loops\n- **Member data & GDPR**: no documented handling of personal data, consent, retention, or deletion (compliance risk in UK)\n- **Complaints & incident handling**: no escalation process, documentation, or resolution SOP (member safety, legal exposure)\n- **Financial controls**: no SOP for invoicing errors, refunds, payment failures, or reconciliation (11 Clients SOPs but none on money flow)\n- **Coach development**: \"Coaching Development Roadmap\" missing\u2014no career progression, skill certification, or performance review cadence\n- **Referral & milestone tracking**: no process to capture, reward, or track member referrals or progress milestones (engagement & acquisition lever unused)\n\n---\n\n**Needs updating**\n\n- **Coach SOPs (21/24 built)**: likely light on quality benchmarks, member feedback integration, or how coaches adapt to different member goals\n- **Marketing SOPs (6/6)**: probably don't link to member outcomes or retention metrics; no feedback loop from retention data into campaign messaging\n- **Facilities (8/8)**: check if equipment maintenance, emergency procedures, and cleanliness audits are tied to incident tracking\n- **Client SOPs**: 29/37 is a gap\u2014verify what's covered (likely class booking, billing, cancellation) but missing retention, goals, check-ins, pause workflows\n\n---\n\n**Build next**\n\n1. **Member"
+    "coo_evaluation": "**Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 no documented first-touch-to-first-class sequence (induction, goal-setting, payment setup, tech access, expectation-setting)\n- **Member Checkins & Retention** \u2013 no scheduled touchpoint cadence or escalation path for at-risk members (30/60/90-day checks, engagement drops)\n- **Pause/Cancellation/Churn** \u2013 no protocol for handling pause requests, win-back attempts, or exit interviews; likely losing data on churn reasons\n- **Member Data Privacy & GDPR** \u2013 critical gap; no documented consent workflows, data request handling, or audit trail for a women's-only gym\n- **Referral Programme** \u2013 no mechanics, tracking, or incentive structure documented (tracking leakage, low conversion likely)\n- **Complaint & Incident Handling** \u2013 no documented escalation, investigation, resolution, or member communication protocol (safeguarding risk in women's space)\n- **Health & Safety Incident Reporting** \u2013 no formal SOP for accidents, near-misses, or safeguarding concerns (legal/duty-of-care exposure)\n- **Coaching Development & Progression** \u2013 no roadmap for coach skill progression, PD investment, or performance review cycles\n\n**Needs updating**\n\n- **Weekly Key Coach Tasks** \u2013 likely missing: clarity on class prep standards, member follow-ups post-class, feedback delivery cadence\n- **Class Quality Audit Checklist** \u2013 no existing SOP; build this to standardise observation of energy, cuing, form checks, music, timing\n- **Member Outcomes & Milestone Achievements** \u2013 no tracking mechanism for progress milestones, celebration/communication triggers, or outcome reporting\n- **30 Day Goals** \u2013 missing: initial assessment template, check-in frequency, goal-setting facilitation role ("
   },
   "slack": {
     "configured": true,
@@ -5575,19 +5620,19 @@
       {
         "user_id": "U0A77CLG4PJ",
         "text": "Awh I hope your mummy is ok Linda, this is really stressful for you all. Absolutely no worries, family first. Keep in touch with how she is.\n\nThank you so much,",
-        "hours": 37,
+        "hours": 46,
         "name": "Linda Davidson"
       },
       {
         "user_id": "U0AT9UT2W8Z",
         "text": "Sorry Grace I've had to cancel mobility tonight.    Have a runny nose starting so just want to avoid spreading.   I was looking forward to hearing about your be",
-        "hours": 36,
+        "hours": 45,
         "name": "Margaret Reynolds"
       },
       {
         "user_id": "U0A2NE0FMM2",
         "text": "<https://www.facebook.com/share/r/1UsNVwKFL4/|https://www.facebook.com/share/r/1UsNVwKFL4/>",
-        "hours": 31,
+        "hours": 40,
         "name": "Chrissie Taggart"
       }
     ],
@@ -5928,7 +5973,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions/month) to JoJo and Eilis.** JoJo already teaches Build: Upper; add Build: Lower on a non-Tuesday slot to balance her week. Eilis can take the remainder, building her lower-body coaching confidence alongside her existing Full Body work.\n\n\u2022 **Split Grace's Strongevity (5 sessions) between JoJo and Eilis.** Neither coach currently teaches this; it's a low-skill-floor class ideal for Eilis to grow into, with JoJo taking 2\u20133 to maintain spread and prevent new single-coach dependency.\n\n\u2022 **Eilis is significantly over-loaded at 131 sessions (113 real coaching hours after removing 18 scans).** Once Grace's classes transfer, audit her PT load \u2014 she's carrying 53 PTs while also teaching five class types. Consider capping her PT at 35\u201340/month to prevent burnout and free capacity for class cover.\n\n\u2022 **JoJo is under-utilised outside Tuesdays.** Her 115 sessions include 14 scans (not real work). With the added Build: Lower and Strongevity, she reaches ~95 real coaching hours \u2014 appropriate for a head coach, and Tuesday remains her specialist, technically demanding day.\n\n\u2022 **Eliminate Body Composition Scans as a \"session\" in scheduling.** At 35 scans across the team last month, allocate them ad hoc to whoever is on-site (5\u201310 mins each) rather than slotting them into the timetable. This frees ~40 hours of false load across the team.\n\n\u2022 **Stop scheduling Grace for anything from November onwards.** Her 34 sessions (28 real hours) must be absorbed by the two active coaches, confirming the above rebalancing is essential and urgent",
+    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions).** This is her biggest commitment and should split between Eilis (who needs more class variety) and JoJo (who can absorb it). This removes Grace entirely from teaching and frees her to focus on founder duties.\n\n\u2022 **Cap Eilis's PT load at 35\u201340 sessions/month.** She hit 53 last month and is at risk of burnout. Redirect 10\u201315 PT clients to JoJo to balance the workload and give Eilis breathing room to develop as a coach.\n\n\u2022 **Move Strongevity and Engine classes off Grace entirely.** Assign Strongevity to both Eilis and JoJo on a rotating schedule (not Tuesdays for Eilis). This spreads low-demand classes and reduces Grace's last remaining coaching hours.\n\n\u2022 **Stop using coaches for Body Composition Scans.** These 35 combined scans last month aren't real coaching. Assign scanning to a reception/admin person or create a self-service model so coaches focus on actual delivery.\n\n\u2022 **Watch Circuits coverage.** Grace ran the only Circuits class last month. If this class has demand, assign it to Eilis or trial JoJo; if not, consider dropping it. Avoid recreating single-coach dependency.\n\n\u2022 **Target: Grace drops to zero delivery by end of Q4.** Once PT and classes are redistributed, JoJo and Eilis should sit at 100\u2013110 sessions each (excluding scans), with no gaps in popular class times.",
     "period": "October 2026"
   },
   "asana": {
@@ -11722,119 +11767,119 @@
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "x",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "EXTERNAL: Refine our funnel landing pages to make it very clear what we offer, look at common questions",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Implement internal member feedback system (simple monthly form or post-class check-in)\n",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Write SOP's for membership members, personal training members, fuel forward, well75, strongevity. Every service should have a clear SOP.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Establish a consistent social media content calendar with 3\u20134 posts/week planned in advance",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Schedule regular videography sessions every 8 weeks with Jordan",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Revisit systemize automations for 6 week trial enquiries",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Finalise and document weekly action checklist for each role (JoJo, Eilis, Sarah) with KPIs they own",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Run team vision session \u2014 share the SSO, 90-day plan, and each person's lane clearly",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Audit workload distribution \u2014 identify who is over-stretched and rebalance over first 30 days",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Decrease costs by 10%",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Update Monthly finance KPI's",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Start Financial Forecasting",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Map profitability of each service (classes vs PT vs add-ons) \u2014 build a simple per-service P&L",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Audit all active systemize automations \u2014 remove duplicates, confirm enquiry-to-trial flow works end to end.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Pick 3 repetitive tasks and build an AI automation",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       },
       {
         "Action": "Start Cyber security for forge website",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your existing revenue \u2014 don't redesign from scratch**\nAudit last 3 months of actual transactions: Which services/packages do members actually buy? Which do coaches pitch most? Build your menu around *what's already working*, then add 2-3 gaps. This takes 2 hours, not 2 weeks.\n\n**2. Use a tiered pricing structure to capture different segments**\nOffer 3 membership tiers (Starter/Core/Premium) with crystal-clear inclusion differences. Members hate confusion \u2014 if she can't instantly know what she gets at each level, she won't buy. Stack one tangible benefit per tier (e.g., Starter = classes only; Core = classes + 1 coaching session/month; Premium = unlimited coaching + nutrition).\n\n**3. Create TWO separate one-pagers \u2014 different language for each audience**\n- **For coaches**: Frame it as \"What can I sell?\" + commission/cut structure + upsell rules (when to pitch upgrade)\n- **For members**: Frame it as \"What am I getting for my money?\" + value comparison (e.g., \"1 coaching session = \u00a340 standalone vs. \u00a38/month in Premium\"). Different docs, same prices.\n\n**4. Lock in prices by cost-backing, not guessing**\nCalculate: monthly facility costs \u00f7 sustainable member target = minimum membership price floor. If 100 members needed to break even at \u00a350/month, anything below that is a margin problem, not a pricing problem. Build from there.\n\n**5. Post it everywhere, then measure**\nPut on your app, website homepage, printed poster in gym. Track which tier sells"
+        "advice": "# Service Menu Execution for The Forge\n\n**Before you build the menu:**\n- Pull your last 3 months of booking data and member feedback forms. What are members actually asking about? What do coaches keep explaining? Build the menu around *real confusion points*, not what you think should be clear.\n\n**Structure it in two separate documents (not one):**\n- **Coach version**: Include your margins, upsell paths, package profit tiers, and decision trees (\"if member asks X, offer Y\"). This is a sales toolkit, not marketing.\n- **Member version**: Lead with outcomes (\"Get strong in 12 weeks\" not \"Strength program\"). Strip pricing to 3-4 simple tiers max. Remove internal jargon. Test it on a member who's never been to The Forge\u2014if she asks a question, the menu failed.\n\n**Pricing architecture (the actual lever):**\n- Price your most profitable service 15-20% higher than you think. Members correlate price with quality in fitness. Use it. Then offer a \"starter\" tier at half price (1-2 sessions/month) to lower entry friction.\n- Explicitly state what's *not* included in base membership (specialty classes, nutrition coaching, 1:1 form checks). Prevents scope creep and creates upsell clarity.\n\n**Get it live fast and iterate:**\n- Publish the member menu THIS WEEK even if it's 80% ready. Measure: track which services members ask about most in first 2 weeks. That's your signal to refine, not wait for perfection.\n\nWhat's your highest-margin service right now?"
       }
     ]
   },
