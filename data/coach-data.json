@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:27:04.192378+00:00",
+  "generated_at": "2026-11-29T22:09:10.336567+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,7 +4537,14 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [],
+    "unreplied_dms": [
+      {
+        "user_id": "U0A2NE0FMM2",
+        "text": "<https://www.facebook.com/share/r/1UsNVwKFL4/|https://www.facebook.com/share/r/1UsNVwKFL4/>",
+        "hours": 47,
+        "name": "Chrissie Taggart"
+      }
+    ],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -4710,7 +4717,8 @@
       "lisa bell": "U0CFE5CN3SR",
       "nicola neill": "U0CFLQQRBM1",
       "jillian boyd": "U0CG0QRJ1B5",
-      "dee": "U0CG0RKE2N4"
+      "dee": "U0CG0RKE2N4",
+      "karen newnes": "U0CMSK0FKC6"
     }
   },
   "staff": {
@@ -5343,7 +5351,7 @@
     }
   },
   "teamup": {
-    "total_members": 176,
+    "total_members": 177,
     "recurring": 111,
     "recurring_members": [
       {
@@ -5791,7 +5799,7 @@
         "name": "susan Henry"
       }
     ],
-    "trial": 11,
+    "trial": 12,
     "trial_members": [
       {
         "id": 14128812,
@@ -5812,6 +5820,10 @@
       {
         "id": 14185563,
         "name": "Julia Millar"
+      },
+      {
+        "id": 14341205,
+        "name": "Karen Newnes"
       },
       {
         "id": 14248406,
@@ -5838,7 +5850,7 @@
         "name": "Sarah Boyd"
       }
     ],
-    "new_this_month": 79,
+    "new_this_month": 80,
     "cancellations_this_month": 11,
     "leaving_members": [
       {
@@ -7492,6 +7504,60 @@
         ]
       },
       {
+        "name": "6 Week Jumpstart",
+        "count": 12,
+        "members": [
+          {
+            "id": 14128812,
+            "name": "Anne Forgrave"
+          },
+          {
+            "id": 14231263,
+            "name": "Deirdre Bones"
+          },
+          {
+            "id": 14158967,
+            "name": "Jayne McKay"
+          },
+          {
+            "id": 14234793,
+            "name": "Jillian boyd"
+          },
+          {
+            "id": 14185563,
+            "name": "Julia Millar"
+          },
+          {
+            "id": 14341205,
+            "name": "Karen Newnes"
+          },
+          {
+            "id": 14248406,
+            "name": "Kay Blackburn"
+          },
+          {
+            "id": 13507202,
+            "name": "Linda Greer"
+          },
+          {
+            "id": 14237342,
+            "name": "Lisa Bell"
+          },
+          {
+            "id": 14166374,
+            "name": "Michelle Taggart"
+          },
+          {
+            "id": 14221384,
+            "name": "Pat Culbertson"
+          },
+          {
+            "id": 14145369,
+            "name": "Sarah Boyd"
+          }
+        ]
+      },
+      {
         "name": "Strongevity",
         "count": 11,
         "members": [
@@ -7538,56 +7604,6 @@
           {
             "id": 13616418,
             "name": "Wendy Hunter"
-          }
-        ]
-      },
-      {
-        "name": "6 Week Jumpstart",
-        "count": 11,
-        "members": [
-          {
-            "id": 14128812,
-            "name": "Anne Forgrave"
-          },
-          {
-            "id": 14231263,
-            "name": "Deirdre Bones"
-          },
-          {
-            "id": 14158967,
-            "name": "Jayne McKay"
-          },
-          {
-            "id": 14234793,
-            "name": "Jillian boyd"
-          },
-          {
-            "id": 14185563,
-            "name": "Julia Millar"
-          },
-          {
-            "id": 14248406,
-            "name": "Kay Blackburn"
-          },
-          {
-            "id": 13507202,
-            "name": "Linda Greer"
-          },
-          {
-            "id": 14237342,
-            "name": "Lisa Bell"
-          },
-          {
-            "id": 14166374,
-            "name": "Michelle Taggart"
-          },
-          {
-            "id": 14221384,
-            "name": "Pat Culbertson"
-          },
-          {
-            "id": 14145369,
-            "name": "Sarah Boyd"
           }
         ]
       },
@@ -8263,7 +8279,7 @@
         ],
         "total_attended": 994
       },
-      "suggestion": "**For quiet studio time gaps:**\n\n1. **Launch a \"Friday Lift Lab\" \u2014 a 30-min drop-in technical workshop series** (\u20ac8\u201312 per person) targeting the quiet Friday slot; rotate topics weekly (deadlift form, squat depth, bench press setup) to build habit and draw people in on a slower day.\n\n2. **Block 60-min paid PT availability on Thursday afternoons** when the studio sits empty between classes; promote this as \"focused strength slots\" to your existing client base who struggle with weekday mornings.\n\n**For quieter classes:**\n\n3. **Move \"Barbelle\" and \"Capacity\" to Tuesday 6\u20136:45pm** (your busiest day has studio gaps) and rebrand with a targeted 2-week invite campaign to Build class regulars (\"Try the barbell foundations that power your lifts\"); these classes feel niche and may thrive with better positioning and audience match rather than a quiet time slot.",
+      "suggestion": "**For quiet studio time:**\n\n1. **Launch a Friday lunchtime \"Quick Strength\" open-gym block (30\u201345 mins)** \u2014 Friday is your quietest day and many members may squeeze in a solo session at lunch; charge \u00a35\u20138 drop-in or bundle with membership to offset studio downtime and build Friday habit.\n\n2. **Pilot a Saturday morning \"Strength Basics\" workshop (45 mins, capped at 8\u201310)** \u2014 Saturday has lowest attendance; run it as a paid add-on (\u00a310) targeting newer members who find Build classes intimidating, filling that gap between early PT slots and mid-morning classes.\n\n**For quieter classes:**\n\n3. **Move Capacity and Engine to Tuesday or Wednesday mornings** \u2014 your busiest days have more foot traffic and momentum; quieter slots don't attract casual drop-ins, so anchor them in peak-day energy and promote them as \"midweek power hits\" to existing Tuesday/Wednesday attendees via targeted messaging.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -14750,6 +14766,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Updated invitation: New Year Ad filming with Jordan @ Mon 30 Nov 2026 11am - 2pm (GMT) (Coach JoJo)",
+        "snippet": "New Year Ad filming with Jordan You have been invited by Grace Smith to attend an event named New Year Ad filming with Jordan on Monday 30 Nov 2026 \u22c5 11am \u2013 2pm (United Kingdom Time). This event has",
+        "id": "1a228a36ccb30f63"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Invitation: Head coaches meeting @ Thu 3 Dec 2026 1pm - 2pm (GMT) (Coach JoJo)",
         "snippet": "Head coaches meeting You have been invited by Grace Smith to attend an event named Head coaches meeting on Thursday 3 Dec 2026 \u22c5 1pm \u2013 2pm (United Kingdom Time). When Thursday 3 Dec 2026 \u22c5 1pm \u2013 2pm (",
         "id": "1a22726df3e1d23d"
@@ -14801,15 +14823,15 @@
         "subject": "Updated invitation: Jordan filming @ Tue 1 Dec 2026 10am - 1:30pm (GMT) (Coach JoJo)",
         "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Tuesday 1 Dec 2026 \u22c5 10am \u2013 1:30pm (United Kingdom Time). This event has been updated Changed: Time When",
         "id": "1a20cf3aea0d3cc1"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Tue 24 Nov",
-        "snippet": "JoJo, 3 due today. Nothing overdue, nothing yet for tomorrow. Today \u2605 Send t shirt order Contact Sarah Awaken, babs and first aid Check in with missing members Tomorrow Nothing due. Open the planner:",
-        "id": "1a20c59c0aa3b21d"
       }
     ],
     "important": [
+      {
+        "from": "Grace Smith",
+        "subject": "Updated invitation: New Year Ad filming with Jordan @ Mon 30 Nov 2026 11am - 2pm (GMT) (Coach JoJo)",
+        "snippet": "New Year Ad filming with Jordan You have been invited by Grace Smith to attend an event named New Year Ad filming with Jordan on Monday 30 Nov 2026 \u22c5 11am \u2013 2pm (United Kingdom Tim",
+        "id": "1a228a36ccb30f63"
+      },
       {
         "from": "Grace Smith",
         "subject": "Invitation: Head coaches meeting @ Thu 3 Dec 2026 1pm - 2pm (GMT) (Coach JoJo)",
