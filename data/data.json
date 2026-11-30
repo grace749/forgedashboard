@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:01:07.015140+00:00",
+  "generated_at": "2026-11-30T18:59:25.352739+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -8,7 +8,7 @@
   "brief": {
     "date": "2026-11-30",
     "event_count": 6,
-    "urgent_count": 5,
+    "urgent_count": 3,
     "enquiry_count": 1,
     "calendar": [
       {
@@ -40,7 +40,7 @@
         "attendees": [],
         "description": "Do a teamup report for the months attendances and create and schedule the committed club post",
         "location": "",
-        "prep": "Confirm filming location, props, outfit choices; brief Jordan on ad messaging/angles."
+        "prep": "Compile TeamUp attendance data for all months; create Committed Club post content; schedule publication."
       },
       {
         "title": "Grace Smith and Coach Accounts",
@@ -52,7 +52,7 @@
         ],
         "description": "Event Name\nMonthly Client Strategy Call\n\nLocation: This is a Zoom web conference.\n\nYou can join this meeting from your computer, tablet, or smartphone.\nhttps://zoom.us/j/97785328691\n\nReschedule Reason",
         "location": "",
-        "prep": ""
+        "prep": "Review monthly client strategy; prepare account updates and performance metrics for discussion."
       },
       {
         "title": "Jordan filming",
@@ -65,7 +65,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Write post copy, select gym photos, prepare hashtags/calls-to-action."
+        "prep": "Confirm filming location, equipment needs, content outline, and Jordan's availability/requirements."
       },
       {
         "title": "\ud83d\udcde Call: Anne Forgrave",
@@ -82,34 +82,14 @@
     ],
     "urgent": [
       {
-        "from": "Admin",
-        "from_raw": "Admin <admin@powerhousepadel.com>",
-        "subject": "The Big Christmas Rally",
-        "snippet": "Hi everyone, So sorry to let you know that The Big Christmas Rally on Saturday 5th December won&#39;t be going ahead. We&#39;ve had a few last-minute dropouts and unfortunately don&#39;t have enough",
-        "id": "1a22ca9ec90f072a",
-        "thread_id": "1a22ca9ec90f072a",
+        "from": "TShirt Studio Customer Service",
+        "from_raw": "TShirt Studio Customer Service <contact@tshirtstudio.com>",
+        "subject": "Despatch of your TShirt Studio order - 3982584",
+        "snippet": "Thank you for shopping with TShirt Studio. Dear Customer, Your order number 3982584 has now been despatched. Items Value T-Shirt Qty: 2 Colour: Purple Size: M Front image : 6448982_Front-image.png Back",
+        "id": "1a22d300fcc1a82d",
+        "thread_id": "1a22d300fcc1a82d",
         "msg_count": 1,
-        "draft_id": "r-123351540270947201"
-      },
-      {
-        "from": "Danielle Boyd",
-        "from_raw": "Danielle Boyd <danielle_boyd_3@hotmail.com>",
-        "subject": "Accepted: Mum visiting",
-        "snippet": "",
-        "id": "1a22be174e14d240",
-        "thread_id": "1a22be174e14d240",
-        "msg_count": 1,
-        "draft_id": "r-9083002533357095770"
-      },
-      {
-        "from": "Anthony van Zaltbommel",
-        "from_raw": "Anthony van Zaltbommel <anthony.vanzaltbommel@supermetrics.com>",
-        "subject": "Your Supermetrics trial at Forge Female Fitness",
-        "snippet": "Hi Grace, I wanted to check in to see how your trial is going. Since you&#39;re pulling your data into Claude, you might also be interested in Supermetrics Studio, where you can build dashboards and",
-        "id": "1a22bb9401820173",
-        "thread_id": "1a21c65d6d5b874c",
-        "msg_count": 2,
-        "draft_id": "r6079659288666971816"
+        "draft_id": "r-2775358927260197289"
       },
       {
         "from": "Amanda Keane",
@@ -146,9 +126,9 @@
       "by_email": {
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "sarah@nourishandnurtu.re": "2026-08-15",
-        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
+        "eiliskearns@hotmail.co.uk": "2026-08-15",
+        "sarah@nourishandnurtu.re": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -242,19 +222,28 @@
   },
   "ghl": [
     {
-      "name": "Ramey Adams",
+      "name": "Jo",
       "channel": "Phone",
-      "message": "Unfortunately Ramey my coach isn\u2019t available for 3 consecutive days, but I\u2019ll keep an eye if this comes up again. Cheers",
-      "age": "5h ago",
+      "message": "https://www.instagram.com/reel/DfjeIVEOf3y/",
+      "age": "3h ago",
+      "unread": 6,
+      "conv_id": "SSmsaXAmGesXC4DA1BV3",
+      "contact_id": "xa3rPNDLcMKM9VtjK91V"
+    },
+    {
+      "name": "Johanna Lapsley",
+      "channel": "Phone",
+      "message": "Hi Grace, I\u2019m really enjoying my classes so far. I like the small groups and the safe guidance from the teacher. I enjoy the range of exercises. I haven\u2019t been able to get to as many classes as I woul",
+      "age": "3h ago",
       "unread": 1,
-      "conv_id": "9ctCWo8epDUQMMBVjn1K",
-      "contact_id": "1TFJenpdTS98tglvQnzC"
+      "conv_id": "AFVYIXU4ody999XbiJam",
+      "contact_id": "xuuQt8uFHfqx2prDVElE"
     },
     {
       "name": "Geraldine Finch",
       "channel": "Phone",
       "message": "Good morning Grace slightly belated thanks for the scan results! \nI can\u2019t make it today\ud83e\udd74 but I\u2019ll see you in January.\nHave a lovely Christmas! \ud83c\udf84",
-      "age": "5h ago",
+      "age": "9h ago",
       "unread": 1,
       "conv_id": "NfDNfpGndCfvZtRZT5G6",
       "contact_id": "BOknZVOGSp9UYTPZU9q1"
@@ -263,7 +252,7 @@
       "name": "Diane Magee",
       "channel": "Phone",
       "message": "Yes at work atm does afetr 5 suit? What would be the cost",
-      "age": "5h ago",
+      "age": "9h ago",
       "unread": 3,
       "conv_id": "tZqyNWqZnZdavhejpzei",
       "contact_id": "Jm073JcLH4Ab2KjH7AC2"
@@ -272,25 +261,16 @@
       "name": "Michelle Parker",
       "channel": "Phone",
       "message": "Hi I was going to sign up to the 30 day beginner challenge, just wondering what days and times is it? \nThanks\nMichelle",
-      "age": "8h ago",
+      "age": "12h ago",
       "unread": 2,
       "conv_id": "8z72D3UTs4mTWxnG5rXq",
       "contact_id": "OFMUMYG6ZvbsbqFqycit"
     },
     {
-      "name": "Jo",
-      "channel": "Phone",
-      "message": "https://www.instagram.com/reel/Dc8tBm4JeUe/",
-      "age": "17h ago",
-      "unread": 3,
-      "conv_id": "SSmsaXAmGesXC4DA1BV3",
-      "contact_id": "xa3rPNDLcMKM9VtjK91V"
-    },
-    {
       "name": "Eilis Kearns",
       "channel": "Phone",
       "message": "YESSSS omg NOT REAl xx",
-      "age": "20h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "kXcNeQ0vlfPmqLR9O6BD",
       "contact_id": "SL5iEZ30xiRwJF12kd5S"
@@ -299,7 +279,7 @@
       "name": "Therese Charles",
       "channel": "Phone",
       "message": "Have a new set of ski machine hooks done. These ones are reinforced and if somebody breaks them, they need a badge of honour. Also made this quickly this afternoon. 1st draft but look ok. Its a keyrin",
-      "age": "22h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "1Yiyykp0flrShyWLvSog",
       "contact_id": "qtHnTaAnTkXr5BGHGMql"
@@ -326,7 +306,7 @@
       "name": "Gemma Mcdonagh",
       "channel": "Phone",
       "message": "Sorry Grace tried calling there. I will give you a call again on Monday if thats ok. Jsut going to lye down now and get some sleep. Thnks Gemma",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 4,
       "conv_id": "KwlbhjLyzuw2bzwbQnwk",
       "contact_id": "pJQ9J5OsbK9yHoqPxU6c"
@@ -375,15 +355,6 @@
       "unread": 1,
       "conv_id": "Xz3SRkAl5w8IEiirtO2P",
       "contact_id": "e0G0l2bWOPW6aGvJwUEi"
-    },
-    {
-      "name": "Hazel Graham",
-      "channel": "Phone",
-      "message": "Well done and well deserved  x",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "ujm4YPFw4mNiNZOjFXQG",
-      "contact_id": "rByygHQcBAkR7wkFwsxl"
     }
   ],
   "jumpstart": {
@@ -5750,7 +5721,7 @@
     }
   },
   "kpi": {
-    "advice": "# THE FORGE \u2014 FRACTIONAL CFO REVIEW\n\n## REVENUE ANALYSIS & PRIORITY ACTIONS\n\n**What's broken:**\n- **Revenue volatility is severe.** May\u2013June collapsed to \u00a315.7\u201316k (worst post-move performance); September spiked to \u00a322k, then Oct dropped 19% to \u00a317.8k. Last 3 months (Aug\u2013Oct avg \u00a318.6k) vs prior 3 (Jun\u2013Aug avg \u00a317.7k) show only +5% growth\u2014anaemic for a relocated gym in month 7\u201310 post-launch.\n- **Rev/member is erratic and mostly declining.** You're averaging \u00a3124 now but dropped to \u00a3106\u2013108 in Aug/Oct. Your best was \u00a3145 (Jul). This signals either pricing creep downward, or dead-weight inactive members padding the roster.\n- **Churn spike in May (12.8%) is a red flag** you appear to have fixed (now 4\u20136%), but that month lost momentum. October at 164 active members is healthy growth, but revenue didn't follow.\n\n**Immediate revenue moves:**\n\n1. **Audit membership tiers & pricing NOW.** You have 164 members at \u00a3108\u2013138 per member. Benchmark: women's premium gyms in Belfast are \u00a335\u201355/month. If you're lower, raise by \u00a35\u20138/month immediately (e.g. standard \u00a345 \u2192 \u00a350). If you're already there, your June\u2013Aug members joined at discount rates\u2014grandfather existing, enforce new rate on renewals and new sign-ups. This alone could add \u00a32\u20133k/month if 60% of cohort renews/joins at +\u00a38.\n\n2. **Fix the \"inactive member drag.\"** 164 members but only \u00a317.8k revenue (Oct) = dead-weight. Run a 60-day check-in email to members with <2 visits/month; offer a one-month freeze (retain them, stop revenue leak) or encourage upgrade to higher tier. Flag for churn prediction\u2014proactive outreach could prevent another May-style 12% bleed.\n\n3. **Launch a 3-class card/top-up product immediately.** Current model is membership-only. High-intent non-members (corporate wellness, students, flyby visitors) will convert at \u00a318\u201322 for 3 visits. Conservative: 8\u201312 cards/month \u00d7 \u00a320 = +\u00a3160\u2013240/month. Post this on Instagram, in-studio boards, and email past enquiries.\n\n4. **September peak analysis\u2014replicate it.** You hit \u00a322k in",
+    "advice": "# THE FORGE \u2014 FRACTIONAL CFO ACTIONABLE PLAN\n\n## REVENUE TRENDS & CRISIS ALERT\n\n**Last 3 months (Sep\u2013Oct) vs prior 3 (Jun\u2013Aug):**\n- Sep: \u00a322,016 (peak)\n- Oct: \u00a317,773 (down 19%)\n- Jun\u2013Aug average: \u00a317,700\n- Oct revenue has *collapsed* vs Sep; churn is creeping back up (4.0% is better, but Sep was 6.2%)\n- **Rev/member dropped to \u00a3108 in Oct** \u2014 lowest on record. You're carrying 165 members but extracting less per head than ever.\n\n**The single biggest problem:** Your pricing or service mix is broken. Members are either downgrading to lower-tier passes, or you're acquiring low-spend members (intro pricing not converting).\n\n---\n\n## (1) INCREASE REVENUE \u2014 IMMEDIATE ACTIONS\n\n- **Audit the member cohort.** Sep peak (\u00a322k on 159 members = \u00a3138/member) vs Oct trough (\u00a317.7k on 165 members = \u00a3108). You added 6 members but lost \u00a34.2k revenue. **What changed in October new joiner pricing, class mix, or retention incentives?** Find the Sept cohort behaviour and replicate it.\n\n- **Re-price or upsell immediately.** If churn is under control (4%), the problem is *not* losing people; it's that new/retained members aren't on premium tiers. Introduce a \"peak-time unlimited\" tier at \u00a365\u201370/month (test it on 20 members). Current blended rate suggests most are on basic passes. **Target: return Rev/member to \u00a3135+ by November (\u00a322k+ on 165 members).**\n\n- **Fill Aug\u2013Oct quiet slots with off-peak incentives.** You have capacity (165 members, likely <70 peak-time slots filled). Launch \"buddy passes\" (member referral rebate of \u00a310/month for each live referral) and partner pricing with local corporates (block 5\u201310 subsidised memberships at \u00a345/month, you net \u00a335/member; they drive daytime attendance).\n\n- **Capture non-membership revenue.** No PT, retail, or class-card revenue showing. Introduce 6-week \"strength fundamentals\" course (\u00a3120 per member, run 1\u00d7 monthly = 10\u201315 sign-ups = \u00a31.2\u20131.8k/month). Retail: basic supplements/water bottles/apparel (20% gross margin, stock on consignment).\n\n---\n\n##",
     "advice_source": "live"
   },
   "staff": {
@@ -6823,7 +6794,7 @@
         "name": "susan Henry"
       }
     ],
-    "trial": 12,
+    "trial": 13,
     "trial_members": [
       {
         "id": 14128812,
@@ -6872,6 +6843,10 @@
       {
         "id": 14145369,
         "name": "Sarah Boyd"
+      },
+      {
+        "id": 13516704,
+        "name": "Sinead Wilson"
       }
     ],
     "new_this_month": 81,
@@ -8533,7 +8508,7 @@
       },
       {
         "name": "6 Week Jumpstart",
-        "count": 12,
+        "count": 13,
         "members": [
           {
             "id": 14128812,
@@ -8582,6 +8557,10 @@
           {
             "id": 14145369,
             "name": "Sarah Boyd"
+          },
+          {
+            "id": 13516704,
+            "name": "Sinead Wilson"
           }
         ]
       },
@@ -8893,7 +8872,7 @@
           },
           {
             "day": "Monday",
-            "count": 625
+            "count": 654
           },
           {
             "day": "Wednesday",
@@ -8927,7 +8906,7 @@
           },
           {
             "day": "Monday",
-            "count": 625
+            "count": 654
           }
         ],
         "top_classes": [
@@ -8937,7 +8916,7 @@
           },
           {
             "name": "Build: Lower",
-            "count": 516
+            "count": 545
           },
           {
             "name": "Build: Full Body",
@@ -9094,17 +9073,17 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3132
+        "total_attended": 3161
       },
       "last_30_days": {
         "top_days": [
           {
-            "day": "Tuesday",
-            "count": 235
+            "day": "Monday",
+            "count": 255
           },
           {
-            "day": "Monday",
-            "count": 226
+            "day": "Tuesday",
+            "count": 235
           },
           {
             "day": "Wednesday",
@@ -9137,18 +9116,18 @@
             "count": 174
           },
           {
-            "day": "Monday",
-            "count": 226
+            "day": "Tuesday",
+            "count": 235
           }
         ],
         "top_classes": [
           {
-            "name": "Build: Upper",
-            "count": 207
+            "name": "Build: Lower",
+            "count": 216
           },
           {
-            "name": "Build: Lower",
-            "count": 187
+            "name": "Build: Upper",
+            "count": 207
           },
           {
             "name": "Elevate",
@@ -9305,9 +9284,9 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 980
+        "total_attended": 1009
       },
-      "suggestion": "**For quiet studio time:**\n\n1. **Launch a Friday lunchtime \"Quick Strength\" open-gym block (30\u201345 mins)** \u2014 Friday is your quietest day and many members may squeeze in a solo session at lunch; charge \u00a35\u20138 drop-in or bundle with membership to offset studio downtime and build Friday habit.\n\n2. **Pilot a Saturday morning \"Strength Basics\" workshop (45 mins, capped at 8\u201310)** \u2014 Saturday has lowest attendance; run it as a paid add-on (\u00a310) targeting newer members who find Build classes intimidating, filling that gap between early PT slots and mid-morning classes.\n\n**For quieter classes:**\n\n3. **Move Capacity and Engine to Tuesday or Wednesday mornings** \u2014 your busiest days have more foot traffic and momentum; quieter slots don't attract casual drop-ins, so anchor them in peak-day energy and promote them as \"midweek power hits\" to existing Tuesday/Wednesday attendees via targeted messaging.",
+      "suggestion": "**For quiet studio gaps (between PT sessions and classes):**\n\n1. **Host a Friday \"Strength Lab\" drop-in block (30 mins, 6\u20138 people max)** \u2014 book the studio 30 mins before your quietest day's first class; charge \u00a38\u201310 as a pay-per-session add-on for members wanting focused barbell work. Captures Friday momentum without cannibalizing scheduled classes.\n\n2. **Add a Saturday 10am \"Mobility + Coffee\" workshop (45 mins)** \u2014 your quietest day has real estate to fill; pair it with a social element and light refreshments to draw partners/friends who don't normally attend gym classes, then expose them to your busy classes.\n\n**For quieter classes (Barbelle, Capacity, Engine, Plate, Circuits):**\n\n3. **Move Barbelle to Tuesday evening (your busiest day) and rebrand it as \"Barbell Basics for Busy Women\"** \u2014 position it as a 4-week skill-builder before jumping into Build classes; invite Lower/Upper attendees via email with a free first session to create pipeline traffic.\n\n4. **Create a \"Plate Challenge\" incentive:** offer members who attend 4 Plate classes in 6 weeks a free PT session or month discount \u2014 Plate is your lowest-attendance class;",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -9329,8 +9308,8 @@
           "name": "Build: Lower",
           "sessions": 65,
           "cap": 13,
-          "avg_attending": 9.6,
-          "fill_rate": 80,
+          "avg_attending": 9.5,
+          "fill_rate": 79,
           "status": "healthy"
         },
         {
@@ -9605,7 +9584,7 @@
       },
       {
         "month": "2026-10",
-        "active": 164,
+        "active": 165,
         "churn": 4.0,
         "by_type": {
           "Empower": 74,
@@ -9616,7 +9595,7 @@
           "Foundation PAID IN FULL": 4,
           "Kickstart PAID IN FULL": 2,
           "Strongevity": 2,
-          "6 Week Jumpstart": 6,
+          "6 Week Jumpstart": 7,
           "Strongevity Membership": 17,
           "4 Class Pass": 2,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -9628,7 +9607,7 @@
       {
         "month": "2026-11",
         "active": 178,
-        "churn": 3.2,
+        "churn": 3.1,
         "by_type": {
           "Empower": 73,
           "8 PT Sessions": 4,
@@ -9638,7 +9617,7 @@
           "Foundation PAID IN FULL": 4,
           "Kickstart PAID IN FULL": 2,
           "Strongevity": 10,
-          "6 Week Jumpstart": 11,
+          "6 Week Jumpstart": 12,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -11311,7 +11290,7 @@
         "id": 13516704,
         "name": "Sinead Wilson",
         "email": "sinead.wilson33@gmail.com",
-        "join_date": "2026-11-23",
+        "join_date": "2026-10-23",
         "membership": "Empower",
         "class_count": 23,
         "last_momentum": null
