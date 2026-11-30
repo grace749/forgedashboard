@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:00:58.519407+00:00",
+  "generated_at": "2026-11-30T15:01:07.015140+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4872,7 +4872,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions).** This is her biggest commitment and should split between Eilis (who needs more class variety) and JoJo (who can absorb it). This removes Grace entirely from teaching and frees her to focus on founder duties.\n\n\u2022 **Cap Eilis's PT load at 35\u201340 sessions/month.** She hit 53 last month and is at risk of burnout. Redirect 10\u201315 PT clients to JoJo to balance the workload and give Eilis breathing room to develop as a coach.\n\n\u2022 **Move Strongevity and Engine classes off Grace entirely.** Assign Strongevity to both Eilis and JoJo on a rotating schedule (not Tuesdays for Eilis). This spreads low-demand classes and reduces Grace's last remaining coaching hours.\n\n\u2022 **Stop using coaches for Body Composition Scans.** These 35 combined scans last month aren't real coaching. Assign scanning to a reception/admin person or create a self-service model so coaches focus on actual delivery.\n\n\u2022 **Watch Circuits coverage.** Grace ran the only Circuits class last month. If this class has demand, assign it to Eilis or trial JoJo; if not, consider dropping it. Avoid recreating single-coach dependency.\n\n\u2022 **Target: Grace drops to zero delivery by end of Q4.** Once PT and classes are redistributed, JoJo and Eilis should sit at 100\u2013110 sessions each (excluding scans), with no gaps in popular class times.",
+    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions/month) immediately.** This is her biggest commitment and JoJo already runs 24 Build: Upper. Split Lower between JoJo and Eilis to build Eilis's confidence and avoid over-relying on one coach for strength programming.\n\n\u2022 **Move Grace's Strongevity (5 sessions) to JoJo.** JoJo already runs 7; consolidating this class with one coach improves consistency and frees Grace entirely from class delivery.\n\n\u2022 **Shift remaining ad-hoc classes (Circuits, Engine, Build: Full Body) to Eilis.** She has capacity and is under-loaded compared to the team. This gives her variety and balances the workload.\n\n\u2022 **Reallocate Grace's small PT load (22 sessions/month equivalent across team).** Eilis is carrying 53 PTs; JoJo has 22. Consider moving 8\u201310 of Eilis's existing clients to JoJo to even the split and reduce Eilis's dependency on 1:1 work, which crowds her class schedule.\n\n\u2022 **Body Composition scans are not coaching time \u2014 stop counting them against capacity.** This removes 35 \"phantom\" sessions from the workload and shows the true picture: Eilis is at ~100 real sessions, JoJo ~100, Grace ~15. Eilis is genuinely over-loaded on PT; JoJo and Eilis should split class delivery more evenly.\n\n\u2022 **Protect Eilis from Tuesday delivery** (she's not ready); keep JoJo as the technical anchor on that day, but ensure her other days aren't swamped to compensate.",
     "period": "October 2026"
   },
   "asana": {
@@ -5345,7 +5345,7 @@
   },
   "teamup": {
     "total_members": 176,
-    "recurring": 110,
+    "recurring": 109,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5414,10 +5414,6 @@
       {
         "id": 7209125,
         "name": "Christine Calvin"
-      },
-      {
-        "id": 12280596,
-        "name": "Cindy McIntyre"
       },
       {
         "id": 11546736,
@@ -5839,7 +5835,7 @@
         "name": "Sarah Boyd"
       }
     ],
-    "new_this_month": 80,
+    "new_this_month": 81,
     "cancellations_this_month": 11,
     "leaving_members": [
       {
@@ -5887,11 +5883,15 @@
         "name": "Zara Drain"
       }
     ],
-    "paused": 11,
+    "paused": 12,
     "paused_members": [
       {
         "id": 13448952,
         "name": "Amy McNeill"
+      },
+      {
+        "id": 12280596,
+        "name": "Cindy McIntyre"
       },
       {
         "id": 12283381,
@@ -6692,8 +6692,8 @@
     ],
     "cancelled_ytd": 55,
     "churn_rate": 6.5,
-    "avg_member_price": 137.03,
-    "monthly_recurring_revenue": 14936.0,
+    "avg_member_price": 136.96,
+    "monthly_recurring_revenue": 14792.0,
     "avg_tenure_months": 8.5,
     "cancelled_last_month": 5,
     "cancelled_members": [
@@ -6726,7 +6726,7 @@
     "breakdown": [
       {
         "name": "Empower",
-        "count": 65,
+        "count": 64,
         "members": [
           {
             "id": 10803724,
@@ -6759,10 +6759,6 @@
           {
             "id": 11006791,
             "name": "Christina Faulkner"
-          },
-          {
-            "id": 12280596,
-            "name": "Cindy McIntyre"
           },
           {
             "id": 7196665,
@@ -7416,7 +7412,7 @@
       },
       {
         "name": "Strongevity Membership",
-        "count": 18,
+        "count": 19,
         "members": [
           {
             "id": 13487762,
@@ -7461,6 +7457,10 @@
           {
             "id": 11027616,
             "name": "Joan Stewart"
+          },
+          {
+            "id": 13569739,
+            "name": "Laura Breadon"
           },
           {
             "id": 13512836,
@@ -7854,7 +7854,7 @@
           },
           {
             "day": "Monday",
-            "count": 603
+            "count": 625
           },
           {
             "day": "Wednesday",
@@ -7888,7 +7888,7 @@
           },
           {
             "day": "Monday",
-            "count": 603
+            "count": 625
           }
         ],
         "top_classes": [
@@ -7898,7 +7898,7 @@
           },
           {
             "name": "Build: Lower",
-            "count": 504
+            "count": 516
           },
           {
             "name": "Build: Full Body",
@@ -7910,7 +7910,7 @@
           },
           {
             "name": "Strongevity",
-            "count": 294
+            "count": 304
           },
           {
             "name": "Mobility",
@@ -8055,7 +8055,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3110
+        "total_attended": 3132
       },
       "last_30_days": {
         "top_days": [
@@ -8065,7 +8065,7 @@
           },
           {
             "day": "Monday",
-            "count": 204
+            "count": 226
           },
           {
             "day": "Wednesday",
@@ -8099,7 +8099,7 @@
           },
           {
             "day": "Monday",
-            "count": 204
+            "count": 226
           }
         ],
         "top_classes": [
@@ -8109,7 +8109,7 @@
           },
           {
             "name": "Build: Lower",
-            "count": 175
+            "count": 187
           },
           {
             "name": "Elevate",
@@ -8121,7 +8121,7 @@
           },
           {
             "name": "Strongevity",
-            "count": 82
+            "count": 92
           },
           {
             "name": "Circuits",
@@ -8151,7 +8151,7 @@
           },
           {
             "name": "Strongevity",
-            "count": 82
+            "count": 92
           }
         ],
         "top_slots": [
@@ -8159,9 +8159,9 @@
             "day": "Monday",
             "time": "10am",
             "name": "Build: Lower",
-            "count": 46,
-            "sessions": 4,
-            "avg": 11.5,
+            "count": 58,
+            "sessions": 5,
+            "avg": 11.6,
             "label": "Monday 10am Build: Lower"
           },
           {
@@ -8266,7 +8266,7 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 958
+        "total_attended": 980
       },
       "suggestion": "**For quiet studio time:**\n\n1. **Launch a Friday lunchtime \"Quick Strength\" open-gym block (30\u201345 mins)** \u2014 Friday is your quietest day and many members may squeeze in a solo session at lunch; charge \u00a35\u20138 drop-in or bundle with membership to offset studio downtime and build Friday habit.\n\n2. **Pilot a Saturday morning \"Strength Basics\" workshop (45 mins, capped at 8\u201310)** \u2014 Saturday has lowest attendance; run it as a paid add-on (\u00a310) targeting newer members who find Build classes intimidating, filling that gap between early PT slots and mid-morning classes.\n\n**For quieter classes:**\n\n3. **Move Capacity and Engine to Tuesday or Wednesday mornings** \u2014 your busiest days have more foot traffic and momentum; quieter slots don't attract casual drop-ins, so anchor them in peak-day energy and promote them as \"midweek power hits\" to existing Tuesday/Wednesday attendees via targeted messaging.",
       "capacity": [
@@ -8588,7 +8588,7 @@
       },
       {
         "month": "2026-11",
-        "active": 177,
+        "active": 178,
         "churn": 3.2,
         "by_type": {
           "Empower": 73,
@@ -8600,7 +8600,7 @@
           "Kickstart PAID IN FULL": 2,
           "Strongevity": 10,
           "6 Week Jumpstart": 11,
-          "Strongevity Membership": 18,
+          "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
           "Fuel Forward Nutrition Challenge": 1,
@@ -8653,13 +8653,6 @@
         "membership": "Strongevity",
         "days_absent": 20,
         "last_seen": "2026-11-10"
-      },
-      {
-        "id": 12280596,
-        "name": "Cindy McIntyre",
-        "membership": "Empower",
-        "days_absent": 19,
-        "last_seen": "2026-11-11"
       },
       {
         "id": 11546736,
@@ -8753,13 +8746,6 @@
         "last_seen": "2026-11-17"
       },
       {
-        "id": 8762722,
-        "name": "Karen Rhodes",
-        "membership": "Empower",
-        "days_absent": 13,
-        "last_seen": "2026-11-17"
-      },
-      {
         "id": 14248406,
         "name": "Kay Blackburn",
         "membership": "6 Week Jumpstart",
@@ -8786,6 +8772,20 @@
         "membership": "Elevate",
         "days_absent": 12,
         "last_seen": "2026-11-18"
+      },
+      {
+        "id": 13507202,
+        "name": "Linda Greer",
+        "membership": "6 Week Jumpstart",
+        "days_absent": 119,
+        "last_seen": "2026-08-03"
+      },
+      {
+        "id": 12852843,
+        "name": "Liz Houston",
+        "membership": "4 PT Sessions",
+        "days_absent": 35,
+        "last_seen": "2026-10-26"
       }
     ],
     "celebrations": {
@@ -9261,15 +9261,6 @@
         "last_momentum": null
       },
       {
-        "id": 12280596,
-        "name": "Cindy McIntyre",
-        "email": "cindydoll78@hotmail.com",
-        "join_date": "2026-01-04",
-        "membership": "Empower",
-        "class_count": 95,
-        "last_momentum": null
-      },
-      {
         "id": 9505781,
         "name": "Claire Green",
         "email": "clairelgreen3@gmail.com",
@@ -9678,7 +9669,7 @@
         "id": 13618093,
         "name": "Joyce Lyons",
         "email": "joycelyons31@hotmail.com",
-        "join_date": "2026-11-24",
+        "join_date": "2026-11-30",
         "membership": "Strongevity",
         "class_count": 7,
         "last_momentum": null
@@ -9762,6 +9753,15 @@
         "join_date": "2021-12-07",
         "membership": "Empower",
         "class_count": 610,
+        "last_momentum": null
+      },
+      {
+        "id": 13569739,
+        "name": "Laura Breadon",
+        "email": "laurabreadon96@gmail.com",
+        "join_date": "2026-11-30",
+        "membership": "Strongevity Membership",
+        "class_count": 0,
         "last_momentum": null
       },
       {
@@ -14737,6 +14737,24 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Updated invitation: Jordan filming @ Wed 2 Dec 2026 11am - 1:30pm (GMT) (Coach JoJo)",
+        "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Wednesday 2 Dec 2026 \u22c5 11am \u2013 1:30pm (United Kingdom Time). This event has been updated Changed: Time Whe",
+        "id": "1a22bd0a6e7b1ed5"
+      },
+      {
+        "from": "Grace Smith",
+        "subject": "Updated invitation: Jordan filming @ Wed 2 Dec 2026 10am - 1:30pm (GMT) (Coach JoJo)",
+        "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Wednesday 2 Dec 2026 \u22c5 10am \u2013 1:30pm (United Kingdom Time). This event has been updated Changed: Time Whe",
+        "id": "1a22bd063dc6b52d"
+      },
+      {
+        "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Mon 30 Nov",
+        "snippet": "JoJo, nothing due today. Clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
+        "id": "1a22b403f55392d0"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Updated invitation: New Year Ad filming with Jordan @ Mon 30 Nov 2026 11am - 2pm (GMT) (Coach JoJo)",
         "snippet": "New Year Ad filming with Jordan You have been invited by Grace Smith to attend an event named New Year Ad filming with Jordan on Monday 30 Nov 2026 \u22c5 11am \u2013 2pm (United Kingdom Time). This event has",
         "id": "1a228a36ccb30f63"
@@ -14776,27 +14794,21 @@
         "subject": "Your Forge tasks \u2014 Fri 27 Nov",
         "snippet": "JoJo, nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
         "id": "1a21bccc8a79a901"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Fwd: Suggestion Box Idea",
-        "snippet": "---------- Forwarded message --------- From: Coach Grace &lt;grace@forgefemalefitness.com&gt; Date: Thu, 26 Nov 2026 at 13:46 Subject: Suggestion Box Idea To: &lt;grace@theforge.pt&gt; Cc: &lt;jojo@",
-        "id": "1a2184b33f0bb94c"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Thu 26 Nov",
-        "snippet": "JoJo, nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
-        "id": "1a216a6d6419e253"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Updated invitation: Jordan filming @ Tue 1 Dec 2026 10am - 1:30pm (GMT) (Coach JoJo)",
-        "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Tuesday 1 Dec 2026 \u22c5 10am \u2013 1:30pm (United Kingdom Time). This event has been updated Changed: Time When",
-        "id": "1a20cf3aea0d3cc1"
       }
     ],
     "important": [
+      {
+        "from": "Grace Smith",
+        "subject": "Updated invitation: Jordan filming @ Wed 2 Dec 2026 11am - 1:30pm (GMT) (Coach JoJo)",
+        "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Wednesday 2 Dec 2026 \u22c5 11am \u2013 1:30pm (United Kingdom Time). This event has been updat",
+        "id": "1a22bd0a6e7b1ed5"
+      },
+      {
+        "from": "Grace Smith",
+        "subject": "Updated invitation: Jordan filming @ Wed 2 Dec 2026 10am - 1:30pm (GMT) (Coach JoJo)",
+        "snippet": "Jordan filming You have been invited by Grace Smith to attend an event named Jordan filming on Wednesday 2 Dec 2026 \u22c5 10am \u2013 1:30pm (United Kingdom Time). This event has been updat",
+        "id": "1a22bd063dc6b52d"
+      },
       {
         "from": "Grace Smith",
         "subject": "Updated invitation: New Year Ad filming with Jordan @ Mon 30 Nov 2026 11am - 2pm (GMT) (Coach JoJo)",
