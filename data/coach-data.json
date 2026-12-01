@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:01:02.226194+00:00",
+  "generated_at": "2026-12-01T15:01:05.185698+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,7 +4537,14 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [],
+    "unreplied_dms": [
+      {
+        "user_id": "U0BLXE1KQQH",
+        "text": "Hey julie, try this new password: 8BP2X5EVVT&E8nJ&!",
+        "hours": 3,
+        "name": "Julie Lapaz"
+      }
+    ],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -4876,7 +4883,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions/month) immediately.** This is her biggest commitment and JoJo already runs 24 Build: Upper. Split Lower between JoJo and Eilis to build Eilis's confidence and avoid over-relying on one coach for strength programming.\n\n\u2022 **Move Grace's Strongevity (5 sessions) to JoJo.** JoJo already runs 7; consolidating this class with one coach improves consistency and frees Grace entirely from class delivery.\n\n\u2022 **Shift remaining ad-hoc classes (Circuits, Engine, Build: Full Body) to Eilis.** She has capacity and is under-loaded compared to the team. This gives her variety and balances the workload.\n\n\u2022 **Reallocate Grace's small PT load (22 sessions/month equivalent across team).** Eilis is carrying 53 PTs; JoJo has 22. Consider moving 8\u201310 of Eilis's existing clients to JoJo to even the split and reduce Eilis's dependency on 1:1 work, which crowds her class schedule.\n\n\u2022 **Body Composition scans are not coaching time \u2014 stop counting them against capacity.** This removes 35 \"phantom\" sessions from the workload and shows the true picture: Eilis is at ~100 real sessions, JoJo ~100, Grace ~15. Eilis is genuinely over-loaded on PT; JoJo and Eilis should split class delivery more evenly.\n\n\u2022 **Protect Eilis from Tuesday delivery** (she's not ready); keep JoJo as the technical anchor on that day, but ensure her other days aren't swamped to compensate.",
+    "advice": "\u2022 **Move Grace's Elevate and No Sweat Intro to Eilis.** Grace ran 3 Elevate and 3 No Sweat Intro last month. Eilis already delivers both; absorbing these keeps onboarding and low-intensity programming consistent and removes coaching from the founder entirely.\n\n\u2022 **Shift Grace's Circuits and Mobility to JoJo.** One Circuits and one Mobility class monthly is minimal lift. JoJo can fold these into the timetable without strain and covers the final gap in Grace's schedule.\n\n\u2022 **Redistribute JoJo's Personal Training load to Eilis.** JoJo ran 13 PTs last month on top of 110 classes. Eilis is already delivering 48 PTs and has capacity; moving 6\u20138 of JoJo's PTs to Eilis balances the team and uses Eilis's strength (1:1 coaching) more effectively.\n\n\u2022 **Ring-fence Strongevity and Build: Upper for JoJo only.** Both are technical classes JoJo owns. This clarifies her unique role and prevents any other coach becoming a single point of failure on these programmes.\n\n\u2022 **Add Plate classes to JoJo's rota.** Eilis ran only 7 Plate sessions last month. JoJo can take 1\u20132 per week to build redundancy in this class and free Eilis for more PT and foundational classes.\n\n\u2022 **Confirm Tuesday coverage is locked to JoJo.** This is already the case and should remain non-negotiable; it's the most technically demanding day and JoJo is the only coach equipped to lead it.",
     "period": "November 2026"
   },
   "asana": {
@@ -7788,7 +7795,7 @@
         "top_days": [
           {
             "day": "Tuesday",
-            "count": 704
+            "count": 723
           },
           {
             "day": "Monday",
@@ -7832,7 +7839,7 @@
         "top_classes": [
           {
             "name": "Build: Upper",
-            "count": 610
+            "count": 629
           },
           {
             "name": "Build: Lower",
@@ -7886,9 +7893,9 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 103,
-            "sessions": 10,
-            "avg": 10.3,
+            "count": 114,
+            "sessions": 11,
+            "avg": 10.4,
             "label": "Tuesday 10am Build: Upper"
           },
           {
@@ -7928,13 +7935,13 @@
             "label": "Thursday 7am Build: Full Body"
           },
           {
-            "day": "Tuesday",
-            "time": "7am",
-            "name": "Build: Upper",
-            "count": 118,
-            "sessions": 12,
+            "day": "Monday",
+            "time": "11am",
+            "name": "Strongevity",
+            "count": 108,
+            "sessions": 11,
             "avg": 9.8,
-            "label": "Tuesday 7am Build: Upper"
+            "label": "Monday 11am Strongevity"
           }
         ],
         "bottom_slots": [
@@ -7993,7 +8000,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3096
+        "total_attended": 3115
       },
       "last_30_days": {
         "top_days": [
@@ -8003,7 +8010,7 @@
           },
           {
             "day": "Tuesday",
-            "count": 235
+            "count": 254
           },
           {
             "day": "Wednesday",
@@ -8037,7 +8044,7 @@
           },
           {
             "day": "Tuesday",
-            "count": 235
+            "count": 254
           }
         ],
         "top_classes": [
@@ -8047,7 +8054,7 @@
           },
           {
             "name": "Build: Upper",
-            "count": 207
+            "count": 226
           },
           {
             "name": "Build: Full Body",
@@ -8106,19 +8113,10 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 34,
-            "sessions": 3,
-            "avg": 11.3,
-            "label": "Tuesday 10am Build: Upper"
-          },
-          {
-            "day": "Tuesday",
-            "time": "7am",
-            "name": "Build: Upper",
-            "count": 42,
+            "count": 45,
             "sessions": 4,
-            "avg": 10.5,
-            "label": "Tuesday 7am Build: Upper"
+            "avg": 11.2,
+            "label": "Tuesday 10am Build: Upper"
           },
           {
             "day": "Tuesday",
@@ -8137,6 +8135,15 @@
             "sessions": 4,
             "avg": 10.2,
             "label": "Tuesday 5pm Build: Upper"
+          },
+          {
+            "day": "Tuesday",
+            "time": "7am",
+            "name": "Build: Upper",
+            "count": 50,
+            "sessions": 5,
+            "avg": 10.0,
+            "label": "Tuesday 7am Build: Upper"
           },
           {
             "day": "Thursday",
@@ -8204,16 +8211,16 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 997
+        "total_attended": 1016
       },
-      "suggestion": "**For quiet studio gaps (between PT sessions and classes):**\n\n1. **Host a Friday \"Strength Lab\" drop-in block (30 mins, 6\u20138 people max)** \u2014 book the studio 30 mins before your quietest day's first class; charge \u00a38\u201310 as a pay-per-session add-on for members wanting focused barbell work. Captures Friday momentum without cannibalizing scheduled classes.\n\n2. **Add a Saturday 10am \"Mobility + Coffee\" workshop (45 mins)** \u2014 your quietest day has real estate to fill; pair it with a social element and light refreshments to draw partners/friends who don't normally attend gym classes, then expose them to your busy classes.\n\n**For quieter classes (Barbelle, Capacity, Engine, Plate, Circuits):**\n\n3. **Move Barbelle to Tuesday evening (your busiest day) and rebrand it as \"Barbell Basics for Busy Women\"** \u2014 position it as a 4-week skill-builder before jumping into Build classes; invite Lower/Upper attendees via email with a free first session to create pipeline traffic.\n\n4. **Create a \"Plate Challenge\" incentive:** offer members who attend 4 Plate classes in 6 weeks a free PT session or month discount \u2014 Plate is your lowest-attendance class;",
+      "suggestion": "**Fill quiet studio time:**\n\n1. **Launch a Friday evening \"Strength Skills\" workshop series** (30-45 min, paid add-on or membership tier perk) targeting the Build: Upper/Lower regulars\u2014teach technique refinement, programming basics, or lifting common mistakes. Friday attendance is weakest; this gives existing fans a reason to return and fills the gap between afternoon PT blocks and evening classes.\n\n2. **Open Saturday mornings for a rotating \"Drop-in Conditioning\" slot** (45 min, first-come walk-in friendly) on weeks when PT isn't fully booked. Saturday is your quietest day overall; a low-commitment, results-focused format appeals to members juggling weekend schedules and doesn't compete with existing classes.\n\n**Lift the quieter classes:**\n\n3. **Rebrand and timeslot-shift Barbelle, Engine, and Capacity:** These three are critically undersubscribed. Test moving one to a proven busy day (Monday/Tuesday evening) with a 2-week \"try free\" invite sent to Build: Upper/Lower attendees\u2014position it as a complementary skill (e.g., \"Build strength, train athleticism\"). Alternatively, run a one-off \"Intro to [Class Name]\" session so new members understand the value proposition before committing.",
       "capacity": [
         {
           "name": "Build: Upper",
           "sessions": 78,
           "cap": 12,
-          "avg_attending": 9.9,
-          "fill_rate": 83,
+          "avg_attending": 9.8,
+          "fill_rate": 82,
           "status": "healthy"
         },
         {
@@ -8569,39 +8576,11 @@
         "last_seen": "2026-11-13"
       },
       {
-        "id": 13608450,
-        "name": "Caroline Stinson",
-        "membership": "Elevate",
-        "days_absent": 12,
-        "last_seen": "2026-11-19"
-      },
-      {
-        "id": 12999713,
-        "name": "Catherine Finney",
-        "membership": "Empower",
-        "days_absent": 11,
-        "last_seen": "2026-11-20"
-      },
-      {
         "id": 12162382,
         "name": "Catherine Gavin",
         "membership": "8 PT Sessions",
         "days_absent": 134,
         "last_seen": "2026-07-20"
-      },
-      {
-        "id": 13851559,
-        "name": "Celia Currie",
-        "membership": "4 PT Sessions",
-        "days_absent": 14,
-        "last_seen": "2026-11-17"
-      },
-      {
-        "id": 7209125,
-        "name": "Christine Calvin",
-        "membership": "Evolve",
-        "days_absent": 11,
-        "last_seen": "2026-11-20"
       },
       {
         "id": 11546736,
@@ -8630,13 +8609,6 @@
         "membership": "Empower",
         "days_absent": 17,
         "last_seen": "2026-11-14"
-      },
-      {
-        "id": 11100381,
-        "name": "Elaine Adair",
-        "membership": "Elevate",
-        "days_absent": 13,
-        "last_seen": "2026-11-18"
       },
       {
         "id": 13542031,
@@ -8728,6 +8700,41 @@
         "membership": "4 PT Sessions",
         "days_absent": 36,
         "last_seen": "2026-10-26"
+      },
+      {
+        "id": 13390194,
+        "name": "Louise Farley",
+        "membership": "Empower",
+        "days_absent": 14,
+        "last_seen": "2026-11-17"
+      },
+      {
+        "id": 13094545,
+        "name": "Lyn Chestnutt",
+        "membership": "Strongevity Membership",
+        "days_absent": 13,
+        "last_seen": "2026-11-18"
+      },
+      {
+        "id": 14223099,
+        "name": "Maelisa Cunning",
+        "membership": "Strongevity",
+        "days_absent": 27,
+        "last_seen": "2026-11-04"
+      },
+      {
+        "id": 14166374,
+        "name": "Michelle Taggart",
+        "membership": "6 Week Jumpstart",
+        "days_absent": 14,
+        "last_seen": "2026-11-17"
+      },
+      {
+        "id": 7561270,
+        "name": "Mollie McGregor",
+        "membership": "Elevate",
+        "days_absent": 88,
+        "last_seen": "2026-09-04"
       }
     ],
     "celebrations": {
@@ -8956,7 +8963,7 @@
         {
           "name": "Anne Forgrave",
           "date": "2026-12-02",
-          "status": "registered"
+          "status": "not_registered"
         }
       ]
     },
@@ -14658,6 +14665,12 @@
     "date": "2026-12-01",
     "urgent": [
       {
+        "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Tue 1 Dec",
+        "snippet": "JoJo \u2014 nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
+        "id": "1a2306635e4510c2"
+      },
+      {
         "from": "Chrissie Taggart",
         "subject": "Fwd: Thank you",
         "snippet": "---------- Forwarded message --------- From: Katrina Lennon &lt;katrinawingsni@gmail.com&gt; Date: Mon, 30 Nov 2026, 9:26 am Subject: Re: Thank you To: Chrissie Taggart &lt;ctaggart321@gmail.com&gt;",
@@ -14710,12 +14723,6 @@
         "subject": "Your Forge tasks \u2014 Sat 28 Nov",
         "snippet": "JoJo \u2014 nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
         "id": "1a220f35f79322c7"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Updated invitation: Q1 2027 Programming Meet @ Mon 21 Dec 2026 (Coach JoJo)",
-        "snippet": "Q1 2027 Programming Meet You have been invited by Grace Smith to attend an event named Q1 2027 Programming Meet on Monday 21 Dec 2026. This event has been updated Changed: Time When CHANGED Monday 21",
-        "id": "1a21efc6478294d4"
       }
     ],
     "important": [

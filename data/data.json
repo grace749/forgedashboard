@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:01:02.226194+00:00",
+  "generated_at": "2026-12-01T15:01:05.185698+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,8 +7,8 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-12-01",
-    "event_count": 7,
-    "urgent_count": 2,
+    "event_count": 6,
+    "urgent_count": 3,
     "enquiry_count": 1,
     "calendar": [
       {
@@ -19,19 +19,7 @@
         "attendees": [],
         "description": "Do a teamup report for the months attendances and create and schedule the committed club post",
         "location": "",
-        "prep": ""
-      },
-      {
-        "title": "Grace Smith and Coach Accounts",
-        "time": "12:00pm",
-        "start_raw": "2026-12-01T12:00:00Z",
-        "day": "Today",
-        "attendees": [
-          "Logan Thomson"
-        ],
-        "description": "Event Name\nMonthly Client Strategy Call\n\nLocation: This is a Zoom web conference.\n\nYou can join this meeting from your computer, tablet, or smartphone.\nhttps://zoom.us/j/97785328691\n\nReschedule Reason",
-        "location": "",
-        "prep": "Compile TeamUp attendance data for all months; create Committed Club post content; schedule publication."
+        "prep": "Compile TeamUp attendance data for all months; create Committed Club post content and schedule it."
       },
       {
         "title": "Jordan filming",
@@ -44,7 +32,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Review monthly client strategy; prepare account updates and performance metrics for discussion."
+        "prep": "Confirm filming location, time, equipment needs with Jordan; prepare any gym footage or talking points."
       },
       {
         "title": "\ud83d\udcde Call: Anne Forgrave",
@@ -69,7 +57,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Confirm filming location, equipment needs, content outline, and Jordan's availability/requirements."
+        "prep": "Review Eilis's progress notes and any outstanding issues to discuss in 1:1."
       },
       {
         "title": "Studio Coaches Meeting",
@@ -94,18 +82,19 @@
         ],
         "description": "",
         "location": "",
-        "prep": ""
+        "prep": "Prepare agenda items; review head coach performance data and any gym-wide updates to discuss."
       }
     ],
     "urgent": [
       {
-        "from": "Amanda Keane",
-        "from_raw": "Amanda Keane <info@prambee.ie>",
-        "subject": "Owlet",
-        "snippet": "Hi Grace Apologies for the delay - the return took longer than expected. The Owlet is back in stock on ourwebsite now and ready for dispatch if you wish to order it. Just select the next available date",
-        "id": "1a21744253ce8118",
-        "thread_id": "1a1e5cfa6f69778c",
-        "msg_count": 6
+        "from": "Logan Thomson",
+        "from_raw": "Logan Thomson <logan@coachaccounts.com>",
+        "subject": "Grace Smith and Coach Accounts",
+        "snippet": "Event Name Monthly Client Strategy Call Location: This is a Zoom web conference. You can join this meeting from your computer, tablet, or smartphone. https://zoom.us/j/94878524051 One tap mobile: +1",
+        "id": "1a2311a3c417b30e",
+        "thread_id": "1a2311a3c417b30e",
+        "msg_count": 1,
+        "draft_id": "r2364108948413151868"
       },
       {
         "from": "jordan swain",
@@ -115,9 +104,25 @@
         "id": "1a21dfbd66834dfc",
         "thread_id": "1a1776e916c762f4",
         "msg_count": 10
+      },
+      {
+        "from": "Amanda Keane",
+        "from_raw": "Amanda Keane <info@prambee.ie>",
+        "subject": "Owlet",
+        "snippet": "Hi Grace Apologies for the delay - the return took longer than expected. The Owlet is back in stock on ourwebsite now and ready for dispatch if you wish to order it. Just select the next available date",
+        "id": "1a21744253ce8118",
+        "thread_id": "1a1e5cfa6f69778c",
+        "msg_count": 6
       }
     ],
-    "important": [],
+    "important": [
+      {
+        "from": "HMRC help and support",
+        "subject": "Guidance for employers on Real Time Information reporting obligations for payments made early at Christmas",
+        "snippet": "View in browser\ufeff Dear customer, Some employers need to pay their employees earlier than usual in December. This can be for several reasons, such as businesses closing during the festive period and",
+        "id": "1a231c97de199ca0"
+      }
+    ],
     "enquiries": [
       {
         "name": "Anne Forgrave",
@@ -229,28 +234,28 @@
   },
   "ghl": [
     {
-      "name": "Jo",
+      "name": "mal800",
       "channel": "Phone",
-      "message": "https://www.instagram.com/reel/DgXGGnFISPU/",
-      "age": "6h ago",
-      "unread": 4,
-      "conv_id": "SSmsaXAmGesXC4DA1BV3",
-      "contact_id": "xa3rPNDLcMKM9VtjK91V"
+      "message": "Congratulations \ud83d\udc4f\ud83c\udffc very well deserved",
+      "age": "2h ago",
+      "unread": 1,
+      "conv_id": "Te36zrvPkSFuhBcUDG6N",
+      "contact_id": "SYcc2bQ4watHec1ZIlUR"
     },
     {
-      "name": "toniix22",
+      "name": "Helen Basher Logan",
       "channel": "Phone",
-      "message": "Hey how much is the 6 week trial? \ud83d\ude0a",
-      "age": "7h ago",
-      "unread": 1,
-      "conv_id": "2kQsGuMElCoKWdSQBRWA",
-      "contact_id": "IedZNivZPjOOjRkBIMid"
+      "message": "I haven\u2019t forgot about my debt owed you for HYROX just struggling at the minute with the divorce. Back to full time working hours so I will get money saved up to give you in New Year - hate this hangi",
+      "age": "4h ago",
+      "unread": 3,
+      "conv_id": "eQqHZ8ajEmhlhRz78UMe",
+      "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
     },
     {
       "name": "Johanna Lapsley",
       "channel": "Phone",
       "message": "Hi Grace, I\u2019m really enjoying my classes so far. I like the small groups and the safe guidance from the teacher. I enjoy the range of exercises. I haven\u2019t been able to get to as many classes as I woul",
-      "age": "14h ago",
+      "age": "23h ago",
       "unread": 1,
       "conv_id": "AFVYIXU4ody999XbiJam",
       "contact_id": "xuuQt8uFHfqx2prDVElE"
@@ -259,7 +264,7 @@
       "name": "Geraldine Finch",
       "channel": "Phone",
       "message": "Good morning Grace slightly belated thanks for the scan results! \nI can\u2019t make it today\ud83e\udd74 but I\u2019ll see you in January.\nHave a lovely Christmas! \ud83c\udf84",
-      "age": "20h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "NfDNfpGndCfvZtRZT5G6",
       "contact_id": "BOknZVOGSp9UYTPZU9q1"
@@ -268,7 +273,7 @@
       "name": "Diane Magee",
       "channel": "Phone",
       "message": "Yes at work atm does afetr 5 suit? What would be the cost",
-      "age": "20h ago",
+      "age": "1d ago",
       "unread": 3,
       "conv_id": "tZqyNWqZnZdavhejpzei",
       "contact_id": "Jm073JcLH4Ab2KjH7AC2"
@@ -277,7 +282,7 @@
       "name": "Michelle Parker",
       "channel": "Phone",
       "message": "Hi I was going to sign up to the 30 day beginner challenge, just wondering what days and times is it? \nThanks\nMichelle",
-      "age": "23h ago",
+      "age": "1d ago",
       "unread": 2,
       "conv_id": "8z72D3UTs4mTWxnG5rXq",
       "contact_id": "OFMUMYG6ZvbsbqFqycit"
@@ -304,7 +309,7 @@
       "name": "Sinead Wilson",
       "channel": "Phone",
       "message": "Thank you Grace I\u2019m enjoying it so much.",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "3PQ05CKhotipHihWqy8h",
       "contact_id": "rJuOdqwW3MBtIUNARd3W"
@@ -326,24 +331,6 @@
       "unread": 4,
       "conv_id": "KwlbhjLyzuw2bzwbQnwk",
       "contact_id": "pJQ9J5OsbK9yHoqPxU6c"
-    },
-    {
-      "name": "Kirt - Fitness Sales & Key Account Manager (UK & Ireland)",
-      "channel": "Phone",
-      "message": "\ud83d\udc4f",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "zrDIayqw24mh73yKr6U6",
-      "contact_id": "HvwdIVInuoeLfHP3Cz4m"
-    },
-    {
-      "name": "catgavin1",
-      "channel": "Phone",
-      "message": "Stunning, Eilis \ud83d\udc9c",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "Bki1mdkGGEJTNsO9gxeq",
-      "contact_id": "TY5M79DGAzbMPG5ID5lT"
     }
   ],
   "jumpstart": {
@@ -5527,12 +5514,19 @@
         "built": false
       }
     ],
-    "coo_evaluation": "# SOP Audit & Build Plan \u2014 The Forge Belfast\n\n**Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 how new members move from sign-up \u2192 first class \u2192 first check-in; who owns each touchpoint, what comms go out, when assessments happen\n- **Member Check-ins** \u2013 cadence, ownership, what triggers proactive outreach (silent members, attendance dips, payment issues)\n- **Pause/Cancellation workflows** \u2013 retention win-back triggers, communication sequence, refund/credit handling, re-activation pathway\n- **Churn analysis & early warning** \u2013 which metrics signal drop-off risk, who flags it, what intervention happens\n- **Member data privacy & GDPR** \u2013 data storage, consent tracking, deletion requests, member access rights (critical for UK gym ops)\n- **Referral programme mechanics** \u2013 who can refer, reward structure, claim process, tracking/attribution\n- **Complaints & incident log** \u2013 how members report issues, escalation path, resolution SLA, documentation for safeguarding\n- **Finance controls** \u2013 payment failures & retry logic, refund approval process, reconciliation cadence\n- **Marketing calendar & campaign handoff** \u2013 how marketing briefs coaches on member promotions, member segmentation for campaigns\n\n**Needs updating**\n\n- **Coaching standards/Class Quality Audit** \u2013 exists (noted missing) but needs: pre-class prep checklist, mid-class safety sweep, post-class feedback loop, how coaches self-audit or peer-review\n- **Weekly Key Coach Tasks** \u2013 missing; should define: class prep, member follow-ups, development time allocation, incident reporting\n- **Coaching Development Roadmap** \u2013 missing; needs: progression milestones, skill assessments, mentorship pairing, training cadence\n- **30-Day Goals** \u2013 missing; likely should sit inside Member Onboarding"
+    "coo_evaluation": "# SOP Review: The Forge Belfast\n\n## **Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 nothing covers induction flow, goal-setting capture, fitness assessment, waiver/consent, first class experience, or accountability check-ins (critical retention lever in first 30 days)\n- **Churn & Cancellation** \u2013 no win-back protocol, pause-to-cancel progression, exit interview, or re-engagement trigger points\n- **Member Check-ins** \u2013 no cadence/owner for touchpoints post-onboarding; relies on coach memory, not system\n- **Referral Programme** \u2013 no tracking, incentive structure, or fulfilment SOP (easy revenue multiplier if structured)\n- **GDPR & Data Privacy** \u2013 no consent workflows, retention/deletion protocol, or breach response (legal/compliance risk)\n- **Coaching Development** \u2013 no progression path, skill certification, performance review, or upskilling calendar\n- **Class Quality Audit** \u2013 no standardised observation, feedback loop, or remediation process (consistency = retention)\n- **Health & Safety Incident Response** \u2013 injury reporting, follow-up, insurance notif protocol missing\n- **Financial Controls** \u2013 no month-end close, payment reconciliation, or refund approval process documented\n- **Complaints & Escalations** \u2013 no triage, response SLA, or resolution log\n\n## **Needs updating**\n\n- **Weekly Key Coach Tasks** \u2013 add clarity on onboarding ownership, check-in frequency, member outcome tracking accountability\n- **Member Outcomes** \u2013 currently vague; needs measurable goal templates, tracking cadence, celebration/milestone triggers\n- **30 Day Goals** \u2013 likely incomplete; needs link to onboarding, retention metric definition, coach accountability\n- **Milestone Achievements** \u2013 no detail on what triggers recognition, who owns communication, member experience design\n- **Marketing"
   },
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [],
+    "unreplied_dms": [
+      {
+        "user_id": "U0BLXE1KQQH",
+        "text": "Hey julie, try this new password: 8BP2X5EVVT&E8nJ&!",
+        "hours": 3,
+        "name": "Julie Lapaz"
+      }
+    ],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -5710,7 +5704,7 @@
     }
   },
   "kpi": {
-    "advice": "# THE FORGE \u2014 FRACTIONAL CFO ACTIONABLE PLAN\n\n## REVENUE TRENDS & CRISIS ALERT\n\n**Last 3 months (Sep\u2013Oct) vs prior 3 (Jun\u2013Aug):**\n- Sep: \u00a322,016 (peak)\n- Oct: \u00a317,773 (down 19%)\n- Jun\u2013Aug average: \u00a317,700\n- Oct revenue has *collapsed* vs Sep; churn is creeping back up (4.0% is better, but Sep was 6.2%)\n- **Rev/member dropped to \u00a3108 in Oct** \u2014 lowest on record. You're carrying 165 members but extracting less per head than ever.\n\n**The single biggest problem:** Your pricing or service mix is broken. Members are either downgrading to lower-tier passes, or you're acquiring low-spend members (intro pricing not converting).\n\n---\n\n## (1) INCREASE REVENUE \u2014 IMMEDIATE ACTIONS\n\n- **Audit the member cohort.** Sep peak (\u00a322k on 159 members = \u00a3138/member) vs Oct trough (\u00a317.7k on 165 members = \u00a3108). You added 6 members but lost \u00a34.2k revenue. **What changed in October new joiner pricing, class mix, or retention incentives?** Find the Sept cohort behaviour and replicate it.\n\n- **Re-price or upsell immediately.** If churn is under control (4%), the problem is *not* losing people; it's that new/retained members aren't on premium tiers. Introduce a \"peak-time unlimited\" tier at \u00a365\u201370/month (test it on 20 members). Current blended rate suggests most are on basic passes. **Target: return Rev/member to \u00a3135+ by November (\u00a322k+ on 165 members).**\n\n- **Fill Aug\u2013Oct quiet slots with off-peak incentives.** You have capacity (165 members, likely <70 peak-time slots filled). Launch \"buddy passes\" (member referral rebate of \u00a310/month for each live referral) and partner pricing with local corporates (block 5\u201310 subsidised memberships at \u00a345/month, you net \u00a335/member; they drive daytime attendance).\n\n- **Capture non-membership revenue.** No PT, retail, or class-card revenue showing. Introduce 6-week \"strength fundamentals\" course (\u00a3120 per member, run 1\u00d7 monthly = 10\u201315 sign-ups = \u00a31.2\u20131.8k/month). Retail: basic supplements/water bottles/apparel (20% gross margin, stock on consignment).\n\n---\n\n##",
+    "advice": "# The Forge \u2014 Fractional CFO Action Plan\n\n## REVENUE \u2014 URGENT PRIORITY\n\n\u2022 **Fix the \u00a3/member collapse.** Rev/member dropped from \u00a3145 (July) \u2192 \u00a394 (Nov). With 176 active members, you're generating \u00a394 per head; that's 35% below July's rate on the same headcount. This isn't membership growth working\u2014it's rate dilution or class-mix shift. **Action: audit pricing tiers immediately. Are new joiners on starter rates? Are card-users (PT/class packs) underrepresented in Nov vs July? Raise starter rates by \u00a310\u201315/month or enforce 3-month minimum contracts to fix this leak.**\n\n\u2022 **Churn collapsed in November (1.3%) but revenue didn't recover.** You're retaining members but not collecting full value. **Action: run a cohort analysis\u2014what's the join date of the Nov 176? If heavy Sept/Oct joins at discount rates, that's your \u00a3/member problem. Plan a price rise for Dec or Jan, grandfathered for existing members; new joins at full rate (target \u00a335/month minimum for base membership).**\n\n\u2022 **Last 3 months (Sept\u2013Nov: \u00a316,752 avg) vs prior 3 (June\u2013Aug: \u00a317,366 avg) is flat-to-declining despite headcount +176 \u2192 +165 to now.** Revenue should scale with headcount; it's not. **Action: introduce upsells\u2014PT blocks (3\u00d7\u00a340 = \u00a3120), nutrition plans (\u00a315/month add-on), class bundles (peak-time vs off-peak pricing). Target: +\u00a32\u20133k/month from upsells within 60 days.**\n\n\u2022 **September (\u00a322k) was an anomaly; don't assume it's repeatable without digging the cause.** Was it a New Year surge, corporate partnership, or class launch? **Action: replicate that month's acquisition and retention tactics explicitly.**\n\n---\n\n## EXPENSES \u2014 SECONDARY PRIORITY (pending revenue fix)\n\n\u2022 **No cash-out data provided, so flag this blind spot: get Starling statements exported immediately.** You can't optimise costs without knowing payroll, rent, utilities, supplier spend month-on-month. **Action: by EOW, categorise all outflows Aug\u2013Nov. If payroll is >50% of revenue (likely, given studio relocation), model a part-time instructor mix or class-on-demand model to flex headcount with member numbers.**\n\n\u2022 **Headcount +45 members (121\u2192176 from April, excluding relocation) but revenue flat (\u00a316.",
     "advice_source": "live"
   },
   "staff": {
@@ -5875,7 +5869,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's Build: Lower (20 sessions/month) immediately.** This is her biggest commitment and JoJo already runs 24 Build: Upper. Split Lower between JoJo and Eilis to build Eilis's confidence and avoid over-relying on one coach for strength programming.\n\n\u2022 **Move Grace's Strongevity (5 sessions) to JoJo.** JoJo already runs 7; consolidating this class with one coach improves consistency and frees Grace entirely from class delivery.\n\n\u2022 **Shift remaining ad-hoc classes (Circuits, Engine, Build: Full Body) to Eilis.** She has capacity and is under-loaded compared to the team. This gives her variety and balances the workload.\n\n\u2022 **Reallocate Grace's small PT load (22 sessions/month equivalent across team).** Eilis is carrying 53 PTs; JoJo has 22. Consider moving 8\u201310 of Eilis's existing clients to JoJo to even the split and reduce Eilis's dependency on 1:1 work, which crowds her class schedule.\n\n\u2022 **Body Composition scans are not coaching time \u2014 stop counting them against capacity.** This removes 35 \"phantom\" sessions from the workload and shows the true picture: Eilis is at ~100 real sessions, JoJo ~100, Grace ~15. Eilis is genuinely over-loaded on PT; JoJo and Eilis should split class delivery more evenly.\n\n\u2022 **Protect Eilis from Tuesday delivery** (she's not ready); keep JoJo as the technical anchor on that day, but ensure her other days aren't swamped to compensate.",
+    "advice": "\u2022 **Move Grace's Elevate and No Sweat Intro to Eilis.** Grace ran 3 Elevate and 3 No Sweat Intro last month. Eilis already delivers both; absorbing these keeps onboarding and low-intensity programming consistent and removes coaching from the founder entirely.\n\n\u2022 **Shift Grace's Circuits and Mobility to JoJo.** One Circuits and one Mobility class monthly is minimal lift. JoJo can fold these into the timetable without strain and covers the final gap in Grace's schedule.\n\n\u2022 **Redistribute JoJo's Personal Training load to Eilis.** JoJo ran 13 PTs last month on top of 110 classes. Eilis is already delivering 48 PTs and has capacity; moving 6\u20138 of JoJo's PTs to Eilis balances the team and uses Eilis's strength (1:1 coaching) more effectively.\n\n\u2022 **Ring-fence Strongevity and Build: Upper for JoJo only.** Both are technical classes JoJo owns. This clarifies her unique role and prevents any other coach becoming a single point of failure on these programmes.\n\n\u2022 **Add Plate classes to JoJo's rota.** Eilis ran only 7 Plate sessions last month. JoJo can take 1\u20132 per week to build redundancy in this class and free Eilis for more PT and foundational classes.\n\n\u2022 **Confirm Tuesday coverage is locked to JoJo.** This is already the case and should remain non-negotiable; it's the most technically demanding day and JoJo is the only coach equipped to lead it.",
     "period": "November 2026"
   },
   "asana": {
@@ -8787,7 +8781,7 @@
         "top_days": [
           {
             "day": "Tuesday",
-            "count": 704
+            "count": 723
           },
           {
             "day": "Monday",
@@ -8831,7 +8825,7 @@
         "top_classes": [
           {
             "name": "Build: Upper",
-            "count": 610
+            "count": 629
           },
           {
             "name": "Build: Lower",
@@ -8885,9 +8879,9 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 103,
-            "sessions": 10,
-            "avg": 10.3,
+            "count": 114,
+            "sessions": 11,
+            "avg": 10.4,
             "label": "Tuesday 10am Build: Upper"
           },
           {
@@ -8927,13 +8921,13 @@
             "label": "Thursday 7am Build: Full Body"
           },
           {
-            "day": "Tuesday",
-            "time": "7am",
-            "name": "Build: Upper",
-            "count": 118,
-            "sessions": 12,
+            "day": "Monday",
+            "time": "11am",
+            "name": "Strongevity",
+            "count": 108,
+            "sessions": 11,
             "avg": 9.8,
-            "label": "Tuesday 7am Build: Upper"
+            "label": "Monday 11am Strongevity"
           }
         ],
         "bottom_slots": [
@@ -8992,7 +8986,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3096
+        "total_attended": 3115
       },
       "last_30_days": {
         "top_days": [
@@ -9002,7 +8996,7 @@
           },
           {
             "day": "Tuesday",
-            "count": 235
+            "count": 254
           },
           {
             "day": "Wednesday",
@@ -9036,7 +9030,7 @@
           },
           {
             "day": "Tuesday",
-            "count": 235
+            "count": 254
           }
         ],
         "top_classes": [
@@ -9046,7 +9040,7 @@
           },
           {
             "name": "Build: Upper",
-            "count": 207
+            "count": 226
           },
           {
             "name": "Build: Full Body",
@@ -9105,19 +9099,10 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 34,
-            "sessions": 3,
-            "avg": 11.3,
-            "label": "Tuesday 10am Build: Upper"
-          },
-          {
-            "day": "Tuesday",
-            "time": "7am",
-            "name": "Build: Upper",
-            "count": 42,
+            "count": 45,
             "sessions": 4,
-            "avg": 10.5,
-            "label": "Tuesday 7am Build: Upper"
+            "avg": 11.2,
+            "label": "Tuesday 10am Build: Upper"
           },
           {
             "day": "Tuesday",
@@ -9136,6 +9121,15 @@
             "sessions": 4,
             "avg": 10.2,
             "label": "Tuesday 5pm Build: Upper"
+          },
+          {
+            "day": "Tuesday",
+            "time": "7am",
+            "name": "Build: Upper",
+            "count": 50,
+            "sessions": 5,
+            "avg": 10.0,
+            "label": "Tuesday 7am Build: Upper"
           },
           {
             "day": "Thursday",
@@ -9203,16 +9197,16 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 997
+        "total_attended": 1016
       },
-      "suggestion": "**For quiet studio gaps (between PT sessions and classes):**\n\n1. **Host a Friday \"Strength Lab\" drop-in block (30 mins, 6\u20138 people max)** \u2014 book the studio 30 mins before your quietest day's first class; charge \u00a38\u201310 as a pay-per-session add-on for members wanting focused barbell work. Captures Friday momentum without cannibalizing scheduled classes.\n\n2. **Add a Saturday 10am \"Mobility + Coffee\" workshop (45 mins)** \u2014 your quietest day has real estate to fill; pair it with a social element and light refreshments to draw partners/friends who don't normally attend gym classes, then expose them to your busy classes.\n\n**For quieter classes (Barbelle, Capacity, Engine, Plate, Circuits):**\n\n3. **Move Barbelle to Tuesday evening (your busiest day) and rebrand it as \"Barbell Basics for Busy Women\"** \u2014 position it as a 4-week skill-builder before jumping into Build classes; invite Lower/Upper attendees via email with a free first session to create pipeline traffic.\n\n4. **Create a \"Plate Challenge\" incentive:** offer members who attend 4 Plate classes in 6 weeks a free PT session or month discount \u2014 Plate is your lowest-attendance class;",
+      "suggestion": "**Fill quiet studio time:**\n\n1. **Launch a Friday evening \"Strength Skills\" workshop series** (30-45 min, paid add-on or membership tier perk) targeting the Build: Upper/Lower regulars\u2014teach technique refinement, programming basics, or lifting common mistakes. Friday attendance is weakest; this gives existing fans a reason to return and fills the gap between afternoon PT blocks and evening classes.\n\n2. **Open Saturday mornings for a rotating \"Drop-in Conditioning\" slot** (45 min, first-come walk-in friendly) on weeks when PT isn't fully booked. Saturday is your quietest day overall; a low-commitment, results-focused format appeals to members juggling weekend schedules and doesn't compete with existing classes.\n\n**Lift the quieter classes:**\n\n3. **Rebrand and timeslot-shift Barbelle, Engine, and Capacity:** These three are critically undersubscribed. Test moving one to a proven busy day (Monday/Tuesday evening) with a 2-week \"try free\" invite sent to Build: Upper/Lower attendees\u2014position it as a complementary skill (e.g., \"Build strength, train athleticism\"). Alternatively, run a one-off \"Intro to [Class Name]\" session so new members understand the value proposition before committing.",
       "capacity": [
         {
           "name": "Build: Upper",
           "sessions": 78,
           "cap": 12,
-          "avg_attending": 9.9,
-          "fill_rate": 83,
+          "avg_attending": 9.8,
+          "fill_rate": 82,
           "status": "healthy"
         },
         {
@@ -9568,39 +9562,11 @@
         "last_seen": "2026-11-13"
       },
       {
-        "id": 13608450,
-        "name": "Caroline Stinson",
-        "membership": "Elevate",
-        "days_absent": 12,
-        "last_seen": "2026-11-19"
-      },
-      {
-        "id": 12999713,
-        "name": "Catherine Finney",
-        "membership": "Empower",
-        "days_absent": 11,
-        "last_seen": "2026-11-20"
-      },
-      {
         "id": 12162382,
         "name": "Catherine Gavin",
         "membership": "8 PT Sessions",
         "days_absent": 134,
         "last_seen": "2026-07-20"
-      },
-      {
-        "id": 13851559,
-        "name": "Celia Currie",
-        "membership": "4 PT Sessions",
-        "days_absent": 14,
-        "last_seen": "2026-11-17"
-      },
-      {
-        "id": 7209125,
-        "name": "Christine Calvin",
-        "membership": "Evolve",
-        "days_absent": 11,
-        "last_seen": "2026-11-20"
       },
       {
         "id": 11546736,
@@ -9629,13 +9595,6 @@
         "membership": "Empower",
         "days_absent": 17,
         "last_seen": "2026-11-14"
-      },
-      {
-        "id": 11100381,
-        "name": "Elaine Adair",
-        "membership": "Elevate",
-        "days_absent": 13,
-        "last_seen": "2026-11-18"
       },
       {
         "id": 13542031,
@@ -9727,6 +9686,41 @@
         "membership": "4 PT Sessions",
         "days_absent": 36,
         "last_seen": "2026-10-26"
+      },
+      {
+        "id": 13390194,
+        "name": "Louise Farley",
+        "membership": "Empower",
+        "days_absent": 14,
+        "last_seen": "2026-11-17"
+      },
+      {
+        "id": 13094545,
+        "name": "Lyn Chestnutt",
+        "membership": "Strongevity Membership",
+        "days_absent": 13,
+        "last_seen": "2026-11-18"
+      },
+      {
+        "id": 14223099,
+        "name": "Maelisa Cunning",
+        "membership": "Strongevity",
+        "days_absent": 27,
+        "last_seen": "2026-11-04"
+      },
+      {
+        "id": 14166374,
+        "name": "Michelle Taggart",
+        "membership": "6 Week Jumpstart",
+        "days_absent": 14,
+        "last_seen": "2026-11-17"
+      },
+      {
+        "id": 7561270,
+        "name": "Mollie McGregor",
+        "membership": "Elevate",
+        "days_absent": 88,
+        "last_seen": "2026-09-04"
       }
     ],
     "celebrations": {
@@ -9955,7 +9949,7 @@
         {
           "name": "Anne Forgrave",
           "date": "2026-12-02",
-          "status": "registered"
+          "status": "not_registered"
         }
       ]
     },
@@ -11573,119 +11567,119 @@
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "x",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "EXTERNAL: Refine our funnel landing pages to make it very clear what we offer, look at common questions",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Implement internal member feedback system (simple monthly form or post-class check-in)\n",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Write SOP's for membership members, personal training members, fuel forward, well75, strongevity. Every service should have a clear SOP.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Establish a consistent social media content calendar with 3\u20134 posts/week planned in advance",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Schedule regular videography sessions every 8 weeks with Jordan",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Revisit systemize automations for 6 week trial enquiries",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Finalise and document weekly action checklist for each role (JoJo, Eilis, Sarah) with KPIs they own",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Run team vision session \u2014 share the SSO, 90-day plan, and each person's lane clearly",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Audit workload distribution \u2014 identify who is over-stretched and rebalance over first 30 days",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Decrease costs by 10%",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Update Monthly finance KPI's",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Start Financial Forecasting",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Map profitability of each service (classes vs PT vs add-ons) \u2014 build a simple per-service P&L",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Audit all active systemize automations \u2014 remove duplicates, confirm enquiry-to-trial flow works end to end.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Pick 3 repetitive tasks and build an AI automation",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       },
       {
         "Action": "Start Cyber security for forge website",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Before you build it, map your actual revenue:**\nRun a quick audit this week\u2014list every service you currently sell (classes, PT, nutrition coaching, challenges, etc.) and what members actually pay. You'll probably find inconsistency. That's what you're fixing.\n\n**Structure it in two separate documents with different jobs:**\n- **Coach menu:** Shows them what to sell, upsell logic, and commission (if applicable). Make this your sales playbook\u2014coaches need clarity on *why* to pitch each service.\n- **Member menu:** This is marketing. Lead with the outcome (not the feature). \"Transform your strength in 12 weeks\" beats \"12-week program.\" Include clear pricing and what's bundled vs. add-on.\n\n**Price anchoring\u2014do this tactically:**\nPut your most popular/profitable service in the middle of your pricing range, not at the top. This makes it the perceived \"sweet spot.\" If your PT is \u00a340/session, don't lead with that\u2014lead with class + nutrition coaching bundle at a mid-tier price that makes PT the logical upgrade.\n\n**Make it decision-ready, not aspirational:**\nInclude exactly what happens when someone buys (first step, timing, who contacts them). Vague menus kill conversions. \"Personal training package includes: 1 consultation, 4 sessions monthly, form checks\" is better than \"personalized coaching.\"\n\n**Version it for your three conversion moments:**\nPrint versions for gym floor (walk-ins), digital for social/website, and a one-pager for coaches to carry. Same info, different contexts.\n\n**How to execute:** Sketch this out in a spreadsheet today, review with your top"
+        "advice": "# Service Menu Build \u2014 Tactical Execution\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor with a coach. List every service members currently pay for or ask about (classes, 1-1 coaching, nutrition plans, assessments, challenges, etc.). Don't design from a blank sheet \u2014 capture what's already generating revenue or demand. This is your starting point, not your starting point.\n\n**2. Split into two brutal documents, not one**\n*Coach version*: What can they sell/deliver, margins on each, what skill level it requires, how long it takes. *Member version*: Benefits-first language (\"gain strength,\" not \"10 sessions of S&C\"), pricing anchored to pain point (e.g., \"12-week body comp challenge \u00a3297\" beats \"coaching packages\"). The coach menu is your operation manual; the member one is your sales tool.\n\n**3. Price ruthlessly by looking outward, not inward**\nCheck 3 competitor gyms in Belfast + 2 premium women's gyms elsewhere (Dublin, Manchester). Note their pricing for equivalent services. Price 10-15% *above* them if your brand positioning is premium/results-driven, or match if you're convenience-focused. Don't cost-plus; market-set. Members don't care what it costs you to deliver.\n\n**4. Build in tiering and upsell sequences**\nEntry option (low friction): e.g., single class, 1-1 assessment. Mid: monthly coaching packages. Premium: bundled packages (coaching + nutrition + community challenges). List them in order. This shapes your sales conversations and prevents underpricing.\n\n**5. Assign pricing + launch date to a single person"
       }
     ]
   },
