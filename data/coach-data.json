@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:01:03.241682+00:00",
+  "generated_at": "2026-12-04T22:29:52.445755+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4551,7 +4551,7 @@
       {
         "user_id": "U0BLXE1KQQH",
         "text": "Hi Coach <@U05P1R84NKS> just following up with the payment for November invoice. When you have a moment! Thank you.",
-        "hours": 6,
+        "hours": 13,
         "name": "Julie Lapaz"
       }
     ],
@@ -7803,12 +7803,12 @@
             "count": 563
           },
           {
-            "day": "Thursday",
-            "count": 444
+            "day": "Friday",
+            "count": 449
           },
           {
-            "day": "Friday",
-            "count": 429
+            "day": "Thursday",
+            "count": 444
           }
         ],
         "bottom_days": [
@@ -7817,12 +7817,12 @@
             "count": 271
           },
           {
-            "day": "Friday",
-            "count": 429
-          },
-          {
             "day": "Thursday",
             "count": 444
+          },
+          {
+            "day": "Friday",
+            "count": 449
           },
           {
             "day": "Wednesday",
@@ -7997,7 +7997,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3128
+        "total_attended": 3148
       },
       "last_30_days": {
         "top_days": [
@@ -8019,7 +8019,7 @@
           },
           {
             "day": "Friday",
-            "count": 126
+            "count": 146
           }
         ],
         "bottom_days": [
@@ -8029,7 +8029,7 @@
           },
           {
             "day": "Friday",
-            "count": 126
+            "count": 146
           },
           {
             "day": "Thursday",
@@ -8076,6 +8076,10 @@
             "count": 15
           },
           {
+            "name": "Life Sized Monopoly",
+            "count": 20
+          },
+          {
             "name": "Engine",
             "count": 40
           },
@@ -8090,10 +8094,6 @@
           {
             "name": "Plate",
             "count": 71
-          },
-          {
-            "name": "Strongevity",
-            "count": 74
           }
         ],
         "top_slots": [
@@ -8208,7 +8208,7 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 1040
+        "total_attended": 1060
       },
       "suggestion": "**For quiet studio gaps:**\n\n1. Launch a paid \"Open Studio\" block (30-45 mins) on Friday and Saturday mornings when foot traffic is lowest \u2014 position it as flexible strength or cardio time for members who want to train outside scheduled classes, charging a small add-on fee or including it in premium memberships.\n\n2. Run a weekly \"Intro to Barbelle\" workshop (30 mins, capped at 8 people) on a quiet Friday or Saturday slot \u2014 Barbelle has only 35 attendees in 90 days, so a beginner-focused session with one-to-one form coaching could lower the barrier to entry and build habit starters.\n\n**For quieter classes (Capacity, Engine, Plate, Circuits):**\n\n3. Test moving **Capacity** or **Engine** to a Monday or Tuesday slot (your peak days) instead of their current time \u2014 quieter classes often struggle partly due to timing, and shifting them into high-traffic windows can increase walk-in participation and momentum.",
       "capacity": [
@@ -8557,13 +8557,6 @@
     ],
     "at_risk": [
       {
-        "id": 13849543,
-        "name": "Breanna Gaston",
-        "membership": "1:2 Personal Training (With Friend/Family Member)",
-        "days_absent": 21,
-        "last_seen": "2026-11-13"
-      },
-      {
         "id": 12162382,
         "name": "Catherine Gavin",
         "membership": "8 PT Sessions",
@@ -8655,13 +8648,6 @@
         "last_seen": "2026-07-20"
       },
       {
-        "id": 11212636,
-        "name": "Lesley Greehy",
-        "membership": "4 PT Sessions",
-        "days_absent": 23,
-        "last_seen": "2026-11-11"
-      },
-      {
         "id": 13507202,
         "name": "Linda Greer",
         "membership": "6 Week Jumpstart",
@@ -8730,6 +8716,20 @@
         "membership": "4 Class Pass",
         "days_absent": 74,
         "last_seen": "2026-09-21"
+      },
+      {
+        "id": 7775785,
+        "name": "Sarah Sandford",
+        "membership": "Empower",
+        "days_absent": 34,
+        "last_seen": "2026-10-31"
+      },
+      {
+        "id": 12082042,
+        "name": "Sharon Smyth",
+        "membership": "Elevate",
+        "days_absent": 48,
+        "last_seen": "2026-10-17"
       }
     ],
     "celebrations": {
@@ -10933,17 +10933,10 @@
         "total": "\u00a316.00",
         "items": [],
         "title": "T-Shirt Studio order"
-      },
-      {
-        "date": "2024-12-04",
-        "order_no": "",
-        "total": "\u00a334.50",
-        "items": [],
-        "title": "T-Shirt Studio order"
       }
     ],
-    "count": 90,
-    "total_spend": 9379.4,
+    "count": 89,
+    "total_spend": 9344.9,
     "matched_query": "from:contact@tshirtstudio.com newer_than:730d subject:\"Confirmation of your TShirt Studio order\""
   },
   "moves": [
@@ -14556,6 +14549,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Cancelled event: Lunch at Cloth Ear @ Sat 5 Dec 2026 1:30pm - 2:30pm (GMT) (Coach JoJo)",
+        "snippet": "Lunch at Cloth Ear This event has been cancelled and removed from your calendar. When Saturday 5 Dec 2026 \u22c5 1:30pm \u2013 2:30pm (British Time) Location The Cloth Ear, The Merchant Hotel, 16 Skipper St,",
+        "id": "1a2430c53164e7ec"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Fri 4 Dec",
         "snippet": "JoJo, nothing due today, but 1 overdue. Overdue Employment form filled out (1 day late) \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
         "id": "1a23fd965b8cfc24"
@@ -14607,12 +14606,6 @@
         "subject": "Your Forge tasks \u2014 Thu 3 Dec",
         "snippet": "Hi JoJo \u2014 1 due today, nothing overdue. Today Employment form filled out \u2014 from Grace Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
         "id": "1a23ab391f4e420e"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Wed 2 Dec",
-        "snippet": "JoJo, nothing due today, 1 for tomorrow. Today Nothing due today. Tomorrow Employment form filled out \u2014 from Grace Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
-        "id": "1a2358d54b21b608"
       }
     ],
     "important": [

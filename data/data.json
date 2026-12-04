@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:01:03.241682+00:00",
+  "generated_at": "2026-12-04T22:29:52.445755+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,20 +7,10 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-12-04",
-    "event_count": 6,
+    "event_count": 5,
     "urgent_count": 2,
     "enquiry_count": 0,
     "calendar": [
-      {
-        "title": "Life Sized Monopoly",
-        "time": "7:00pm",
-        "start_raw": "2026-12-04T19:00:00Z",
-        "day": "Today",
-        "attendees": [],
-        "description": "",
-        "location": "",
-        "prep": "Prepare Monopoly board, tokens, dice, play money; confirm participant count and rules."
-      },
       {
         "title": "Cocktails Merchant",
         "time": "12:30pm",
@@ -32,7 +22,7 @@
         ],
         "description": "",
         "location": "The Merchant Hotel, 16 Skipper St, Belfast BT1 2DZ, UK",
-        "prep": "Confirm merchant location, menu options, dietary requirements; arrange transport if needed."
+        "prep": "Prepare Monopoly board, tokens, dice, play money; confirm participant count and rules."
       },
       {
         "title": "Coaches Xmas Lunch & Cocktails",
@@ -45,20 +35,17 @@
         ],
         "description": "",
         "location": "Belfast, UK",
-        "prep": "Brief coaches on timing; confirm headcount and dietary needs with venue."
+        "prep": "Confirm merchant location, menu options, dietary requirements; arrange transport if needed."
       },
       {
-        "title": "Lunch at Cloth Ear",
-        "time": "1:30pm",
-        "start_raw": "2026-12-05T13:30:00Z",
+        "title": "Untitled",
+        "time": "1:00pm",
+        "start_raw": "2026-12-05T13:00:00Z",
         "day": "Tomorrow",
-        "attendees": [
-          "jojo@theforge.pt",
-          "eilis@theforge.pt"
-        ],
+        "attendees": [],
         "description": "",
-        "location": "The Cloth Ear, The Merchant Hotel, 16 Skipper St, Belfast BT1 2DZ, UK",
-        "prep": "Confirm reservation; check menu and any dietary requirements with attendees."
+        "location": "",
+        "prep": "Brief coaches on timing; confirm headcount and dietary needs with venue."
       },
       {
         "title": "Kingpins curling",
@@ -68,7 +55,7 @@
         "attendees": [],
         "description": "Ref: BK10105620",
         "location": "King Pins, The Keep, Castle Ln, Belfast BT1 5DG, UK",
-        "prep": "Confirm booking reference BK10105620; arrange transport and check curling shoe sizes."
+        "prep": "Confirm reservation; check menu and any dietary requirements with attendees."
       },
       {
         "title": "Dan at girls Xmas night",
@@ -80,10 +67,20 @@
         ],
         "description": "",
         "location": "",
-        "prep": ""
+        "prep": "Confirm booking reference BK10105620; arrange transport and check curling shoe sizes."
       }
     ],
     "urgent": [
+      {
+        "from": "Dumpling Library",
+        "from_raw": "Dumpling Library <Info@dumplinglibrary.co.uk>",
+        "subject": "Reservation Confirmation for Dumpling Library",
+        "snippet": "Dumpling Library Reservation Confirmation Dear Grace Smith This email is to confirm your booking at Dumpling Library on Saturday, 5 December 2026 at 1:00 PM. Your booking details are below: Ref:",
+        "id": "1a243056ecbb89d0",
+        "thread_id": "1a243056ecbb89d0",
+        "msg_count": 1,
+        "draft_id": "r-124176963162755463"
+      },
       {
         "from": "S\u00f3 Soy",
         "from_raw": "\"S\u00f3 Soy\" <store+11231494225@t.shopifyemail.com>",
@@ -92,15 +89,6 @@
         "id": "1a23b9ffe006696f",
         "thread_id": "1a23b9ff241ab28f",
         "msg_count": 2
-      },
-      {
-        "from": "jordan swain",
-        "from_raw": "jordan swain <jordanswain23@gmail.com>",
-        "subject": "Booking",
-        "snippet": "Hey Grace, That&#39;s all good for Monday and Wednesday. I will see you on Monday Cheers, Jordan On 26 Nov 2026, at 11:06, Grace Smith &lt;grace@theforge.pt&gt; wrote: Hi Jordan, Monday stays the same,",
-        "id": "1a21dfbd66834dfc",
-        "thread_id": "1a1776e916c762f4",
-        "msg_count": 10
       }
     ],
     "important": [
@@ -116,9 +104,9 @@
       "by_email": {
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
+        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -211,19 +199,10 @@
   },
   "ghl": [
     {
-      "name": "Jo",
-      "channel": "Phone",
-      "message": "https://www.instagram.com/reel/Dgps4qChnVB/",
-      "age": "1h ago",
-      "unread": 2,
-      "conv_id": "SSmsaXAmGesXC4DA1BV3",
-      "contact_id": "xa3rPNDLcMKM9VtjK91V"
-    },
-    {
       "name": "Sybil M Langford-Donaghy",
       "channel": "Phone",
       "message": "Congratulations Chrissie \ud83d\udc4f\ud83d\udc4f",
-      "age": "4h ago",
+      "age": "12h ago",
       "unread": 2,
       "conv_id": "t9JvqkQDXaZdMW6thGo7",
       "contact_id": "z8bzq6wfHYXeMyDqGuHc"
@@ -232,7 +211,7 @@
       "name": "Louise Feeney",
       "channel": "Phone",
       "message": "Morning Grace. Hope you are well. Apologies for only coming back now but I have been down with the flu all week. I hope to feel a bit better today. Thank you for reaching out. I have been so lazy in t",
-      "age": "5h ago",
+      "age": "12h ago",
       "unread": 1,
       "conv_id": "fdJeDFQ7Sjwy66sduwlS",
       "contact_id": "DosasivyG6RltgFqYDVr"
@@ -241,7 +220,7 @@
       "name": "Pat McTaggart",
       "channel": "Phone",
       "message": "Oh I'll be back Grace, but will leave it till after Xmas lol.",
-      "age": "5h ago",
+      "age": "13h ago",
       "unread": 1,
       "conv_id": "Wq79pHZLoFsu3j6ewchD",
       "contact_id": "jULsPvWBiJ2aK2e0ON88"
@@ -250,7 +229,7 @@
       "name": "deewall123",
       "channel": "Phone",
       "message": "\ud83d\udc4f",
-      "age": "16h ago",
+      "age": "1d ago",
       "unread": 0,
       "conv_id": "WkTXpzOpItdDmehR5ZeD",
       "contact_id": "FdQuIFhbjArKOVoh7V1c"
@@ -259,7 +238,7 @@
       "name": "Sarah Lacey Nourish & Nurture",
       "channel": "Phone",
       "message": "I shared this last week \ud83e\udd23 says it all really \ud83d\ude34\ud83e\udd23",
-      "age": "17h ago",
+      "age": "1d ago",
       "unread": 0,
       "conv_id": "W90aJ5iCLVIseGdlMpMQ",
       "contact_id": "blYbXPTP7W1X7LzQVrFM"
@@ -5474,7 +5453,7 @@
       {
         "user_id": "U0BLXE1KQQH",
         "text": "Hi Coach <@U05P1R84NKS> just following up with the payment for November invoice. When you have a moment! Thank you.",
-        "hours": 6,
+        "hours": 13,
         "name": "Julie Lapaz"
       }
     ],
@@ -8730,12 +8709,12 @@
             "count": 563
           },
           {
-            "day": "Thursday",
-            "count": 444
+            "day": "Friday",
+            "count": 449
           },
           {
-            "day": "Friday",
-            "count": 429
+            "day": "Thursday",
+            "count": 444
           }
         ],
         "bottom_days": [
@@ -8744,12 +8723,12 @@
             "count": 271
           },
           {
-            "day": "Friday",
-            "count": 429
-          },
-          {
             "day": "Thursday",
             "count": 444
+          },
+          {
+            "day": "Friday",
+            "count": 449
           },
           {
             "day": "Wednesday",
@@ -8924,7 +8903,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3128
+        "total_attended": 3148
       },
       "last_30_days": {
         "top_days": [
@@ -8946,7 +8925,7 @@
           },
           {
             "day": "Friday",
-            "count": 126
+            "count": 146
           }
         ],
         "bottom_days": [
@@ -8956,7 +8935,7 @@
           },
           {
             "day": "Friday",
-            "count": 126
+            "count": 146
           },
           {
             "day": "Thursday",
@@ -9003,6 +8982,10 @@
             "count": 15
           },
           {
+            "name": "Life Sized Monopoly",
+            "count": 20
+          },
+          {
             "name": "Engine",
             "count": 40
           },
@@ -9017,10 +9000,6 @@
           {
             "name": "Plate",
             "count": 71
-          },
-          {
-            "name": "Strongevity",
-            "count": 74
           }
         ],
         "top_slots": [
@@ -9135,7 +9114,7 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 1040
+        "total_attended": 1060
       },
       "suggestion": "**For quiet studio gaps:**\n\n1. Launch a paid \"Open Studio\" block (30-45 mins) on Friday and Saturday mornings when foot traffic is lowest \u2014 position it as flexible strength or cardio time for members who want to train outside scheduled classes, charging a small add-on fee or including it in premium memberships.\n\n2. Run a weekly \"Intro to Barbelle\" workshop (30 mins, capped at 8 people) on a quiet Friday or Saturday slot \u2014 Barbelle has only 35 attendees in 90 days, so a beginner-focused session with one-to-one form coaching could lower the barrier to entry and build habit starters.\n\n**For quieter classes (Capacity, Engine, Plate, Circuits):**\n\n3. Test moving **Capacity** or **Engine** to a Monday or Tuesday slot (your peak days) instead of their current time \u2014 quieter classes often struggle partly due to timing, and shifting them into high-traffic windows can increase walk-in participation and momentum.",
       "capacity": [
@@ -9484,13 +9463,6 @@
     ],
     "at_risk": [
       {
-        "id": 13849543,
-        "name": "Breanna Gaston",
-        "membership": "1:2 Personal Training (With Friend/Family Member)",
-        "days_absent": 21,
-        "last_seen": "2026-11-13"
-      },
-      {
         "id": 12162382,
         "name": "Catherine Gavin",
         "membership": "8 PT Sessions",
@@ -9582,13 +9554,6 @@
         "last_seen": "2026-07-20"
       },
       {
-        "id": 11212636,
-        "name": "Lesley Greehy",
-        "membership": "4 PT Sessions",
-        "days_absent": 23,
-        "last_seen": "2026-11-11"
-      },
-      {
         "id": 13507202,
         "name": "Linda Greer",
         "membership": "6 Week Jumpstart",
@@ -9657,6 +9622,20 @@
         "membership": "4 Class Pass",
         "days_absent": 74,
         "last_seen": "2026-09-21"
+      },
+      {
+        "id": 7775785,
+        "name": "Sarah Sandford",
+        "membership": "Empower",
+        "days_absent": 34,
+        "last_seen": "2026-10-31"
+      },
+      {
+        "id": 12082042,
+        "name": "Sharon Smyth",
+        "membership": "Elevate",
+        "days_absent": 48,
+        "last_seen": "2026-10-17"
       }
     ],
     "celebrations": {
@@ -12194,17 +12173,10 @@
         "total": "\u00a316.00",
         "items": [],
         "title": "T-Shirt Studio order"
-      },
-      {
-        "date": "2024-12-04",
-        "order_no": "",
-        "total": "\u00a334.50",
-        "items": [],
-        "title": "T-Shirt Studio order"
       }
     ],
-    "count": 90,
-    "total_spend": 9379.4,
+    "count": 89,
+    "total_spend": 9344.9,
     "matched_query": "from:contact@tshirtstudio.com newer_than:730d subject:\"Confirmation of your TShirt Studio order\""
   },
   "marketing": null,
