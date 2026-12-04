@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:00:56.888021+00:00",
+  "generated_at": "2026-12-04T14:40:53.741670+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -249,7 +249,7 @@
         "check_ins": [
           true,
           true,
-          false,
+          true,
           false,
           false,
           false
@@ -262,8 +262,8 @@
         "conv_chat_done": false,
         "welcome_pack": false,
         "follow_up": "",
-        "missing_checkins": 2,
-        "completed_checkins": 2,
+        "missing_checkins": 1,
+        "completed_checkins": 3,
         "expected_checkins": 4,
         "paused": false,
         "pink_red": false,
@@ -277,9 +277,9 @@
         "goal": "No Form",
         "notes": "",
         "nutrition_sent": false,
-        "inbody_done": false,
+        "inbody_done": true,
         "check_ins": [
-          false,
+          true,
           false,
           false,
           false,
@@ -348,7 +348,7 @@
           true,
           true,
           true,
-          false,
+          true,
           false,
           false
         ],
@@ -360,8 +360,8 @@
         "conv_chat_done": false,
         "welcome_pack": false,
         "follow_up": "",
-        "missing_checkins": 3,
-        "completed_checkins": 3,
+        "missing_checkins": 2,
+        "completed_checkins": 4,
         "expected_checkins": 6,
         "paused": false,
         "pink_red": false,
@@ -892,7 +892,7 @@
       {
         "member": "Nicola Neill",
         "type": "missing_checkin",
-        "detail": "Missing 2 check-in(s) (on week 4)"
+        "detail": "Missing 1 check-in(s) (on week 4)"
       },
       {
         "member": "Nicola Neill",
@@ -4550,8 +4550,8 @@
     "unreplied_dms": [
       {
         "user_id": "U0BLXE1KQQH",
-        "text": "Good morning, Coach! Able to login now. Thank you for resetting the password",
-        "hours": 48,
+        "text": "Hi Coach <@U05P1R84NKS> just following up with the payment for November invoice. When you have a moment! Thank you.",
+        "hours": 5,
         "name": "Julie Lapaz"
       }
     ],
@@ -4893,7 +4893,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **JoJo is over-loaded at 123 sessions; redistribute Build classes and Strongevity.** Move Build: Lower and Build: Upper to Eilis on non-Tuesday days to balance the timetable and reduce JoJo's class load. This frees JoJo to focus on the technical Strongevity and Tuesday-specific coaching where she adds most value.\n\n\u2022 **Eilis is under-utilised in group classes\u2014expand her beyond Personal Training.** She has capacity to take more Elevate, Plate, and Full Body sessions. Gradually increase her class load to build confidence and reduce single-coach dependency on JoJo for the Build programme.\n\n\u2022 **Cover Grace's No Sweat Intro and Elevate sessions with Eilis and JoJo.** Split Grace's 3 No Sweat Intros between them (rotating responsibility), and absorb her 3 Elevate classes into the existing timetable. This removes Grace from delivery entirely.\n\n\u2022 **Stop treating Body Composition scans as coaching load.** Eilis currently does 9 and JoJo does 14. Assign these to any available team member (or create a rotation) to free up real coaching capacity for group classes and PT.\n\n\u2022 **Trial JoJo as sole Strongevity coach, but build Eilis as backup.** Strongevity is niche and technical; keep JoJo as primary, but have Eilis shadow or co-coach one session per month to develop her skills and create cover.\n\n\u2022 **Monitor Eilis's PT load (48 sessions).** This is high relative to her class load. Consider whether some PT clients could be managed in small groups or move to Build classes to diversify her income-earning activities and reduce burnout risk.",
+    "advice": "\u2022 **Redistribute Grace's classes immediately**: Her 10 sessions (Elevate, Circuits, Mobility, No Sweat Intro, Meet a Coach) should split between JoJo and Eilis. Eilis can take the softer-entry classes (Elevate, No Sweat Intro, Mobility); JoJo can absorb Circuits. This frees Grace completely and uses existing capacity.\n\n\u2022 **Rebalance JoJo and Eilis PT load**: JoJo is carrying 13 PT sessions whilst Eilis has 48 \u2014 that's backward. Shift 15\u201320 PT clients to JoJo to even the split. Eilis is over-loaded on 1:1s and should focus on class delivery where she's strong.\n\n\u2022 **Strip Body Composition Scans from coaching time**: The 14 scans JoJo and 9 Eilis are doing add 23 \"sessions\" that aren't coaching. Use admin time or brief members through a scan protocol so coaches aren't logged for these.\n\n\u2022 **Reduce JoJo's class volume to protect Tuesday quality**: JoJo runs 61 classes (Lower + Upper + Build Full Body + Strongevity + Circuits). Tuesday is technically demanding \u2014 cap her at one Tuesday class and protect capacity for stronger prep and member attention rather than pure volume.\n\n\u2022 **Build Eilis's confidence on Build Full Body and Strongevity**: She's doing 8 Build Full Body already. Add her to Strongevity (which JoJo runs 13 times) to reduce single-coach dependency and give Eilis technique-building reps in higher-skill classes.\n\n\u2022 **Cross-cover no longer leaning on Grace**: Grace's \"Meet a Coach\" and intro sessions created a crutch. Formalise Eilis as the go",
     "period": "November 2026"
   },
   "asana": {
@@ -5855,7 +5855,7 @@
       }
     ],
     "new_this_month": 62,
-    "cancellations_this_month": 7,
+    "cancellations_this_month": 8,
     "leaving_members": [
       {
         "id": 12931950,
@@ -5880,6 +5880,10 @@
       {
         "id": 13047873,
         "name": "Megan McClure Botha"
+      },
+      {
+        "id": 14025389,
+        "name": "Pat McTaggart"
       },
       {
         "id": 12082042,
@@ -6699,7 +6703,7 @@
       }
     ],
     "cancelled_ytd": 58,
-    "churn_rate": 4.4,
+    "churn_rate": 5.0,
     "avg_member_price": 136.67,
     "monthly_recurring_revenue": 14350.0,
     "avg_tenure_months": 8.4,
@@ -7804,7 +7808,7 @@
           },
           {
             "day": "Friday",
-            "count": 408
+            "count": 429
           }
         ],
         "bottom_days": [
@@ -7814,7 +7818,7 @@
           },
           {
             "day": "Friday",
-            "count": 408
+            "count": 429
           },
           {
             "day": "Thursday",
@@ -7851,8 +7855,8 @@
             "count": 287
           },
           {
-            "name": "Circuits",
-            "count": 212
+            "name": "Mobility",
+            "count": 217
           }
         ],
         "bottom_classes": [
@@ -7870,15 +7874,15 @@
           },
           {
             "name": "Plate",
-            "count": 170
-          },
-          {
-            "name": "Mobility",
-            "count": 208
+            "count": 182
           },
           {
             "name": "Circuits",
             "count": 212
+          },
+          {
+            "name": "Mobility",
+            "count": 217
           }
         ],
         "top_slots": [
@@ -7993,7 +7997,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3107
+        "total_attended": 3128
       },
       "last_30_days": {
         "top_days": [
@@ -8015,7 +8019,7 @@
           },
           {
             "day": "Friday",
-            "count": 105
+            "count": 126
           }
         ],
         "bottom_days": [
@@ -8025,7 +8029,7 @@
           },
           {
             "day": "Friday",
-            "count": 105
+            "count": 126
           },
           {
             "day": "Thursday",
@@ -8062,8 +8066,8 @@
             "count": 74
           },
           {
-            "name": "Circuits",
-            "count": 70
+            "name": "Plate",
+            "count": 71
           }
         ],
         "bottom_classes": [
@@ -8077,15 +8081,15 @@
           },
           {
             "name": "Mobility",
-            "count": 54
-          },
-          {
-            "name": "Plate",
-            "count": 59
+            "count": 63
           },
           {
             "name": "Circuits",
             "count": 70
+          },
+          {
+            "name": "Plate",
+            "count": 71
           },
           {
             "name": "Strongevity",
@@ -8204,9 +8208,9 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 1019
+        "total_attended": 1040
       },
-      "suggestion": "**For quiet studio time:**\n\n1. **Launch a paid \"Open Studio + Coach\" block on Thursday/Friday afternoons (2\u20133pm slot).** Staff a coach for form checks and program guidance while members use the space freely\u2014bridges the gap between structured classes and solo gym time, and capitalizes on your quietest days without cannibalizing existing classes.\n\n2. **Run a rotating 45-min \"Accessory & Mobility Workshop\" (Thursdays 6\u20136:45pm, before evening classes).** Target Build class regulars with targeted technique work on weak points; positions Mobility as a performance tool rather than standalone, and fills dead air with revenue.\n\n**For quieter classes:**\n\n3. **Move Capacity to Tuesday 6:30pm or Wednesday 6:45pm and rebrand it with a 2-week \"new member\" invite campaign.** It's positioned as a beginner foundation class but scheduled on your quietest days; slot it after your Build peaks when people are already in the gym, and directly invite recent sign-ups and lapsed members who've taken Elevate or Strongevity.",
+      "suggestion": "**For quiet studio gaps:**\n\n1. Launch a paid \"Open Studio\" block (30-45 mins) on Friday and Saturday mornings when foot traffic is lowest \u2014 position it as flexible strength or cardio time for members who want to train outside scheduled classes, charging a small add-on fee or including it in premium memberships.\n\n2. Run a weekly \"Intro to Barbelle\" workshop (30 mins, capped at 8 people) on a quiet Friday or Saturday slot \u2014 Barbelle has only 35 attendees in 90 days, so a beginner-focused session with one-to-one form coaching could lower the barrier to entry and build habit starters.\n\n**For quieter classes (Capacity, Engine, Plate, Circuits):**\n\n3. Test moving **Capacity** or **Engine** to a Monday or Tuesday slot (your peak days) instead of their current time \u2014 quieter classes often struggle partly due to timing, and shifting them into high-traffic windows can increase walk-in participation and momentum.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -8252,7 +8256,7 @@
           "name": "Mobility",
           "sessions": 28,
           "cap": 12,
-          "avg_attending": 8.2,
+          "avg_attending": 8.1,
           "fill_rate": 68,
           "status": "attention"
         },
@@ -8529,7 +8533,7 @@
       {
         "month": "2026-12",
         "active": 173,
-        "churn": 12.9,
+        "churn": 13.5,
         "by_type": {
           "Empower": 67,
           "8 PT Sessions": 4,
@@ -8621,13 +8625,6 @@
         "membership": "Elevate",
         "days_absent": 16,
         "last_seen": "2026-11-18"
-      },
-      {
-        "id": 13489620,
-        "name": "Jacqueline Crawford",
-        "membership": "Elevate",
-        "days_absent": 18,
-        "last_seen": "2026-11-16"
       },
       {
         "id": 11027616,
@@ -8726,6 +8723,13 @@
         "membership": "Empower",
         "days_absent": 11,
         "last_seen": "2026-11-23"
+      },
+      {
+        "id": 13899688,
+        "name": "Sarah Logan",
+        "membership": "4 Class Pass",
+        "days_absent": 74,
+        "last_seen": "2026-09-21"
       }
     ],
     "celebrations": {
@@ -10936,17 +10940,10 @@
         "total": "\u00a334.50",
         "items": [],
         "title": "T-Shirt Studio order"
-      },
-      {
-        "date": "2024-12-04",
-        "order_no": "",
-        "total": "\u00a3308.60",
-        "items": [],
-        "title": "T-Shirt Studio order"
       }
     ],
-    "count": 91,
-    "total_spend": 9688.0,
+    "count": 90,
+    "total_spend": 9379.4,
     "matched_query": "from:contact@tshirtstudio.com newer_than:730d subject:\"Confirmation of your TShirt Studio order\""
   },
   "moves": [
@@ -14559,6 +14556,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Fri 4 Dec",
+        "snippet": "JoJo, nothing due today, but 1 overdue. Overdue Employment form filled out (1 day late) \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
+        "id": "1a23fd965b8cfc24"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Updated invitation: Forge Interview x Mary Theresa @ Tue 15 Dec 2026 2:15pm - 3pm (GMT) (Coach JoJo)",
         "snippet": "Forge Interview x Mary Theresa You have been invited by Grace Smith to attend an event named Forge Interview x Mary Theresa on Tuesday 15 Dec 2026 \u22c5 2:15pm \u2013 3pm (British Time). This event has been",
         "id": "1a23c8a2ba1ac818"
@@ -14610,12 +14613,6 @@
         "subject": "Your Forge tasks \u2014 Wed 2 Dec",
         "snippet": "JoJo, nothing due today, 1 for tomorrow. Today Nothing due today. Tomorrow Employment form filled out \u2014 from Grace Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
         "id": "1a2358d54b21b608"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Tue 1 Dec",
-        "snippet": "JoJo \u2014 nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
-        "id": "1a2306635e4510c2"
       }
     ],
     "important": [
