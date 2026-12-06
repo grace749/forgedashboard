@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:00:53.618679+00:00",
+  "generated_at": "2026-12-06T15:00:54.883828+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,14 +4537,7 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [
-      {
-        "user_id": "U0BLXE1KQQH",
-        "text": "Hi Coach <@U05P1R84NKS> just following up with the payment for November invoice. When you have a moment! Thank you.",
-        "hours": 45,
-        "name": "Julie Lapaz"
-      }
-    ],
+    "unreplied_dms": [],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -4883,7 +4876,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **JoJo is significantly over-loaded at 123 sessions (vs Eilis at 100).** Redistribute Build: Lower and Build: Upper classes more evenly\u2014JoJo should keep Tuesday's technically demanding sessions, but Eilis can take some Lower/Upper shifts on other days once she's confident. This frees JoJo for PT growth and reduces single-point-of-failure risk on popular classes.\n\n\u2022 **Grace's 10 sessions need immediate handover.** Transfer her 3 No Sweat Intros to Eilis (low barrier, good for onboarding new coaches), her 3 Elevate classes to Eilis, and the 2 Meet a Coach slots to JoJo. Circuits and Mobility can rotate or be dropped if neither coach wants them.\n\n\u2022 **Eilis has capacity and should own Personal Training growth.** She's already doing 48 PT sessions; give her a clear PT client roster and reduce her class load slightly (drop one Plate class, one Elevate) so she can deepen that revenue stream without burnout. This leverages her strength.\n\n\u2022 **Ignore the 23 Body Composition Scans as 'coaching time'**\u2014they're admin tasks. Batch these into dedicated slots (e.g. one per coach per week) rather than scattering them through the timetable, so they don't mask real workload imbalance.\n\n\u2022 **Create a Tuesday safety net for JoJo.** Since she owns the technically complex day, identify 1\u20132 Eilis-ready backup classes (e.g. Build: Full Body) she can shadow or co-lead on Tuesdays, so if JoJo is unwell, coverage doesn't collapse.",
+    "advice": "\u2022 **Move Grace's group classes to JoJo and Eilis.** Grace ran 7 group classes last month (Elevate, Circuits, Mobility, No Sweat Intro). JoJo already leads Build classes; Eilis can take Elevate and intro sessions. This removes Grace entirely from delivery and spreads load.\n\n\u2022 **Redistribute JoJo's body composition scans to Eilis.** JoJo did 14 scans\u2014these aren't coaching and are eating into real teaching time. Eilis did only 9; shift the balance so JoJo focuses on technical Build and Strongevity classes where her expertise matters most.\n\n\u2022 **Eilis is under-loaded on group classes.** She ran only 32 group classes vs JoJo's 70 (excluding scans and PT). Eilis should take on 2\u20133 weekly Elevate or Build: Full Body slots to build confidence and free JoJo for Strongevity and 1:1 clients.\n\n\u2022 **JoJo's personal training load is light relative to Eilis.** JoJo did 13 PT sessions; Eilis did 48. Consider shifting 6\u20138 of Eilis's PT clients to JoJo to balance workload and let Eilis focus on building class delivery skills.\n\n\u2022 **Create a named \"No Sweat Intro\" rota.** Grace and Eilis together ran only 10 intros last month. Assign Eilis 2 weekly intro slots to standardise on-ramp and free Grace completely from member-facing work.",
     "period": "November 2026"
   },
   "asana": {
@@ -8164,7 +8157,7 @@
         ],
         "total_attended": 997
       },
-      "suggestion": "**For quiet studio gaps:**\n\n1. Add a paid \"Open Studio\" block on Thursday/Friday afternoons (2\u20134pm) \u2014 members book a slot to use the studio unsupervised with equipment access, filling dead time without staffing overhead.\n\n2. Run a monthly 30-min \"Mobility + Coffee\" workshop on a quiet morning slot (e.g., Friday 10am), positioned as a free bonus for members who've attended 3+ classes that month \u2014 builds Thursday/Friday momentum and deepens member engagement.\n\n**For the quieter classes:**\n\n3. Move **Barbelle** and **Capacity** to Tuesday evening (7\u20137:45pm) when overall gym traffic peaks, and pair with a one-week \"new members free\" promo to seed attendance \u2014 these classes may simply need visibility and a critical mass to feel social enough to stick.",
+      "suggestion": "**For quiet studio time (gaps between PTs and classes):**\n\n1. **Saturday open-gym slots** \u2014 Block 45-min paid drop-in sessions (\u20ac8\u201310) on Saturday mornings when you're quietest overall; market as \"no-class pressure, just iron time\" to members who prefer unstructured lifting alongside the structured Build classes they already love.\n\n2. **Thursday lunchtime workshop series** \u2014 Run 20-min paid technical clinics (\u20ac5\u20136) on underperforming Thursday: \"Deadlift fundamentals,\" \"Squat depth,\" \"Plate loading efficiency\" \u2014 these fill dead air, generate revenue, and funnel people into your popular Build classes.\n\n**For quieter classes themselves:**\n\n3. **Rebrand and timeslot Capacity, Barbelle, and Engine** \u2014 These three are bleeding members (35, 51, 90 total). Test moving one to a Friday 6pm or early Saturday slot to catch commuters/weekend crew. If timing doesn't fix it, run a 2-week targeted invite campaign to your 50 most loyal Build/Elevate attendees with a free trial: position it as \"accessory work that unlocks your lifts\" rather than a standalone class.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -14477,6 +14470,18 @@
     "date": "2026-12-06",
     "urgent": [
       {
+        "from": "Coach Grace",
+        "subject": "Patricia McAuley - 30 Days as a Member Checkin",
+        "snippet": "Hi Coach, Our member Patricia McAuley has now been a member for 30 days. Coach JoJo can you formally checkin with them on Slack following this structure: 1. Celebrate their 30 days as a member -",
+        "id": "1a24b3c9bd1592b5"
+      },
+      {
+        "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Sun 6 Dec",
+        "snippet": "JoJo \u2014 nothing due today or tomorrow, 1 overdue. Overdue Employment form filled out \u2014 from Grace \u2014 3 days late Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
+        "id": "1a24a25f8a20ca1c"
+      },
+      {
         "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Sat 5 Dec",
         "snippet": "Hi JoJo \u2014 nothing due today, 1 overdue. Overdue Employment form filled out \u2014 2 days late \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
@@ -14523,18 +14528,6 @@
         "subject": "Your Forge Female Fitness Coach application \u2013 interview invitation",
         "snippet": "Hi Mary, Sorry for the delay in getting back to you. I&#39;ve been off on Maternity leave a little longer than planned. Thank you so much for applying to be a Coach at Forge Female Fitness, and",
         "id": "1a23b86307b2cd53"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Re: Your Forge Female Fitness Coach application",
-        "snippet": "Hi Lisa, Love a quick response! Perfection. Does 11.30am suit on Tuesday 15th December? You&#39;ll meet me and our Head Coach JoJo. Thanks, Grace On Thu, Dec 3, 2026 at 10:54 AM Lisa Moir &lt;lmoir94@",
-        "id": "1a23b8ef8591fa61"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge Female Fitness Coach application",
-        "snippet": "Hi Katherine, Sorry for the delay in getting back to you. I&#39;ve been off on Maternity leave a little longer than planned. Thank you so much for applying to be a Coach at Forge Female Fitness. We",
-        "id": "1a23b84c94cbf0de"
       }
     ],
     "important": [
