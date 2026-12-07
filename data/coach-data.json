@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:01:01.602073+00:00",
+  "generated_at": "2026-12-07T19:03:44.674439+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,14 +4537,7 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [
-      {
-        "user_id": "U0B19N9FTCM",
-        "text": "Hi Grace, I'm dosed with the cold so had cancelled tonight's class but I've now cancelled tomorrow evening as well. Sore ears now as well. Apologies Joanne",
-        "hours": 3,
-        "name": "Joanne Honeyford"
-      }
-    ],
+    "unreplied_dms": [],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -5366,7 +5359,7 @@
   },
   "teamup": {
     "total_members": 167,
-    "recurring": 107,
+    "recurring": 108,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5615,6 +5608,10 @@
       {
         "id": 12332786,
         "name": "Linda Davidson"
+      },
+      {
+        "id": 14237342,
+        "name": "Lisa Bell"
       },
       {
         "id": 13127914,
@@ -6650,8 +6647,8 @@
     ],
     "cancelled_ytd": 59,
     "churn_rate": 4.4,
-    "avg_member_price": 136.57,
-    "monthly_recurring_revenue": 14340.0,
+    "avg_member_price": 136.74,
+    "monthly_recurring_revenue": 14494.0,
     "avg_tenure_months": 8.4,
     "cancelled_last_month": 1,
     "cancelled_members": [
@@ -6664,7 +6661,7 @@
     "breakdown": [
       {
         "name": "Empower",
-        "count": 62,
+        "count": 63,
         "members": [
           {
             "id": 12931950,
@@ -6793,6 +6790,10 @@
           {
             "id": 13209864,
             "name": "Lesley Laverty"
+          },
+          {
+            "id": 14237342,
+            "name": "Lisa Bell"
           },
           {
             "id": 13127914,
@@ -7746,7 +7747,7 @@
           },
           {
             "day": "Monday",
-            "count": 608
+            "count": 638
           },
           {
             "day": "Wednesday",
@@ -7780,7 +7781,7 @@
           },
           {
             "day": "Monday",
-            "count": 608
+            "count": 638
           }
         ],
         "top_classes": [
@@ -7790,7 +7791,7 @@
           },
           {
             "name": "Build: Lower",
-            "count": 509
+            "count": 539
           },
           {
             "name": "Build: Full Body",
@@ -7947,17 +7948,17 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3079
+        "total_attended": 3109
       },
       "last_30_days": {
         "top_days": [
           {
-            "day": "Tuesday",
-            "count": 233
+            "day": "Monday",
+            "count": 238
           },
           {
-            "day": "Monday",
-            "count": 208
+            "day": "Tuesday",
+            "count": 233
           },
           {
             "day": "Wednesday",
@@ -7990,8 +7991,8 @@
             "count": 165
           },
           {
-            "day": "Monday",
-            "count": 208
+            "day": "Tuesday",
+            "count": 233
           }
         ],
         "top_classes": [
@@ -8001,7 +8002,7 @@
           },
           {
             "name": "Build: Lower",
-            "count": 181
+            "count": 211
           },
           {
             "name": "Build: Full Body",
@@ -8075,6 +8076,15 @@
             "label": "Thursday 6pm Build: Full Body"
           },
           {
+            "day": "Monday",
+            "time": "5pm",
+            "name": "Build: Lower",
+            "count": 51,
+            "sessions": 5,
+            "avg": 10.2,
+            "label": "Monday 5pm Build: Lower"
+          },
+          {
             "day": "Tuesday",
             "time": "8pm",
             "name": "Build: Upper",
@@ -8091,15 +8101,6 @@
             "sessions": 2,
             "avg": 10.0,
             "label": "Friday 7pm Mobility"
-          },
-          {
-            "day": "Tuesday",
-            "time": "7pm",
-            "name": "Build: Upper",
-            "count": 39,
-            "sessions": 4,
-            "avg": 9.8,
-            "label": "Tuesday 7pm Build: Upper"
           }
         ],
         "bottom_slots": [
@@ -8158,7 +8159,7 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 959
+        "total_attended": 989
       },
       "suggestion": "**For quiet studio gaps:**\n\n1. Add a 30-min paid open-gym block on Thursday or Friday afternoons (2\u20134pm window) \u2014 these are your quietest days and many members may want flexibility outside scheduled classes; price it as a drop-in add-on or monthly pass to capture otherwise dead studio time.\n\n2. Run a weekly Saturday morning \"Strength Basics\" workshop (45 min, capped at 8\u201310 people) targeting newer members \u2014 Saturday is your quietest day but has potential for a niche, intimate offering that justifies a premium price and builds community.\n\n**To lift the quieter classes:**\n\n3. Move **Barbelle, Capacity, and Engine** to Tuesday or Wednesday mornings (your busiest days) where the vibe and foot traffic will naturally boost sign-ups; alternatively, trial repositioning one of them to Monday 6\u20137pm (pre-Build slot) to piggyback on the momentum \u2014 test attendance lift before committing.",
       "capacity": [
@@ -8481,9 +8482,9 @@
       {
         "month": "2026-12",
         "active": 174,
-        "churn": 12.9,
+        "churn": 12.3,
         "by_type": {
-          "Empower": 68,
+          "Empower": 69,
           "8 PT Sessions": 4,
           "4 PT Sessions": 10,
           "Evolve": 4,
@@ -8631,13 +8632,6 @@
         "last_seen": "2026-07-20"
       },
       {
-        "id": 4772999,
-        "name": "Kirsty Dunn",
-        "membership": "Empower",
-        "days_absent": 13,
-        "last_seen": "2026-11-24"
-      },
-      {
         "id": 13517095,
         "name": "Linda Adams",
         "membership": "Strongevity Membership",
@@ -8678,6 +8672,13 @@
         "membership": "Elevate",
         "days_absent": 94,
         "last_seen": "2026-09-04"
+      },
+      {
+        "id": 9196376,
+        "name": "Nerys Young",
+        "membership": "Empower",
+        "days_absent": 59,
+        "last_seen": "2026-10-09"
       }
     ],
     "celebrations": {
@@ -8691,6 +8692,11 @@
       "new_members": [
         {
           "name": "Deirdre Bones",
+          "days_in": 0,
+          "start_date": "2026-12-07"
+        },
+        {
+          "name": "Lisa Bell",
           "days_in": 0,
           "start_date": "2026-12-07"
         },
@@ -9633,6 +9639,15 @@
         "membership": "Elevate",
         "class_count": 84,
         "last_momentum": "2026-10-19"
+      },
+      {
+        "id": 14237342,
+        "name": "Lisa Bell",
+        "email": "lisa.bell302@btinternet.com",
+        "join_date": "2026-11-06",
+        "membership": "Empower",
+        "class_count": 9,
+        "last_momentum": null
       },
       {
         "id": 13127914,
