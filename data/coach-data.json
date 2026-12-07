@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:00:57.143296+00:00",
+  "generated_at": "2026-12-07T15:01:01.602073+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,7 +4537,14 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [],
+    "unreplied_dms": [
+      {
+        "user_id": "U0B19N9FTCM",
+        "text": "Hi Grace, I'm dosed with the cold so had cancelled tonight's class but I've now cancelled tomorrow evening as well. Sore ears now as well. Apologies Joanne",
+        "hours": 3,
+        "name": "Joanne Honeyford"
+      }
+    ],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -4876,7 +4883,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Move Grace's group classes to JoJo and Eilis.** Grace ran 7 group classes last month (Elevate, Circuits, Mobility, No Sweat Intro). JoJo already leads Build classes; Eilis can take Elevate and intro sessions. This removes Grace entirely from delivery and spreads load.\n\n\u2022 **Redistribute JoJo's body composition scans to Eilis.** JoJo did 14 scans\u2014these aren't coaching and are eating into real teaching time. Eilis did only 9; shift the balance so JoJo focuses on technical Build and Strongevity classes where her expertise matters most.\n\n\u2022 **Eilis is under-loaded on group classes.** She ran only 32 group classes vs JoJo's 70 (excluding scans and PT). Eilis should take on 2\u20133 weekly Elevate or Build: Full Body slots to build confidence and free JoJo for Strongevity and 1:1 clients.\n\n\u2022 **JoJo's personal training load is light relative to Eilis.** JoJo did 13 PT sessions; Eilis did 48. Consider shifting 6\u20138 of Eilis's PT clients to JoJo to balance workload and let Eilis focus on building class delivery skills.\n\n\u2022 **Create a named \"No Sweat Intro\" rota.** Grace and Eilis together ran only 10 intros last month. Assign Eilis 2 weekly intro slots to standardise on-ramp and free Grace completely from member-facing work.",
+    "advice": "\u2022 **JoJo is significantly over-loaded at 123 sessions (excluding InBody scans).** With 25 Lower and 24 Upper Build classes, she's the backbone of your strength offering but carrying unsustainable volume. Redistribute her Build classes: move Lower or Upper Build to Eilis on non-Tuesday slots to build her capability and free JoJo for 1:1 and Strongevity work.\n\n\u2022 **Eilis is under-utilised and confined to soft programming.** She's doing 48 PTs but only 7 Plate, 10 Elevate, and 0 Build classes. Start rotating her into Build: Full Body and Plate classes on Mondays, Wednesdays, Fridays to develop her technical skills and reduce JoJo's class load\u2014this also prepares her for future Tuesday coverage if needed.\n\n\u2022 **Eliminate Grace's 10 sessions immediately.** Hand her 3 No Sweat Intros and 2 Meet a Coach sessions to Eilis or JoJo; absorb her 3 Elevate classes and 1 Circuits into the main rota. This frees Grace entirely from delivery.\n\n\u2022 **PT is imbalanced: Eilis does 48, JoJo does 13.** Redistribute some of Eilis's PT load to JoJo to free Eilis for class delivery and create a more balanced 1:1 workload across the team.\n\n\u2022 **Cover No Sweat Intros and Mobility with a rotating schedule** between Eilis and JoJo rather than defaulting to Grace. This embeds onboarding into normal coaching duties and prevents single-person dependency.",
     "period": "November 2026"
   },
   "asana": {
@@ -5359,7 +5366,7 @@
   },
   "teamup": {
     "total_members": 167,
-    "recurring": 106,
+    "recurring": 107,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5440,6 +5447,10 @@
       {
         "id": 7196665,
         "name": "Deborah Goss"
+      },
+      {
+        "id": 14231263,
+        "name": "Deirdre Bones"
       },
       {
         "id": 10670081,
@@ -6639,8 +6650,8 @@
     ],
     "cancelled_ytd": 59,
     "churn_rate": 4.4,
-    "avg_member_price": 136.4,
-    "monthly_recurring_revenue": 14186.0,
+    "avg_member_price": 136.57,
+    "monthly_recurring_revenue": 14340.0,
     "avg_tenure_months": 8.4,
     "cancelled_last_month": 1,
     "cancelled_members": [
@@ -6653,7 +6664,7 @@
     "breakdown": [
       {
         "name": "Empower",
-        "count": 61,
+        "count": 62,
         "members": [
           {
             "id": 12931950,
@@ -6690,6 +6701,10 @@
           {
             "id": 7196665,
             "name": "Deborah Goss"
+          },
+          {
+            "id": 14231263,
+            "name": "Deirdre Bones"
           },
           {
             "id": 10670081,
@@ -8145,7 +8160,7 @@
         ],
         "total_attended": 959
       },
-      "suggestion": "**For quiet studio time (gaps between PTs and classes):**\n\n1. **Saturday open-gym slots** \u2014 Block 45-min paid drop-in sessions (\u20ac8\u201310) on Saturday mornings when you're quietest overall; market as \"no-class pressure, just iron time\" to members who prefer unstructured lifting alongside the structured Build classes they already love.\n\n2. **Thursday lunchtime workshop series** \u2014 Run 20-min paid technical clinics (\u20ac5\u20136) on underperforming Thursday: \"Deadlift fundamentals,\" \"Squat depth,\" \"Plate loading efficiency\" \u2014 these fill dead air, generate revenue, and funnel people into your popular Build classes.\n\n**For quieter classes themselves:**\n\n3. **Rebrand and timeslot Capacity, Barbelle, and Engine** \u2014 These three are bleeding members (35, 51, 90 total). Test moving one to a Friday 6pm or early Saturday slot to catch commuters/weekend crew. If timing doesn't fix it, run a 2-week targeted invite campaign to your 50 most loyal Build/Elevate attendees with a free trial: position it as \"accessory work that unlocks your lifts\" rather than a standalone class.",
+      "suggestion": "**For quiet studio gaps:**\n\n1. Add a 30-min paid open-gym block on Thursday or Friday afternoons (2\u20134pm window) \u2014 these are your quietest days and many members may want flexibility outside scheduled classes; price it as a drop-in add-on or monthly pass to capture otherwise dead studio time.\n\n2. Run a weekly Saturday morning \"Strength Basics\" workshop (45 min, capped at 8\u201310 people) targeting newer members \u2014 Saturday is your quietest day but has potential for a niche, intimate offering that justifies a premium price and builds community.\n\n**To lift the quieter classes:**\n\n3. Move **Barbelle, Capacity, and Engine** to Tuesday or Wednesday mornings (your busiest days) where the vibe and foot traffic will naturally boost sign-ups; alternatively, trial repositioning one of them to Monday 6\u20137pm (pre-Build slot) to piggyback on the momentum \u2014 test attendance lift before committing.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -8466,9 +8481,9 @@
       {
         "month": "2026-12",
         "active": 174,
-        "churn": 13.5,
+        "churn": 12.9,
         "by_type": {
-          "Empower": 67,
+          "Empower": 68,
           "8 PT Sessions": 4,
           "4 PT Sessions": 10,
           "Evolve": 4,
@@ -8674,6 +8689,11 @@
         }
       ],
       "new_members": [
+        {
+          "name": "Deirdre Bones",
+          "days_in": 0,
+          "start_date": "2026-12-07"
+        },
         {
           "name": "Sinead Wilson",
           "days_in": 14,
@@ -9108,6 +9128,15 @@
         "join_date": "2023-08-28",
         "membership": "Empower",
         "class_count": 153,
+        "last_momentum": null
+      },
+      {
+        "id": 14231263,
+        "name": "Deirdre Bones",
+        "email": "deirdrebones@live.co.uk",
+        "join_date": "2026-11-06",
+        "membership": "Empower",
+        "class_count": 10,
         "last_momentum": null
       },
       {
@@ -14432,6 +14461,12 @@
     "date": "2026-12-07",
     "urgent": [
       {
+        "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Mon 7 Dec",
+        "snippet": "JoJo \u2014 nothing due today, 1 overdue. Overdue Employment form filled out \u2014 4 days late \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
+        "id": "1a24f4c7cb8fcfb1"
+      },
+      {
         "from": "Coach Grace",
         "subject": "Patricia McAuley - 30 Days as a Member Checkin",
         "snippet": "Hi Coach, Our member Patricia McAuley has now been a member for 30 days. Coach JoJo can you formally checkin with them on Slack following this structure: 1. Celebrate their 30 days as a member -",
@@ -14484,12 +14519,6 @@
         "subject": "Invitation: Forge Interview x Lisa @ Tue 15 Dec 2026 11:30am - 12:15pm (GMT) (Coach JoJo)",
         "snippet": "Forge Interview x Lisa You have been invited by Grace Smith to attend an event named Forge Interview x Lisa on Tuesday 15 Dec 2026 \u22c5 11:30am \u2013 12:15pm (British Time). When Tuesday 15 Dec 2026 \u22c5 11:30a",
         "id": "1a23bd09bd2e9ee9"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge Female Fitness Coach application \u2013 interview invitation",
-        "snippet": "Hi Mary, Sorry for the delay in getting back to you. I&#39;ve been off on Maternity leave a little longer than planned. Thank you so much for applying to be a Coach at Forge Female Fitness, and",
-        "id": "1a23b86307b2cd53"
       }
     ],
     "important": [
