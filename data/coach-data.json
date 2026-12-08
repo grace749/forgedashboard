@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:01:03.440661+00:00",
+  "generated_at": "2026-12-08T18:07:45.997414+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4537,14 +4537,7 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [
-      {
-        "user_id": "U0B19N9FTCM",
-        "text": "Hi Grace, I'm dosed with the cold so had cancelled tonight's class but I've now cancelled tomorrow evening as well. Sore ears now as well. Apologies Joanne",
-        "hours": 27,
-        "name": "Joanne Honeyford"
-      }
-    ],
+    "unreplied_dms": [],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -6658,8 +6651,8 @@
     ],
     "cancelled_ytd": 59,
     "churn_rate": 4.4,
-    "avg_member_price": 136.74,
-    "monthly_recurring_revenue": 14494.0,
+    "avg_member_price": 136.55,
+    "monthly_recurring_revenue": 14474.0,
     "avg_tenure_months": 8.4,
     "cancelled_last_month": 1,
     "cancelled_members": [
@@ -7754,7 +7747,7 @@
         "top_days": [
           {
             "day": "Tuesday",
-            "count": 716
+            "count": 745
           },
           {
             "day": "Monday",
@@ -7798,7 +7791,7 @@
         "top_classes": [
           {
             "name": "Build: Upper",
-            "count": 632
+            "count": 661
           },
           {
             "name": "Build: Lower",
@@ -7852,9 +7845,9 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 114,
-            "sessions": 11,
-            "avg": 10.4,
+            "count": 123,
+            "sessions": 12,
+            "avg": 10.2,
             "label": "Tuesday 10am Build: Upper"
           },
           {
@@ -7959,17 +7952,17 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3077
+        "total_attended": 3106
       },
       "last_30_days": {
         "top_days": [
           {
-            "day": "Monday",
-            "count": 247
+            "day": "Tuesday",
+            "count": 272
           },
           {
-            "day": "Tuesday",
-            "count": 243
+            "day": "Monday",
+            "count": 247
           },
           {
             "day": "Wednesday",
@@ -8002,14 +7995,14 @@
             "count": 165
           },
           {
-            "day": "Tuesday",
-            "count": 243
+            "day": "Monday",
+            "count": 247
           }
         ],
         "top_classes": [
           {
             "name": "Build: Upper",
-            "count": 222
+            "count": 251
           },
           {
             "name": "Build: Lower",
@@ -8034,10 +8027,6 @@
         ],
         "bottom_classes": [
           {
-            "name": "Capacity",
-            "count": 12
-          },
-          {
             "name": "Life Sized Monopoly",
             "count": 20
           },
@@ -8056,6 +8045,10 @@
           {
             "name": "Plate",
             "count": 55
+          },
+          {
+            "name": "Strongevity",
+            "count": 66
           }
         ],
         "top_slots": [
@@ -8072,9 +8065,9 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 34,
-            "sessions": 3,
-            "avg": 11.3,
+            "count": 43,
+            "sessions": 4,
+            "avg": 10.8,
             "label": "Tuesday 10am Build: Upper"
           },
           {
@@ -8170,7 +8163,7 @@
             "label": "Tuesday 11am Strongevity"
           }
         ],
-        "total_attended": 988
+        "total_attended": 1017
       },
       "suggestion": "**For quiet studio gaps (between PT and classes):**\n\n1. **Open-gym blocks on Thursday/Friday afternoons** \u2014 slot 90-min unstructured studio time (1\u20132:30pm or 2\u20133:30pm) when PT demand is lower; market as \"Build your own workout\" with basic equipment setup and optional form-check from a roaming PT at premium rates to those who want guidance.\n\n2. **Saturday morning \"Strength Fundamentals\" workshop (45 min, 10am)** \u2014 teach proper deadlift/squat/bench technique as a paid add-on (\u00a38\u201312) to drive Saturday footfall and build confidence for Build classes; run this 2\u20133x monthly to test demand without over-committing.\n\n**For quieter classes (Barbelle, Capacity, Engine, Circuits):**\n\n3. **Reposition Engine and Circuits to Tuesday 6\u20136:45pm** (after Build: Upper finishes) \u2014 capture the peak-day crowd and riders already in-gym; test for 4 weeks with a \"new time\" email to recent Engine/Circuits attendees + a free-trial invite to Build class graduates.\n\n4. **Bundle Barbelle + Mobility as a \"Strength & Restore\" pairing** \u2014 offer a discounted 2-class pass (book both same",
       "capacity": [
@@ -8693,13 +8686,7 @@
       }
     ],
     "celebrations": {
-      "first_week": [
-        {
-          "name": "Anne McKenna",
-          "days_in": 0,
-          "start_date": "2026-12-08"
-        }
-      ],
+      "first_week": [],
       "new_members": [
         {
           "name": "Deirdre Bones",
@@ -14499,6 +14486,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Fwd: Time for some reflection!",
+        "snippet": "---------- Forwarded message --------- From: Deirdre Bones &lt;deirdrebones@live.co.uk&gt; Date: Tue, 8 Dec 2026 at 16:00 Subject: Re: Time for some reflection! To: grace@theforge.pt &lt;grace@theforg",
+        "id": "1a25687a3a9edd12"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Tue 8 Dec",
         "snippet": "JoJo \u2014 nothing due today, 1 overdue. Overdue Employment form filled out \u00b7 from Grace \u00b7 5 days late Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
         "id": "1a25472a7f1d6a38"
@@ -14550,22 +14543,9 @@
         "subject": "Updated invitation: Q1 2027 Programming Meet @ Mon 21 Dec 2026 11am - 1pm (GMT) (Coach JoJo)",
         "snippet": "Q1 2027 Programming Meet You have been invited by Grace Smith to attend an event named Q1 2027 Programming Meet on Monday 21 Dec 2026 \u22c5 11am \u2013 1pm (British Time). This event has been updated Changed:",
         "id": "1a23c0ce005bae76"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Invitation: Forge Interview x Mary Theresa @ Tue 15 Dec 2026 2pm - 2:45pm (GMT) (Coach JoJo)",
-        "snippet": "Forge Interview x Mary Theresa You have been invited by Grace Smith to attend an event named Forge Interview x Mary Theresa on Tuesday 15 Dec 2026 \u22c5 2pm \u2013 2:45pm (British Time). When Tuesday 15 Dec",
-        "id": "1a23bd2826b50b2b"
       }
     ],
-    "important": [
-      {
-        "from": "Grace Smith",
-        "subject": "Updated invitation: Forge Interview x Mary Theresa @ Tue 15 Dec 2026 2:15pm - 3pm (GMT) (Coach JoJo)",
-        "snippet": "Forge Interview x Mary Theresa You have been invited by Grace Smith to attend an event named Forge Interview x Mary Theresa on Tuesday 15 Dec 2026 \u22c5 2:15pm \u2013 3pm (British Time). Th",
-        "id": "1a23c8a2ba1ac818"
-      }
-    ],
+    "important": [],
     "urgent_count": 10
   }
 }
