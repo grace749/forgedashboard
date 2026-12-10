@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:00:57.220792+00:00",
+  "generated_at": "2026-12-10T15:01:03.386206+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4602,13 +4602,13 @@
       {
         "user_id": "U0A77CLG4PJ",
         "text": "Grace my mum slept away yesterday in Lurgan hospital I am cancelling classes for the next few weeks!  I\u2019m traveling to Tandragee and reading messages I'd like t",
-        "hours": 18,
+        "hours": 27,
         "name": "Linda Davidson"
       },
       {
         "user_id": "U08TTDDAJD7",
         "text": "Perfect - thanks. Might be tomorrow by the time i get sorted.",
-        "hours": 17,
+        "hours": 26,
         "name": "Therese Charles"
       }
     ],
@@ -4951,7 +4951,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Move Grace's classes to Eilis and JoJo immediately.** Grace's 10 sessions (mostly No Sweat Intro, Elevate, and Meet a Coach) are low-barrier entry work that Eilis can confidently handle. This removes Grace from delivery entirely and spreads small-group load.\n\n\u2022 **Eilis is under-loaded on technical delivery.** She's carrying 48 PT sessions but only 10 group classes. Rotate her into Build: Full Body and Plate sessions to build her technical confidence and reduce JoJo's group-class burden (JoJo ran 57 group classes in November alone).\n\n\u2022 **JoJo is over-stretched.** At 123 sessions, she's running most of the technical strength work plus heavy PT load. Scale back her PT to ~8\u201310 per month and free her to focus on Build and Strongevity classes, where consistency and cueing matter most.\n\n\u2022 **Strip out Body Composition scans from PT billing.** Eilis logged 9 scans; JoJo logged 14. These are admin, not coaching. Use admin or reception staff to run InBody sessions so coaches' time reflects real coaching load.\n\n\u2022 **Plug the Personal Training gap with structured handover.** Eilis is ready to take more PT (drop her to ~35\u201340 per month, up JoJo slightly). Pair them on 2\u20133 PT sessions to build Eilis's confidence and reduce JoJo's dependency.",
+    "advice": "\u2022 **Redistribute Grace's classes immediately**: Her 10 sessions (No Sweat Intro \u00d73, Elevate \u00d73, Circuits \u00d71, Mobility \u00d71, Meet a Coach \u00d72) should split between JoJo and Eilis. Eilis can take Elevate and Mobility; JoJo covers No Sweat Intro and Circuits. This removes Grace from the floor entirely.\n\n\u2022 **Rebalance PT load \u2014 Eilis is significantly over-loaded**: Eilis did 48 PT sessions last month while JoJo did only 13. Shift 10\u201315 PT slots per month from Eilis to JoJo to ease burnout risk and free Eilis for more group classes.\n\n\u2022 **Plug the Elevate gap**: Grace and Eilis shared Elevate delivery (3 sessions each). Consolidate under Eilis alone once Grace steps back, so Elevate has consistent coaching voice.\n\n\u2022 **JoJo is the single point of failure for Build classes**: She ran 57 Build sessions (Lower, Upper, Full Body combined). Once Eilis is stronger, train her on Build: Full Body and Lower as lower-intensity entry points, so JoJo isn't the only coach covering this revenue stream.\n\n\u2022 **Eilis needs Tuesday upskilling on the roadmap**: She's currently blocked from Tuesdays. Plan structured shadowing or mentoring with JoJo so she can eventually cover at least one Tuesday slot, creating scheduling flexibility and reducing JoJo's density.\n\n\u2022 **Body Composition scans (23 total last month) should rotate**: Assign these fairly across both coaches as admin-level tasks\u2014don't use them to justify high session counts, but do use them to give coaches breathing room on heavy weeks.",
     "period": "November 2026"
   },
   "asana": {
@@ -7870,7 +7870,7 @@
           },
           {
             "day": "Thursday",
-            "count": 405
+            "count": 417
           }
         ],
         "bottom_days": [
@@ -7880,7 +7880,7 @@
           },
           {
             "day": "Thursday",
-            "count": 405
+            "count": 417
           },
           {
             "day": "Friday",
@@ -7906,11 +7906,11 @@
           },
           {
             "name": "Build: Full Body",
-            "count": 471
+            "count": 478
           },
           {
             "name": "Elevate",
-            "count": 340
+            "count": 345
           },
           {
             "name": "Strongevity",
@@ -7967,15 +7967,6 @@
             "label": "Friday 7pm Mobility"
           },
           {
-            "day": "Thursday",
-            "time": "7am",
-            "name": "Build: Full Body",
-            "count": 110,
-            "sessions": 11,
-            "avg": 10.0,
-            "label": "Thursday 7am Build: Full Body"
-          },
-          {
             "day": "Tuesday",
             "time": "7am",
             "name": "Build: Upper",
@@ -7983,6 +7974,15 @@
             "sessions": 13,
             "avg": 9.8,
             "label": "Tuesday 7am Build: Upper"
+          },
+          {
+            "day": "Thursday",
+            "time": "7am",
+            "name": "Build: Full Body",
+            "count": 117,
+            "sessions": 12,
+            "avg": 9.8,
+            "label": "Thursday 7am Build: Full Body"
           },
           {
             "day": "Tuesday",
@@ -8053,13 +8053,13 @@
             "day": "Thursday",
             "time": "10am",
             "name": "Elevate",
-            "count": 82,
-            "sessions": 12,
-            "avg": 6.8,
+            "count": 87,
+            "sessions": 13,
+            "avg": 6.7,
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3091
+        "total_attended": 3103
       },
       "last_30_days": {
         "top_days": [
@@ -8077,7 +8077,7 @@
           },
           {
             "day": "Thursday",
-            "count": 143
+            "count": 155
           },
           {
             "day": "Friday",
@@ -8095,7 +8095,7 @@
           },
           {
             "day": "Thursday",
-            "count": 143
+            "count": 155
           },
           {
             "day": "Wednesday",
@@ -8117,11 +8117,11 @@
           },
           {
             "name": "Build: Full Body",
-            "count": 163
+            "count": 170
           },
           {
             "name": "Elevate",
-            "count": 119
+            "count": 124
           },
           {
             "name": "Strongevity",
@@ -8270,9 +8270,9 @@
             "label": "Wednesday 7pm Plate"
           }
         ],
-        "total_attended": 1033
+        "total_attended": 1045
       },
-      "suggestion": "**For quiet studio time:**\n\n1. **Add a 30-min \"Open Gym + Coach\" slot on Thursday and Friday afternoons** \u2014 staff a studio with one coach available for form checks and light mobility work; it fills the gap without competing with class bookings and captures members who prefer flexible timing on quieter days.\n\n2. **Run a 45-min paid PT block (2\u20133 spots) on Saturday mornings before the day gets busier** \u2014 price it as a mini-group rate; Saturdays are your quietest day overall, so this monetises dead time without replacing any class.\n\n**To lift quieter classes:**\n\n3. **Move \"Barbelle\" and \"Capacity\" to Tuesday or Wednesday mornings and add a 2-week \"new member\" invite campaign** \u2014 your quietest classes (35, 51 attendance) likely lack visibility; repositioning them onto your busiest days + targeted outreach to recent sign-ups will expose them to more foot traffic and reduce the barrier to trying something unfamiliar.",
+      "suggestion": "**For quiet studio gaps (between PT sessions and classes):**\n\n1. **Add a Saturday morning \"Build & Coffee\" open-gym slot** (7\u20138am, before the quietest day picks up). Price it as a paid drop-in or monthly add-on. Saturday only has 258 attendees across the whole day\u2014a structured but social lifting window could attract members who prefer smaller weekend crowds.\n\n2. **Run a weekly \"Plate Masterclass\" workshop** in Thursday gaps (your second-quietest day). Since Plate has only 35 attendees, the class format isn't working; reposition it as a 30-min technique clinic on form, progressions, or unilateral work. Charge \u00a35\u201310 and invite Plate attendees plus Build class members who might be plate-curious.\n\n**For quieter classes:**\n\n3. **Move Capacity from its current slot to Tuesday 6pm (peak day)** and add a targeted 2-week email campaign to Upper/Lower Build members: \"Master bodyweight variations before heavy lifting.\" Capacity's low 16 and 55 attendance suggests timing or messaging, not lack of interest\u2014piggybacking on Tuesday's momentum (764 attendees) with a repositioned pitch should help.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -8323,16 +8323,16 @@
           "status": "attention"
         },
         {
-          "name": "Engine",
-          "sessions": 13,
+          "name": "Elevate",
+          "sessions": 52,
           "cap": 12,
-          "avg_attending": 7.2,
-          "fill_rate": 60,
+          "avg_attending": 7.1,
+          "fill_rate": 59,
           "status": "attention"
         },
         {
-          "name": "Elevate",
-          "sessions": 52,
+          "name": "Engine",
+          "sessions": 13,
           "cap": 12,
           "avg_attending": 7.1,
           "fill_rate": 59,
@@ -8350,8 +8350,8 @@
           "name": "Barbelle",
           "sessions": 13,
           "cap": 9,
-          "avg_attending": 4.8,
-          "fill_rate": 53,
+          "avg_attending": 4.7,
+          "fill_rate": 52,
           "status": "attention"
         },
         {
@@ -14582,6 +14582,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Thu 10 Dec",
+        "snippet": "Hi JoJo, nothing due today, 1 overdue. Overdue Employment form filled out: 7 days late, from Grace Today Nothing due today. Tomorrow Nothing due tomorrow. Open the planner: https://claude.ai/artifact/",
+        "id": "1a25ec5cb2d375e8"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Wed 9 Dec",
         "snippet": "JoJo, nothing due today, 1 overdue. Overdue Employment form filled out: 6 days late, from Grace Today Nothing due today. Tomorrow Nothing due tomorrow. Open the planner: https://claude.ai/artifact/",
         "id": "1a25998d14783cf6"
@@ -14633,12 +14639,6 @@
         "subject": "Your Forge tasks \u2014 Fri 4 Dec",
         "snippet": "JoJo, nothing due today, but 1 overdue. Overdue Employment form filled out (1 day late) \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
         "id": "1a23fd965b8cfc24"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Updated invitation: Forge Interview x Mary Theresa @ Tue 15 Dec 2026 2:15pm - 3pm (GMT) (Coach JoJo)",
-        "snippet": "Forge Interview x Mary Theresa You have been invited by Grace Smith to attend an event named Forge Interview x Mary Theresa on Tuesday 15 Dec 2026 \u22c5 2:15pm \u2013 3pm (British Time). This event has been",
-        "id": "1a23c8a2ba1ac818"
       }
     ],
     "important": [],
