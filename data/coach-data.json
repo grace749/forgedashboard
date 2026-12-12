@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:17:14.893578+00:00",
+  "generated_at": "2026-12-12T06:01:02.060517+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -9,7 +9,7 @@
     "monthly": [
       {
         "month": "2026-12",
-        "completed": 2,
+        "completed": 3,
         "converted": 0,
         "conv_rate": 0
       },
@@ -46,38 +46,6 @@
     ],
     "active": [
       {
-        "name": "michelle taggart",
-        "cohort": "October",
-        "joined": "2026-10-30",
-        "end": "2026-12-11",
-        "goal": ", my main goal is to lose weight, improve my overall health and manage my type 2 diabetes better. Ideally, I would love to reach a point where I no longer need to take Metformin.",
-        "notes": "",
-        "nutrition_sent": false,
-        "inbody_done": false,
-        "check_ins": [
-          true,
-          true,
-          true,
-          false,
-          false,
-          false
-        ],
-        "week_on": 6,
-        "days_left": 0,
-        "is_active": true,
-        "is_converted": false,
-        "not_converted": false,
-        "conv_chat_done": false,
-        "welcome_pack": false,
-        "follow_up": "",
-        "missing_checkins": 3,
-        "completed_checkins": 3,
-        "expected_checkins": 6,
-        "paused": false,
-        "pink_red": false,
-        "pause_reason": ""
-      },
-      {
         "name": "julia millar",
         "cohort": "October",
         "joined": "2026-10-31",
@@ -95,7 +63,7 @@
           true
         ],
         "week_on": 6,
-        "days_left": 1,
+        "days_left": 0,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -127,7 +95,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": 7,
+        "days_left": 6,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -158,17 +126,17 @@
           false,
           false
         ],
-        "week_on": 5,
-        "days_left": 8,
+        "week_on": 6,
+        "days_left": 7,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
         "conv_chat_done": false,
         "welcome_pack": false,
         "follow_up": "",
-        "missing_checkins": 2,
+        "missing_checkins": 3,
         "completed_checkins": 3,
-        "expected_checkins": 5,
+        "expected_checkins": 6,
         "paused": false,
         "pink_red": false,
         "pause_reason": "spinal fusion and lymphoedema right arm"
@@ -191,7 +159,7 @@
           false
         ],
         "week_on": 5,
-        "days_left": 13,
+        "days_left": 12,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -223,7 +191,7 @@
           false
         ],
         "week_on": 1,
-        "days_left": 40,
+        "days_left": 39,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -255,7 +223,7 @@
           false
         ],
         "week_on": null,
-        "days_left": 61,
+        "days_left": 60,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -271,6 +239,38 @@
       }
     ],
     "recent": [
+      {
+        "name": "michelle taggart",
+        "cohort": "October",
+        "joined": "2026-10-30",
+        "end": "2026-12-11",
+        "goal": ", my main goal is to lose weight, improve my overall health and manage my type 2 diabetes better. Ideally, I would love to reach a point where I no longer need to take Metformin.",
+        "notes": "",
+        "nutrition_sent": false,
+        "inbody_done": false,
+        "check_ins": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "week_on": 6,
+        "days_left": -1,
+        "is_active": false,
+        "is_converted": false,
+        "not_converted": false,
+        "conv_chat_done": false,
+        "welcome_pack": false,
+        "follow_up": "",
+        "missing_checkins": 3,
+        "completed_checkins": 3,
+        "expected_checkins": 6,
+        "paused": false,
+        "pink_red": false,
+        "pause_reason": ""
+      },
       {
         "name": "anne forgrave",
         "cohort": "October",
@@ -289,7 +289,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -2,
+        "days_left": -3,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -321,7 +321,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -7,
+        "days_left": -8,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -353,7 +353,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -18,
+        "days_left": -19,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -385,7 +385,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -19,
+        "days_left": -20,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -417,7 +417,7 @@
           true
         ],
         "week_on": 6,
-        "days_left": -21,
+        "days_left": -22,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -449,7 +449,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -30,
+        "days_left": -31,
         "is_active": false,
         "is_converted": true,
         "not_converted": false,
@@ -481,7 +481,7 @@
           true
         ],
         "week_on": 6,
-        "days_left": -32,
+        "days_left": -33,
         "is_active": false,
         "is_converted": true,
         "not_converted": false,
@@ -513,7 +513,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -32,
+        "days_left": -33,
         "is_active": false,
         "is_converted": false,
         "not_converted": true,
@@ -545,7 +545,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -49,
+        "days_left": -50,
         "is_active": false,
         "is_converted": true,
         "not_converted": false,
@@ -577,7 +577,7 @@
           true
         ],
         "week_on": 6,
-        "days_left": -53,
+        "days_left": -54,
         "is_active": false,
         "is_converted": false,
         "not_converted": true,
@@ -590,38 +590,6 @@
         "paused": false,
         "pink_red": false,
         "pause_reason": "epliepsy,ocd,adhd. adhd looses interest when not seeing resukts straight away"
-      },
-      {
-        "name": "Babs",
-        "cohort": "September",
-        "joined": "2026-09-04",
-        "end": "2026-10-16",
-        "goal": "get stronger fitter and more energery ",
-        "notes": "works full time sat sunday ",
-        "nutrition_sent": true,
-        "inbody_done": true,
-        "check_ins": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          false
-        ],
-        "week_on": 6,
-        "days_left": -56,
-        "is_active": false,
-        "is_converted": true,
-        "not_converted": false,
-        "conv_chat_done": false,
-        "welcome_pack": true,
-        "follow_up": "",
-        "missing_checkins": 1,
-        "completed_checkins": 5,
-        "expected_checkins": 6,
-        "paused": false,
-        "pink_red": false,
-        "pause_reason": "works full time sat sunday"
       }
     ],
     "paused": [
@@ -643,7 +611,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -41,
+        "days_left": -42,
         "is_active": false,
         "is_converted": false,
         "not_converted": true,
@@ -675,7 +643,7 @@
           false
         ],
         "week_on": 5,
-        "days_left": 14,
+        "days_left": 13,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -707,7 +675,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -122,
+        "days_left": -123,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -739,7 +707,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -41,
+        "days_left": -42,
         "is_active": false,
         "is_converted": false,
         "not_converted": true,
@@ -771,7 +739,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": 7,
+        "days_left": 6,
         "is_active": true,
         "is_converted": false,
         "not_converted": false,
@@ -803,7 +771,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -2,
+        "days_left": -3,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -835,7 +803,7 @@
           false
         ],
         "week_on": 6,
-        "days_left": -302,
+        "days_left": -303,
         "is_active": false,
         "is_converted": false,
         "not_converted": false,
@@ -852,29 +820,14 @@
     ],
     "alerts": [
       {
-        "member": "michelle taggart",
-        "type": "missing_checkin",
-        "detail": "Missing 3 check-in(s) (on week 6)"
-      },
-      {
-        "member": "michelle taggart",
+        "member": "julia millar",
         "type": "nutrition",
         "detail": "Nutrition guide not sent yet"
       },
       {
-        "member": "michelle taggart",
+        "member": "julia millar",
         "type": "conversion",
         "detail": "0d left \u2014 conversion chat not scheduled!"
-      },
-      {
-        "member": "julia millar",
-        "type": "nutrition",
-        "detail": "Nutrition guide not sent yet"
-      },
-      {
-        "member": "julia millar",
-        "type": "conversion",
-        "detail": "1d left \u2014 conversion chat not scheduled!"
       },
       {
         "member": "deirdre Bones",
@@ -884,17 +837,17 @@
       {
         "member": "deirdre Bones",
         "type": "conversion",
-        "detail": "7d left \u2014 conversion chat not scheduled!"
+        "detail": "6d left \u2014 conversion chat not scheduled!"
       },
       {
         "member": "Lisa bell",
         "type": "missing_checkin",
-        "detail": "Missing 2 check-in(s) (on week 5)"
+        "detail": "Missing 3 check-in(s) (on week 6)"
       },
       {
         "member": "Lisa bell",
         "type": "conversion",
-        "detail": "8d left \u2014 conversion chat not scheduled!"
+        "detail": "7d left \u2014 conversion chat not scheduled!"
       },
       {
         "member": "Nicola Neill",
@@ -909,7 +862,7 @@
       {
         "member": "Nicola Neill",
         "type": "conversion",
-        "detail": "13d left \u2014 conversion chat not scheduled!"
+        "detail": "12d left \u2014 conversion chat not scheduled!"
       },
       {
         "member": "Karen Newness",
@@ -928,10 +881,10 @@
       }
     ],
     "stats": {
-      "active_count": 7,
+      "active_count": 6,
       "paused_count": 7,
-      "conv_rate": 36,
-      "converted": 4,
+      "conv_rate": 27,
+      "converted": 3,
       "not_converted": 2,
       "total_complete": 11
     }
@@ -959,7 +912,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-22",
-        "days_to_due": 42,
+        "days_to_due": 41,
         "overdue": false
       },
       {
@@ -983,7 +936,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-20",
-        "days_to_due": 40,
+        "days_to_due": 39,
         "overdue": false
       },
       {
@@ -1007,7 +960,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-19",
-        "days_to_due": 39,
+        "days_to_due": 38,
         "overdue": false
       },
       {
@@ -1031,7 +984,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-14",
-        "days_to_due": 34,
+        "days_to_due": 33,
         "overdue": false
       },
       {
@@ -1055,7 +1008,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-14",
-        "days_to_due": 34,
+        "days_to_due": 33,
         "overdue": false
       },
       {
@@ -1079,7 +1032,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-14",
-        "days_to_due": 34,
+        "days_to_due": 33,
         "overdue": false
       },
       {
@@ -1103,7 +1056,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-13",
-        "days_to_due": 33,
+        "days_to_due": 32,
         "overdue": false
       },
       {
@@ -1127,7 +1080,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-05",
-        "days_to_due": 25,
+        "days_to_due": 24,
         "overdue": false
       },
       {
@@ -1151,7 +1104,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1175,7 +1128,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1199,7 +1152,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1223,7 +1176,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1247,7 +1200,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1271,7 +1224,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-04",
-        "days_to_due": 24,
+        "days_to_due": 23,
         "overdue": false
       },
       {
@@ -1295,7 +1248,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-01",
-        "days_to_due": 21,
+        "days_to_due": 20,
         "overdue": false
       },
       {
@@ -1319,7 +1272,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2027-01-01",
-        "days_to_due": 21,
+        "days_to_due": 20,
         "overdue": false
       },
       {
@@ -1343,7 +1296,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-31",
-        "days_to_due": 20,
+        "days_to_due": 19,
         "overdue": false
       },
       {
@@ -1367,7 +1320,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-31",
-        "days_to_due": 20,
+        "days_to_due": 19,
         "overdue": false
       },
       {
@@ -1391,7 +1344,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-29",
-        "days_to_due": 18,
+        "days_to_due": 17,
         "overdue": false
       },
       {
@@ -1415,7 +1368,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-29",
-        "days_to_due": 18,
+        "days_to_due": 17,
         "overdue": false
       },
       {
@@ -1439,7 +1392,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-28",
-        "days_to_due": 17,
+        "days_to_due": 16,
         "overdue": false
       },
       {
@@ -1463,7 +1416,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-26",
-        "days_to_due": 15,
+        "days_to_due": 14,
         "overdue": false
       },
       {
@@ -1487,7 +1440,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-26",
-        "days_to_due": 15,
+        "days_to_due": 14,
         "overdue": false
       },
       {
@@ -1511,7 +1464,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-22",
-        "days_to_due": 11,
+        "days_to_due": 10,
         "overdue": false
       },
       {
@@ -1535,7 +1488,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-21",
-        "days_to_due": 10,
+        "days_to_due": 9,
         "overdue": false
       },
       {
@@ -1559,7 +1512,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-21",
-        "days_to_due": 10,
+        "days_to_due": 9,
         "overdue": false
       },
       {
@@ -1583,7 +1536,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-18",
-        "days_to_due": 7,
+        "days_to_due": 6,
         "overdue": false
       },
       {
@@ -1607,7 +1560,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-18",
-        "days_to_due": 7,
+        "days_to_due": 6,
         "overdue": false
       },
       {
@@ -1631,7 +1584,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-18",
-        "days_to_due": 7,
+        "days_to_due": 6,
         "overdue": false
       },
       {
@@ -1655,7 +1608,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-17",
-        "days_to_due": 6,
+        "days_to_due": 5,
         "overdue": false
       },
       {
@@ -1679,7 +1632,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-15",
-        "days_to_due": 4,
+        "days_to_due": 3,
         "overdue": false
       },
       {
@@ -1703,7 +1656,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-14",
-        "days_to_due": 3,
+        "days_to_due": 2,
         "overdue": false
       },
       {
@@ -1727,7 +1680,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-14",
-        "days_to_due": 3,
+        "days_to_due": 2,
         "overdue": false
       },
       {
@@ -1751,7 +1704,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-12",
-        "days_to_due": 1,
+        "days_to_due": 0,
         "overdue": false
       },
       {
@@ -1775,7 +1728,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-08",
-        "days_to_due": -3,
+        "days_to_due": -4,
         "overdue": true
       },
       {
@@ -1799,7 +1752,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-08",
-        "days_to_due": -3,
+        "days_to_due": -4,
         "overdue": true
       },
       {
@@ -1823,7 +1776,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-08",
-        "days_to_due": -3,
+        "days_to_due": -4,
         "overdue": true
       },
       {
@@ -1847,7 +1800,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-05",
-        "days_to_due": -6,
+        "days_to_due": -7,
         "overdue": true
       },
       {
@@ -1871,7 +1824,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-03",
-        "days_to_due": -8,
+        "days_to_due": -9,
         "overdue": true
       },
       {
@@ -1895,7 +1848,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-02",
-        "days_to_due": -9,
+        "days_to_due": -10,
         "overdue": true
       },
       {
@@ -1919,7 +1872,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-02",
-        "days_to_due": -9,
+        "days_to_due": -10,
         "overdue": true
       },
       {
@@ -1943,7 +1896,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-12-01",
-        "days_to_due": -10,
+        "days_to_due": -11,
         "overdue": true
       },
       {
@@ -1967,7 +1920,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-28",
-        "days_to_due": -13,
+        "days_to_due": -14,
         "overdue": true
       },
       {
@@ -1991,7 +1944,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-27",
-        "days_to_due": -14,
+        "days_to_due": -15,
         "overdue": true
       },
       {
@@ -2015,7 +1968,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-25",
-        "days_to_due": -16,
+        "days_to_due": -17,
         "overdue": true
       },
       {
@@ -2039,7 +1992,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-23",
-        "days_to_due": -18,
+        "days_to_due": -19,
         "overdue": true
       },
       {
@@ -2063,7 +2016,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-23",
-        "days_to_due": -18,
+        "days_to_due": -19,
         "overdue": true
       },
       {
@@ -2087,7 +2040,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-23",
-        "days_to_due": -18,
+        "days_to_due": -19,
         "overdue": true
       },
       {
@@ -2111,7 +2064,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-21",
-        "days_to_due": -20,
+        "days_to_due": -21,
         "overdue": true
       },
       {
@@ -2135,7 +2088,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-20",
-        "days_to_due": -21,
+        "days_to_due": -22,
         "overdue": true
       },
       {
@@ -2159,7 +2112,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-19",
-        "days_to_due": -22,
+        "days_to_due": -23,
         "overdue": true
       },
       {
@@ -2183,7 +2136,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-11",
-        "days_to_due": -30,
+        "days_to_due": -31,
         "overdue": true
       },
       {
@@ -2207,7 +2160,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-07",
-        "days_to_due": -34,
+        "days_to_due": -35,
         "overdue": true
       },
       {
@@ -2231,7 +2184,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-06",
-        "days_to_due": -35,
+        "days_to_due": -36,
         "overdue": true
       },
       {
@@ -2255,7 +2208,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-06",
-        "days_to_due": -35,
+        "days_to_due": -36,
         "overdue": true
       },
       {
@@ -2279,7 +2232,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-06",
-        "days_to_due": -35,
+        "days_to_due": -36,
         "overdue": true
       },
       {
@@ -2303,7 +2256,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-06",
-        "days_to_due": -35,
+        "days_to_due": -36,
         "overdue": true
       },
       {
@@ -2327,7 +2280,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-06",
-        "days_to_due": -35,
+        "days_to_due": -36,
         "overdue": true
       },
       {
@@ -2351,7 +2304,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-05",
-        "days_to_due": -36,
+        "days_to_due": -37,
         "overdue": true
       },
       {
@@ -2375,7 +2328,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-11-02",
-        "days_to_due": -39,
+        "days_to_due": -40,
         "overdue": true
       },
       {
@@ -2399,7 +2352,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-31",
-        "days_to_due": -41,
+        "days_to_due": -42,
         "overdue": true
       },
       {
@@ -2423,7 +2376,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-31",
-        "days_to_due": -41,
+        "days_to_due": -42,
         "overdue": true
       },
       {
@@ -2447,7 +2400,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-31",
-        "days_to_due": -41,
+        "days_to_due": -42,
         "overdue": true
       },
       {
@@ -2471,7 +2424,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-30",
-        "days_to_due": -42,
+        "days_to_due": -43,
         "overdue": true
       },
       {
@@ -2495,7 +2448,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-29",
-        "days_to_due": -43,
+        "days_to_due": -44,
         "overdue": true
       },
       {
@@ -2519,7 +2472,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-26",
-        "days_to_due": -46,
+        "days_to_due": -47,
         "overdue": true
       },
       {
@@ -2543,7 +2496,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-23",
-        "days_to_due": -49,
+        "days_to_due": -50,
         "overdue": true
       },
       {
@@ -2567,7 +2520,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-23",
-        "days_to_due": -49,
+        "days_to_due": -50,
         "overdue": true
       },
       {
@@ -2591,7 +2544,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-22",
-        "days_to_due": -50,
+        "days_to_due": -51,
         "overdue": true
       },
       {
@@ -2615,7 +2568,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-21",
-        "days_to_due": -51,
+        "days_to_due": -52,
         "overdue": true
       },
       {
@@ -2639,7 +2592,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-21",
-        "days_to_due": -51,
+        "days_to_due": -52,
         "overdue": true
       },
       {
@@ -2663,7 +2616,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-19",
-        "days_to_due": -53,
+        "days_to_due": -54,
         "overdue": true
       },
       {
@@ -2687,7 +2640,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-19",
-        "days_to_due": -53,
+        "days_to_due": -54,
         "overdue": true
       },
       {
@@ -2711,7 +2664,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-19",
-        "days_to_due": -53,
+        "days_to_due": -54,
         "overdue": true
       },
       {
@@ -2735,7 +2688,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-19",
-        "days_to_due": -53,
+        "days_to_due": -54,
         "overdue": true
       },
       {
@@ -2759,7 +2712,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-19",
-        "days_to_due": -53,
+        "days_to_due": -54,
         "overdue": true
       },
       {
@@ -2783,7 +2736,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-17",
-        "days_to_due": -55,
+        "days_to_due": -56,
         "overdue": true
       },
       {
@@ -2807,7 +2760,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-17",
-        "days_to_due": -55,
+        "days_to_due": -56,
         "overdue": true
       },
       {
@@ -2831,7 +2784,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-17",
-        "days_to_due": -55,
+        "days_to_due": -56,
         "overdue": true
       },
       {
@@ -2855,7 +2808,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-16",
-        "days_to_due": -56,
+        "days_to_due": -57,
         "overdue": true
       },
       {
@@ -2879,7 +2832,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-16",
-        "days_to_due": -56,
+        "days_to_due": -57,
         "overdue": true
       },
       {
@@ -2903,7 +2856,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-15",
-        "days_to_due": -57,
+        "days_to_due": -58,
         "overdue": true
       },
       {
@@ -2927,7 +2880,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-15",
-        "days_to_due": -57,
+        "days_to_due": -58,
         "overdue": true
       },
       {
@@ -2951,7 +2904,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-14",
-        "days_to_due": -58,
+        "days_to_due": -59,
         "overdue": true
       },
       {
@@ -2975,7 +2928,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-09",
-        "days_to_due": -63,
+        "days_to_due": -64,
         "overdue": true
       },
       {
@@ -2999,7 +2952,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-07",
-        "days_to_due": -65,
+        "days_to_due": -66,
         "overdue": true
       },
       {
@@ -3023,7 +2976,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-02",
-        "days_to_due": -70,
+        "days_to_due": -71,
         "overdue": true
       },
       {
@@ -3047,7 +3000,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-10-02",
-        "days_to_due": -70,
+        "days_to_due": -71,
         "overdue": true
       },
       {
@@ -3071,7 +3024,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-29",
-        "days_to_due": -73,
+        "days_to_due": -74,
         "overdue": true
       },
       {
@@ -3095,7 +3048,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-28",
-        "days_to_due": -74,
+        "days_to_due": -75,
         "overdue": true
       },
       {
@@ -3119,7 +3072,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-26",
-        "days_to_due": -76,
+        "days_to_due": -77,
         "overdue": true
       },
       {
@@ -3143,7 +3096,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-26",
-        "days_to_due": -76,
+        "days_to_due": -77,
         "overdue": true
       },
       {
@@ -3167,7 +3120,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-25",
-        "days_to_due": -77,
+        "days_to_due": -78,
         "overdue": true
       },
       {
@@ -3191,7 +3144,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-25",
-        "days_to_due": -77,
+        "days_to_due": -78,
         "overdue": true
       },
       {
@@ -3215,7 +3168,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-25",
-        "days_to_due": -77,
+        "days_to_due": -78,
         "overdue": true
       },
       {
@@ -3239,7 +3192,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-25",
-        "days_to_due": -77,
+        "days_to_due": -78,
         "overdue": true
       },
       {
@@ -3263,7 +3216,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-24",
-        "days_to_due": -78,
+        "days_to_due": -79,
         "overdue": true
       },
       {
@@ -3287,7 +3240,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-23",
-        "days_to_due": -79,
+        "days_to_due": -80,
         "overdue": true
       },
       {
@@ -3311,7 +3264,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-22",
-        "days_to_due": -80,
+        "days_to_due": -81,
         "overdue": true
       },
       {
@@ -3335,7 +3288,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-21",
-        "days_to_due": -81,
+        "days_to_due": -82,
         "overdue": true
       },
       {
@@ -3359,7 +3312,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-21",
-        "days_to_due": -81,
+        "days_to_due": -82,
         "overdue": true
       },
       {
@@ -3383,7 +3336,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-19",
-        "days_to_due": -83,
+        "days_to_due": -84,
         "overdue": true
       },
       {
@@ -3407,7 +3360,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-18",
-        "days_to_due": -84,
+        "days_to_due": -85,
         "overdue": true
       },
       {
@@ -3431,7 +3384,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-17",
-        "days_to_due": -85,
+        "days_to_due": -86,
         "overdue": true
       },
       {
@@ -3455,7 +3408,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-16",
-        "days_to_due": -86,
+        "days_to_due": -87,
         "overdue": true
       },
       {
@@ -3479,7 +3432,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-15",
-        "days_to_due": -87,
+        "days_to_due": -88,
         "overdue": true
       },
       {
@@ -3503,7 +3456,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-14",
-        "days_to_due": -88,
+        "days_to_due": -89,
         "overdue": true
       },
       {
@@ -3527,7 +3480,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-04",
-        "days_to_due": -98,
+        "days_to_due": -99,
         "overdue": true
       },
       {
@@ -3551,7 +3504,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-09-04",
-        "days_to_due": -98,
+        "days_to_due": -99,
         "overdue": true
       },
       {
@@ -3575,7 +3528,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-28",
-        "days_to_due": -105,
+        "days_to_due": -106,
         "overdue": true
       },
       {
@@ -3599,7 +3552,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-28",
-        "days_to_due": -105,
+        "days_to_due": -106,
         "overdue": true
       },
       {
@@ -3623,7 +3576,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-28",
-        "days_to_due": -105,
+        "days_to_due": -106,
         "overdue": true
       },
       {
@@ -3647,7 +3600,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-26",
-        "days_to_due": -107,
+        "days_to_due": -108,
         "overdue": true
       },
       {
@@ -3671,7 +3624,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-26",
-        "days_to_due": -107,
+        "days_to_due": -108,
         "overdue": true
       },
       {
@@ -3695,7 +3648,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-22",
-        "days_to_due": -111,
+        "days_to_due": -112,
         "overdue": true
       },
       {
@@ -3719,7 +3672,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-22",
-        "days_to_due": -111,
+        "days_to_due": -112,
         "overdue": true
       },
       {
@@ -3743,7 +3696,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-20",
-        "days_to_due": -113,
+        "days_to_due": -114,
         "overdue": true
       },
       {
@@ -3767,7 +3720,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-18",
-        "days_to_due": -115,
+        "days_to_due": -116,
         "overdue": true
       },
       {
@@ -3791,7 +3744,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-17",
-        "days_to_due": -116,
+        "days_to_due": -117,
         "overdue": true
       },
       {
@@ -3815,7 +3768,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-15",
-        "days_to_due": -118,
+        "days_to_due": -119,
         "overdue": true
       },
       {
@@ -3839,7 +3792,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-13",
-        "days_to_due": -120,
+        "days_to_due": -121,
         "overdue": true
       },
       {
@@ -3863,7 +3816,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-11",
-        "days_to_due": -122,
+        "days_to_due": -123,
         "overdue": true
       },
       {
@@ -3887,7 +3840,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-08",
-        "days_to_due": -125,
+        "days_to_due": -126,
         "overdue": true
       },
       {
@@ -3911,7 +3864,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-04",
-        "days_to_due": -129,
+        "days_to_due": -130,
         "overdue": true
       },
       {
@@ -3935,7 +3888,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-04",
-        "days_to_due": -129,
+        "days_to_due": -130,
         "overdue": true
       },
       {
@@ -3959,7 +3912,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-08-01",
-        "days_to_due": -132,
+        "days_to_due": -133,
         "overdue": true
       },
       {
@@ -3983,7 +3936,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-31",
-        "days_to_due": -133,
+        "days_to_due": -134,
         "overdue": true
       },
       {
@@ -4007,7 +3960,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-31",
-        "days_to_due": -133,
+        "days_to_due": -134,
         "overdue": true
       },
       {
@@ -4031,7 +3984,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-31",
-        "days_to_due": -133,
+        "days_to_due": -134,
         "overdue": true
       },
       {
@@ -4055,7 +4008,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-30",
-        "days_to_due": -134,
+        "days_to_due": -135,
         "overdue": true
       },
       {
@@ -4079,7 +4032,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-29",
-        "days_to_due": -135,
+        "days_to_due": -136,
         "overdue": true
       },
       {
@@ -4103,7 +4056,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-28",
-        "days_to_due": -136,
+        "days_to_due": -137,
         "overdue": true
       },
       {
@@ -4127,7 +4080,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-28",
-        "days_to_due": -136,
+        "days_to_due": -137,
         "overdue": true
       },
       {
@@ -4151,7 +4104,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-22",
-        "days_to_due": -142,
+        "days_to_due": -143,
         "overdue": true
       },
       {
@@ -4175,7 +4128,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-22",
-        "days_to_due": -142,
+        "days_to_due": -143,
         "overdue": true
       },
       {
@@ -4199,7 +4152,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-21",
-        "days_to_due": -143,
+        "days_to_due": -144,
         "overdue": true
       },
       {
@@ -4223,7 +4176,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-21",
-        "days_to_due": -143,
+        "days_to_due": -144,
         "overdue": true
       },
       {
@@ -4247,7 +4200,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-20",
-        "days_to_due": -144,
+        "days_to_due": -145,
         "overdue": true
       },
       {
@@ -4271,7 +4224,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-16",
-        "days_to_due": -148,
+        "days_to_due": -149,
         "overdue": true
       },
       {
@@ -4295,7 +4248,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-14",
-        "days_to_due": -150,
+        "days_to_due": -151,
         "overdue": true
       },
       {
@@ -4319,7 +4272,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-13",
-        "days_to_due": -151,
+        "days_to_due": -152,
         "overdue": true
       },
       {
@@ -4343,7 +4296,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-13",
-        "days_to_due": -151,
+        "days_to_due": -152,
         "overdue": true
       },
       {
@@ -4367,7 +4320,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-09",
-        "days_to_due": -155,
+        "days_to_due": -156,
         "overdue": true
       },
       {
@@ -4391,7 +4344,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-07",
-        "days_to_due": -157,
+        "days_to_due": -158,
         "overdue": true
       },
       {
@@ -4415,7 +4368,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-06",
-        "days_to_due": -158,
+        "days_to_due": -159,
         "overdue": true
       },
       {
@@ -4439,7 +4392,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-06",
-        "days_to_due": -158,
+        "days_to_due": -159,
         "overdue": true
       },
       {
@@ -4463,7 +4416,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-06",
-        "days_to_due": -158,
+        "days_to_due": -159,
         "overdue": true
       },
       {
@@ -4487,7 +4440,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-06",
-        "days_to_due": -158,
+        "days_to_due": -159,
         "overdue": true
       },
       {
@@ -4511,7 +4464,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-06",
-        "days_to_due": -158,
+        "days_to_due": -159,
         "overdue": true
       },
       {
@@ -4535,7 +4488,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-04",
-        "days_to_due": -160,
+        "days_to_due": -161,
         "overdue": true
       },
       {
@@ -4559,7 +4512,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-04",
-        "days_to_due": -160,
+        "days_to_due": -161,
         "overdue": true
       },
       {
@@ -4583,7 +4536,7 @@
         "mineral_change": null,
         "vfa_change": null,
         "next_due": "2026-07-03",
-        "days_to_due": -161,
+        "days_to_due": -162,
         "overdue": true
       }
     ],
@@ -5415,8 +5368,8 @@
     }
   },
   "teamup": {
-    "total_members": 166,
-    "recurring": 107,
+    "total_members": 165,
+    "recurring": 106,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5485,10 +5438,6 @@
       {
         "id": 7209125,
         "name": "Christine Calvin"
-      },
-      {
-        "id": 11546736,
-        "name": "Claire Leeke"
       },
       {
         "id": 7196665,
@@ -5847,7 +5796,7 @@
         "name": "susan Henry"
       }
     ],
-    "trial": 10,
+    "trial": 9,
     "trial_members": [
       {
         "id": 14364367,
@@ -5860,10 +5809,6 @@
       {
         "id": 14234793,
         "name": "Jillian boyd"
-      },
-      {
-        "id": 14185563,
-        "name": "Julia Millar"
       },
       {
         "id": 14341205,
@@ -5891,7 +5836,7 @@
       }
     ],
     "new_this_month": 72,
-    "cancellations_this_month": 9,
+    "cancellations_this_month": 8,
     "leaving_members": [
       {
         "id": 12931950,
@@ -5900,10 +5845,6 @@
       {
         "id": 12742363,
         "name": "Catherine McMullan"
-      },
-      {
-        "id": 11546736,
-        "name": "Claire Leeke"
       },
       {
         "id": 9388799,
@@ -6723,9 +6664,9 @@
       }
     ],
     "cancelled_ytd": 61,
-    "churn_rate": 5.7,
-    "avg_member_price": 136.4,
-    "monthly_recurring_revenue": 14186.0,
+    "churn_rate": 5.1,
+    "avg_member_price": 136.52,
+    "monthly_recurring_revenue": 14062.0,
     "avg_tenure_months": 8.4,
     "cancelled_last_month": 1,
     "cancelled_members": [
@@ -7234,7 +7175,7 @@
       },
       {
         "name": "Elevate",
-        "count": 44,
+        "count": 43,
         "members": [
           {
             "id": 10803724,
@@ -7271,10 +7212,6 @@
           {
             "id": 12215372,
             "name": "Chrissie taggart"
-          },
-          {
-            "id": 11546736,
-            "name": "Claire Leeke"
           },
           {
             "id": 12671936,
@@ -7543,52 +7480,6 @@
         ]
       },
       {
-        "name": "6 Week Jumpstart",
-        "count": 10,
-        "members": [
-          {
-            "id": 14364367,
-            "name": "Anne McKenna"
-          },
-          {
-            "id": 14231263,
-            "name": "Deirdre Bones"
-          },
-          {
-            "id": 14234793,
-            "name": "Jillian boyd"
-          },
-          {
-            "id": 14185563,
-            "name": "Julia Millar"
-          },
-          {
-            "id": 14341205,
-            "name": "Karen Newnes"
-          },
-          {
-            "id": 14248406,
-            "name": "Kay Blackburn"
-          },
-          {
-            "id": 13507202,
-            "name": "Linda Greer"
-          },
-          {
-            "id": 14237342,
-            "name": "Lisa Bell"
-          },
-          {
-            "id": 14241693,
-            "name": "Nicola Neill"
-          },
-          {
-            "id": 14221384,
-            "name": "Pat Culbertson"
-          }
-        ]
-      },
-      {
         "name": "4 PT Sessions",
         "count": 9,
         "members": [
@@ -7627,6 +7518,48 @@
           {
             "id": 13248943,
             "name": "Yasmine Douglas"
+          }
+        ]
+      },
+      {
+        "name": "6 Week Jumpstart",
+        "count": 9,
+        "members": [
+          {
+            "id": 14364367,
+            "name": "Anne McKenna"
+          },
+          {
+            "id": 14231263,
+            "name": "Deirdre Bones"
+          },
+          {
+            "id": 14234793,
+            "name": "Jillian boyd"
+          },
+          {
+            "id": 14341205,
+            "name": "Karen Newnes"
+          },
+          {
+            "id": 14248406,
+            "name": "Kay Blackburn"
+          },
+          {
+            "id": 13507202,
+            "name": "Linda Greer"
+          },
+          {
+            "id": 14237342,
+            "name": "Lisa Bell"
+          },
+          {
+            "id": 14241693,
+            "name": "Nicola Neill"
+          },
+          {
+            "id": 14221384,
+            "name": "Pat Culbertson"
           }
         ]
       },
@@ -7864,7 +7797,7 @@
         "bottom_days": [
           {
             "day": "Saturday",
-            "count": 258
+            "count": 234
           },
           {
             "day": "Thursday",
@@ -7898,7 +7831,7 @@
           },
           {
             "name": "Elevate",
-            "count": 345
+            "count": 321
           },
           {
             "name": "Strongevity",
@@ -8014,9 +7947,9 @@
             "day": "Saturday",
             "time": "9am",
             "name": "Elevate",
-            "count": 66,
-            "sessions": 12,
-            "avg": 5.5,
+            "count": 59,
+            "sessions": 11,
+            "avg": 5.4,
             "label": "Saturday 9am Elevate"
           },
           {
@@ -8047,7 +7980,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3097
+        "total_attended": 3073
       },
       "last_30_days": {
         "top_days": [
@@ -8061,7 +7994,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 204
+            "count": 158
           },
           {
             "day": "Thursday",
@@ -8087,7 +8020,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 204
+            "count": 158
           },
           {
             "day": "Monday",
@@ -8105,26 +8038,22 @@
           },
           {
             "name": "Build: Full Body",
-            "count": 170
+            "count": 151
           },
           {
             "name": "Elevate",
             "count": 124
           },
           {
-            "name": "Plate",
-            "count": 71
-          },
-          {
             "name": "Mobility",
             "count": 65
+          },
+          {
+            "name": "Plate",
+            "count": 62
           }
         ],
         "bottom_classes": [
-          {
-            "name": "Capacity",
-            "count": 16
-          },
           {
             "name": "Life Sized Monopoly",
             "count": 20
@@ -8135,11 +8064,15 @@
           },
           {
             "name": "Strongevity",
-            "count": 56
+            "count": 50
           },
           {
             "name": "Circuits",
-            "count": 64
+            "count": 57
+          },
+          {
+            "name": "Plate",
+            "count": 62
           },
           {
             "name": "Mobility",
@@ -8207,9 +8140,9 @@
             "day": "Wednesday",
             "time": "8pm",
             "name": "Capacity",
-            "count": 16,
-            "sessions": 4,
-            "avg": 4.0,
+            "count": 11,
+            "sessions": 3,
+            "avg": 3.7,
             "label": "Wednesday 8pm Capacity"
           },
           {
@@ -8225,8 +8158,8 @@
             "day": "Wednesday",
             "time": "11am",
             "name": "Strongevity",
-            "count": 18,
-            "sessions": 3,
+            "count": 12,
+            "sessions": 2,
             "avg": 6.0,
             "label": "Wednesday 11am Strongevity"
           },
@@ -8240,6 +8173,15 @@
             "label": "Saturday 9am Elevate"
           },
           {
+            "day": "Wednesday",
+            "time": "7pm",
+            "name": "Plate",
+            "count": 26,
+            "sessions": 4,
+            "avg": 6.5,
+            "label": "Wednesday 7pm Plate"
+          },
+          {
             "day": "Friday",
             "time": "6pm",
             "name": "Circuits",
@@ -8247,18 +8189,9 @@
             "sessions": 3,
             "avg": 7.0,
             "label": "Friday 6pm Circuits"
-          },
-          {
-            "day": "Wednesday",
-            "time": "7pm",
-            "name": "Plate",
-            "count": 35,
-            "sessions": 5,
-            "avg": 7.0,
-            "label": "Wednesday 7pm Plate"
           }
         ],
-        "total_attended": 1021
+        "total_attended": 975
       },
       "suggestion": "**For quiet studio time between PT and classes:**\n\n1. **Launch a Saturday morning \"Open Gym + Coach\" slot (30-45 min).** Saturday is your quietest day (258 attendees over 90 days). Charge a small drop-in fee or bundle it with membership. A coach present makes it lower-barrier than pure open gym and fills the gap without competing with scheduled classes.\n\n2. **Add a weekday lunchtime \"Strength Basics\" workshop (20 min, twice weekly on Thursday/Friday).** Both days are quiet, and a short, structured micro-session fills gaps between PT blocks while targeting members who can't commit to full classes \u2014 position it as form-coaching or programming intro.\n\n**For the quieter classes themselves:**\n\n3. **Move Capacity and Engine to Tuesday mornings (your busiest day) and test a 6-week \"newcomer invite\" campaign.** Both classes have very low sign-ups (16 and 30 in last 30 days). They may simply be at the wrong time or unknown. A time-shift + targeted emails to members who haven't tried them yet could unlock hidden demand. If that fails after 6 weeks, revisit format or positioning.",
       "capacity": [
@@ -8537,7 +8470,7 @@
       },
       {
         "month": "2026-10",
-        "active": 160,
+        "active": 159,
         "churn": 4.0,
         "by_type": {
           "Empower": 74,
@@ -8548,7 +8481,7 @@
           "Empower PAID IN FULL": 4,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 2,
-          "6 Week Jumpstart": 2,
+          "6 Week Jumpstart": 1,
           "Strongevity Membership": 17,
           "4 Class Pass": 2,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8558,7 +8491,7 @@
       },
       {
         "month": "2026-11",
-        "active": 171,
+        "active": 170,
         "churn": 1.3,
         "by_type": {
           "Empower": 73,
@@ -8569,7 +8502,7 @@
           "Empower PAID IN FULL": 4,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 4,
-          "6 Week Jumpstart": 9,
+          "6 Week Jumpstart": 8,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8580,8 +8513,8 @@
       },
       {
         "month": "2026-12",
-        "active": 175,
-        "churn": 13.6,
+        "active": 174,
+        "churn": 13.1,
         "by_type": {
           "Empower": 69,
           "8 PT Sessions": 4,
@@ -8591,7 +8524,7 @@
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 4,
-          "6 Week Jumpstart": 10,
+          "6 Week Jumpstart": 9,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8609,175 +8542,175 @@
         "id": 13487762,
         "name": "BERNADETTE MCLAUGHLIN",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 13224922,
         "name": "Carol Ferry",
         "membership": "Strongevity Membership",
-        "days_absent": 16,
+        "days_absent": 17,
         "last_seen": "2026-11-25"
       },
       {
         "id": 12162382,
         "name": "Catherine Gavin",
         "membership": "8 PT Sessions",
-        "days_absent": 144,
+        "days_absent": 145,
         "last_seen": "2026-07-20"
       },
       {
         "id": 10746722,
         "name": "Catherine Mckay",
         "membership": "Elevate",
-        "days_absent": 15,
+        "days_absent": 16,
         "last_seen": "2026-11-26"
       },
       {
         "id": 9505781,
         "name": "Claire Green",
         "membership": "Elevate PAID IN FULL",
-        "days_absent": 18,
+        "days_absent": 19,
         "last_seen": "2026-11-23"
       },
       {
         "id": 11546736,
         "name": "Claire Leeke",
-        "membership": "Elevate",
-        "days_absent": 37,
+        "membership": "Strongevity",
+        "days_absent": 38,
         "last_seen": "2026-11-04"
       },
       {
         "id": 10090672,
         "name": "Colleen Morrison",
         "membership": "Strongevity Membership",
-        "days_absent": 16,
+        "days_absent": 17,
         "last_seen": "2026-11-25"
       },
       {
         "id": 13511909,
         "name": "Craig McCollum",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 13520776,
         "name": "Davina Dickson",
         "membership": "Strongevity Membership",
-        "days_absent": 60,
+        "days_absent": 61,
         "last_seen": "2026-10-12"
       },
       {
         "id": 7196665,
         "name": "Deborah Goss",
         "membership": "Empower",
-        "days_absent": 20,
+        "days_absent": 21,
         "last_seen": "2026-11-21"
       },
       {
         "id": 13488742,
         "name": "Diane Thomson",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 10670081,
         "name": "Donna Watton",
         "membership": "Empower",
-        "days_absent": 27,
+        "days_absent": 28,
         "last_seen": "2026-11-14"
       },
       {
         "id": 13542031,
         "name": "Elizabeth Steele",
         "membership": "Strongevity Membership",
-        "days_absent": 37,
+        "days_absent": 38,
         "last_seen": "2026-11-04"
       },
       {
         "id": 10317298,
         "name": "Evelyn Sharpe",
         "membership": "Elevate",
-        "days_absent": 23,
+        "days_absent": 24,
         "last_seen": "2026-11-18"
       },
       {
         "id": 13526500,
         "name": "Geraldine Finch",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 14194200,
         "name": "Heather Henry",
         "membership": "Strongevity",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 13625545,
         "name": "Helen Hamilton",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 12947742,
         "name": "Jayne Scott",
         "membership": "Elevate",
-        "days_absent": 16,
+        "days_absent": 17,
         "last_seen": "2026-11-25"
       },
       {
         "id": 11027616,
         "name": "Joan Stewart",
         "membership": "Strongevity Membership",
-        "days_absent": 39,
+        "days_absent": 40,
         "last_seen": "2026-11-02"
       },
       {
         "id": 9388799,
         "name": "Joanne Hamill",
         "membership": "Evolve",
-        "days_absent": 15,
+        "days_absent": 16,
         "last_seen": "2026-11-26"
       },
       {
         "id": 14050247,
         "name": "Johanna Lapsley",
         "membership": "Elevate",
-        "days_absent": 24,
+        "days_absent": 25,
         "last_seen": "2026-11-17"
       },
       {
         "id": 14248406,
         "name": "Kay Blackburn",
         "membership": "6 Week Jumpstart",
-        "days_absent": 27,
+        "days_absent": 28,
         "last_seen": "2026-11-14"
       },
       {
         "id": 9049277,
         "name": "Kiera Lawthers",
         "membership": "4 PT Sessions",
-        "days_absent": 144,
+        "days_absent": 145,
         "last_seen": "2026-07-20"
       },
       {
         "id": 13512836,
         "name": "Laurie Curran",
         "membership": "Strongevity Membership",
-        "days_absent": 11,
+        "days_absent": 12,
         "last_seen": "2026-11-30"
       },
       {
         "id": 13517095,
         "name": "Linda Adams",
         "membership": "Strongevity Membership",
-        "days_absent": 16,
+        "days_absent": 17,
         "last_seen": "2026-11-25"
       }
     ],
@@ -8785,63 +8718,56 @@
       "first_week": [
         {
           "name": "Anne McKenna",
-          "days_in": 2,
+          "days_in": 3,
           "start_date": "2026-12-09"
         }
       ],
       "new_members": [
         {
           "name": "Deirdre Bones",
-          "days_in": 4,
+          "days_in": 5,
           "start_date": "2026-12-07"
         },
         {
           "name": "Lisa Bell",
-          "days_in": 4,
+          "days_in": 5,
           "start_date": "2026-12-07"
         }
       ],
       "tenure": [
         {
-          "name": "Kirsty Dunn",
-          "label": "5 years",
-          "months": 60,
-          "days_until": -4,
-          "start_date": "2021-12-07"
-        },
-        {
           "name": "Zara Morrison",
           "label": "2 years",
           "months": 24,
-          "days_until": 1,
+          "days_until": 0,
           "start_date": "2024-12-11"
         },
         {
           "name": "Therese Charles",
           "label": "18 months",
           "months": 18,
-          "days_until": 1,
+          "days_until": 0,
           "start_date": "2025-06-12"
         },
         {
           "name": "Noleen McMullan",
           "label": "9 months",
           "months": 9,
-          "days_until": -2,
+          "days_until": -3,
           "start_date": "2026-03-10"
         },
         {
           "name": "Lynda Wright",
           "label": "3 months",
           "months": 3,
-          "days_until": -3,
+          "days_until": -4,
           "start_date": "2026-09-08"
         },
         {
           "name": "Sarah Logan",
           "label": "3 months",
           "months": 3,
-          "days_until": 3,
+          "days_until": 2,
           "start_date": "2026-09-14"
         }
       ]
@@ -9175,7 +9101,7 @@
         "name": "Claire Leeke",
         "email": "claireleeke@hotmail.co.uk",
         "join_date": "2025-10-02",
-        "membership": "Elevate",
+        "membership": "Strongevity",
         "class_count": 97,
         "last_momentum": null
       },
@@ -14552,7 +14478,7 @@
   },
   "role": "coach",
   "coach_brief": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "urgent": [
       {
         "from": "Grace Smith",
