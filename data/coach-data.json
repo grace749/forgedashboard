@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:42:53.206495+00:00",
+  "generated_at": "2026-12-12T15:00:57.141502+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4886,7 +4886,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Move Grace's No Sweat Intro and Meet a Coach sessions to Eilis.** Eilis already runs seven No Sweat Intro classes; consolidating these handover duties with her creates a smoother member onboarding flow and frees Grace entirely from class delivery.\n\n\u2022 **Redistribute Grace's Elevate and Mobility classes to JoJo.** JoJo has capacity and runs Build classes across multiple formats; adding lower-intensity group sessions balances her week and covers the gap left by Grace stepping back.\n\n\u2022 **Cap Eilis's Personal Training at 36\u201340 sessions per month.** She's carrying 48 PT slots (nearly half her load), which risks burnout and limits her availability for group classes. Shift 8\u201312 PT clients to JoJo, who currently does only 13 and has headroom.\n\n\u2022 **Protect JoJo's Tuesday commitment by front-loading her Monday and Wednesday classes.** JoJo is the only Strongevity coach and runs multiple Build formats; clustering non-Tuesday delivery reduces context-switching and safeguards the technically demanding Tuesday schedule.\n\n\u2022 **Ignore Body Composition Scans in timetable planning.** Both JoJo and Eilis logged InBody scans as \"sessions\" (23 combined); these are admin, not coaching. Remove them from workload calculations to see true class and PT capacity.\n\n\u2022 **Assign a secondary coach to Strongevity (JoJo's sole class).** Currently all 13 Strongevity sessions depend on JoJo; train Eilis or rotate coverage so illness or holidays don't collapse that offering.",
+    "advice": "\u2022 **Redistribute Grace's classes immediately**: Her 10 sessions (No Sweat Intro \u00d73, Elevate \u00d73, Circuits \u00d71, Mobility \u00d71) should be split between JoJo and Eilis. Eilis is ready for Elevate and Mobility; JoJo can cover No Sweat Intro and Circuits. This removes Grace from delivery.\n\n\u2022 **Rebalance JoJo's load**: At 123 sessions, JoJo is carrying the studio. Shift her non-technical classes (Strongevity, Full Body) to Eilis to free JoJo for Build: Lower and Upper, where she adds most value. Aim for JoJo at 80\u201390 sessions; Eilis at 110\u2013120.\n\n\u2022 **Move Eilis away from PT dominance**: Eilis is doing 48 PT sessions\u2014nearly half her load. Redirect new PT enquiries to JoJo or consider whether all 48 are truly required; some may be better served by structured group classes. This frees Eilis for more group delivery where she's strong.\n\n\u2022 **Strip out Body Composition scans from coaching time**: Neither JoJo (14) nor Eilis (9) should be doing InBody scans\u2014these are admin tasks. Assign them to front-of-house or create a dedicated 10-minute slot members book separately. Saves ~23 coaching hours per month.\n\n\u2022 **Lock JoJo on Tuesdays and high-skill classes only**: Protect her for Build programmes and Strongevity; hand Plate, No Sweat Intro, and Full Body to Eilis to build her confidence and distribute load fairly.\n\n\u2022 **Review PT pricing or model**: 48 PT slots for one coach in a women's-only studio suggests either strong",
     "period": "November 2026"
   },
   "asana": {
@@ -7797,7 +7797,7 @@
         "bottom_days": [
           {
             "day": "Saturday",
-            "count": 234
+            "count": 257
           },
           {
             "day": "Thursday",
@@ -7831,7 +7831,7 @@
           },
           {
             "name": "Elevate",
-            "count": 321
+            "count": 344
           },
           {
             "name": "Strongevity",
@@ -7947,9 +7947,9 @@
             "day": "Saturday",
             "time": "9am",
             "name": "Elevate",
-            "count": 59,
-            "sessions": 11,
-            "avg": 5.4,
+            "count": 66,
+            "sessions": 12,
+            "avg": 5.5,
             "label": "Saturday 9am Elevate"
           },
           {
@@ -7980,7 +7980,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3073
+        "total_attended": 3096
       },
       "last_30_days": {
         "top_days": [
@@ -8008,7 +8008,7 @@
         "bottom_days": [
           {
             "day": "Saturday",
-            "count": 82
+            "count": 105
           },
           {
             "day": "Friday",
@@ -8042,7 +8042,7 @@
           },
           {
             "name": "Elevate",
-            "count": 124
+            "count": 147
           },
           {
             "name": "Mobility",
@@ -8167,9 +8167,9 @@
             "day": "Saturday",
             "time": "9am",
             "name": "Elevate",
-            "count": 24,
-            "sessions": 4,
-            "avg": 6.0,
+            "count": 31,
+            "sessions": 5,
+            "avg": 6.2,
             "label": "Saturday 9am Elevate"
           },
           {
@@ -8191,9 +8191,9 @@
             "label": "Friday 6pm Circuits"
           }
         ],
-        "total_attended": 975
+        "total_attended": 998
       },
-      "suggestion": "**For quiet studio time between PT and classes:**\n\n1. **Launch a Saturday morning \"Open Gym + Coach\" slot (30-45 min).** Saturday is your quietest day (258 attendees over 90 days). Charge a small drop-in fee or bundle it with membership. A coach present makes it lower-barrier than pure open gym and fills the gap without competing with scheduled classes.\n\n2. **Add a weekday lunchtime \"Strength Basics\" workshop (20 min, twice weekly on Thursday/Friday).** Both days are quiet, and a short, structured micro-session fills gaps between PT blocks while targeting members who can't commit to full classes \u2014 position it as form-coaching or programming intro.\n\n**For the quieter classes themselves:**\n\n3. **Move Capacity and Engine to Tuesday mornings (your busiest day) and test a 6-week \"newcomer invite\" campaign.** Both classes have very low sign-ups (16 and 30 in last 30 days). They may simply be at the wrong time or unknown. A time-shift + targeted emails to members who haven't tried them yet could unlock hidden demand. If that fails after 6 weeks, revisit format or positioning.",
+      "suggestion": "**For quiet studio gaps:**\n\n1. Add a paid \"open studio\" block on Thursday or Friday afternoons (your quietest days)\u2014members book a time slot to use the studio unsupervised or with a coach on standby. Captures demand without needing a full class commitment.\n\n2. Run a 30-min \"Mobility + Strength\" workshop on Saturday mornings before your quietest period\u2014targets the Build class regulars who might add it on, fills dead studio time, and tests whether a shorter format works for low-attendance slots.\n\n**For the quieter classes themselves:**\n\n3. Move **Engine** (30 attendees) to a Thursday or Friday slot instead of its current day\u2014it's being outcompeted on busy days. Pair it with a targeted invite to your cardio-focused Elevate members (147 attend that) as a \"progression\" option, emphasizing conditioning benefits they already value.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -8247,7 +8247,7 @@
           "name": "Elevate",
           "sessions": 52,
           "cap": 12,
-          "avg_attending": 7.1,
+          "avg_attending": 7.0,
           "fill_rate": 59,
           "status": "attention"
         },
