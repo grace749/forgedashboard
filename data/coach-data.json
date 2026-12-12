@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:01:02.060517+00:00",
+  "generated_at": "2026-12-12T07:42:53.206495+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -892,6 +892,30 @@
   "inbody": {
     "scans": [
       {
+        "name": "Coach Grace",
+        "last_scan": "2026-12-12",
+        "scan_count": 25,
+        "weight": 159.5,
+        "smm": 65.3,
+        "pbf": 27.0,
+        "bmi": 25.8,
+        "tbw": null,
+        "protein": null,
+        "mineral": null,
+        "vfa": null,
+        "inbody_age": null,
+        "weight_change": -0.1,
+        "smm_change": 0.7,
+        "pbf_change": 14.5,
+        "tbw_change": null,
+        "protein_change": null,
+        "mineral_change": null,
+        "vfa_change": null,
+        "next_due": "2027-01-23",
+        "days_to_due": 42,
+        "overdue": false
+      },
+      {
         "name": "Julia Millar",
         "last_scan": "2026-12-11",
         "scan_count": 2,
@@ -1003,30 +1027,6 @@
         "weight_change": -22.5,
         "smm_change": -7.0,
         "pbf_change": -0.8,
-        "tbw_change": null,
-        "protein_change": null,
-        "mineral_change": null,
-        "vfa_change": null,
-        "next_due": "2027-01-14",
-        "days_to_due": 33,
-        "overdue": false
-      },
-      {
-        "name": "Coach Grace",
-        "last_scan": "2026-12-03",
-        "scan_count": 24,
-        "weight": 159.6,
-        "smm": 64.6,
-        "pbf": 12.5,
-        "bmi": 25.8,
-        "tbw": null,
-        "protein": null,
-        "mineral": null,
-        "vfa": null,
-        "inbody_age": null,
-        "weight_change": -2.0,
-        "smm_change": -0.9,
-        "pbf_change": -15.3,
         "tbw_change": null,
         "protein_change": null,
         "mineral_change": null,
@@ -14482,6 +14482,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Sat 12 Dec",
+        "snippet": "Hi JoJo, nothing due today or tomorrow, 1 overdue. Overdue Employment form filled out \u00b7 from Grace \u00b7 9 days late Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
+        "id": "1a2690c0af369a21"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Fri 11 Dec",
         "snippet": "Hi JoJo, nothing due today or tomorrow, 1 overdue. Overdue Employment form filled out \u2014 8 days late \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
         "id": "1a263e5a7738cb3a"
@@ -14527,12 +14533,6 @@
         "subject": "Your Forge tasks \u2014 Sun 6 Dec",
         "snippet": "JoJo \u2014 nothing due today or tomorrow, 1 overdue. Overdue Employment form filled out \u2014 from Grace \u2014 3 days late Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
         "id": "1a24a25f8a20ca1c"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Sat 5 Dec",
-        "snippet": "Hi JoJo \u2014 nothing due today, 1 overdue. Overdue Employment form filled out \u2014 2 days late \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
-        "id": "1a244ff88e97ef2d"
       }
     ],
     "important": [],
