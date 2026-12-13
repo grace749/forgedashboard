@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:03:04.120343+00:00",
+  "generated_at": "2026-12-13T15:01:02.493782+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -8,7 +8,7 @@
   "brief": {
     "date": "2026-12-13",
     "event_count": 19,
-    "urgent_count": 1,
+    "urgent_count": 4,
     "enquiry_count": 1,
     "calendar": [
       {
@@ -32,7 +32,7 @@
         "attendees": [],
         "description": "<a href=\"https://www.loveholidays.com/holidays/d/l/?masterId=1634&amp;departureAirports=BFS&amp;nights=3&amp;rooms=2-0&amp;date=2027-03-05&amp;outboundTimeBuckets=0-12&amp;inboundTimeBuckets=18-24&amp",
         "location": "",
-        "prep": "Confirm dates, budget, check availability at ME Marbella Estepona resort."
+        "prep": "Book flight/accommodation, confirm dates/budget with business account."
       },
       {
         "title": "Pay Dan 1/2 mat pay",
@@ -44,7 +44,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Prepare payment transfer for Dan's mat rental (half-month amount)."
+        "prep": "Prepare payment to Dan for mat half-payment."
       },
       {
         "title": "No Sweat Intro",
@@ -98,7 +98,7 @@
         "attendees": [],
         "description": "",
         "location": "",
-        "prep": "Update gym photos/info; schedule post for 12pm Monday."
+        "prep": "Write Google Profile update copy, schedule post."
       },
       {
         "title": "Build: Lower",
@@ -166,20 +166,7 @@
         ],
         "description": "==========\n\nMenopause Makeover Call\n\nPhone:- 07598 808575\nEmail:- nonoblack78@gmail.com\n\nNeed to make a change to this event?\nReschedule:-\nhttps://link.systemizem3.com/widget/booking/GefuWfgOR2pTHhi",
         "location": "",
-        "prep": ""
-      },
-      {
-        "title": "Forge Interview x Lisa",
-        "time": "11:30am",
-        "start_raw": "2026-12-15T11:30:00Z",
-        "day": "Tuesday",
-        "attendees": [
-          "lmoir94@hotmail.co.uk",
-          "jojo@theforge.pt"
-        ],
-        "description": "",
-        "location": "Forge Female Fitness, Unit 7, Taggarts Yard, 18 Meeting House St, Ballymoney BT53 6JN, UK",
-        "prep": ""
+        "prep": "Review menopause coaching notes, prepare call structure/questions."
       },
       {
         "title": "Forge Interview x Mary Theresa",
@@ -192,7 +179,20 @@
         ],
         "description": "",
         "location": "Forge Female Fitness, Unit 7, Taggarts Yard, 18 Meeting House St, Ballymoney BT53 6JN, UK",
-        "prep": ""
+        "prep": "Prepare interview questions, review Mary Theresa's background/application."
+      },
+      {
+        "title": "Forge Interview x Lisa",
+        "time": "3:30pm",
+        "start_raw": "2026-12-15T15:30:00Z",
+        "day": "Tuesday",
+        "attendees": [
+          "lmoir94@hotmail.co.uk",
+          "jojo@theforge.pt"
+        ],
+        "description": "",
+        "location": "Forge Female Fitness, Unit 7, Taggarts Yard, 18 Meeting House St, Ballymoney BT53 6JN, UK",
+        "prep": "Prepare interview questions, review Lisa's background/application."
       },
       {
         "title": "\ud83d\udcde Call: KIm Given",
@@ -229,12 +229,40 @@
     ],
     "urgent": [
       {
+        "from": "Lisa Moir",
+        "from_raw": "Lisa Moir <lmoir94@hotmail.co.uk>",
+        "subject": "Your Forge Female Fitness Coach application",
+        "snippet": "Great, looking forward to meeting you! Lisa Sent from Outlook for iOS From: Grace Smith &lt;grace@theforge.pt&gt; Sent: Sunday, 13 December 2026 10:50:14 To: Lisa Moir &lt;lmoir94@hotmail.co.uk&gt;",
+        "id": "1a26f4d0e158bb43",
+        "thread_id": "1a23b77ffa34f063",
+        "msg_count": 9
+      },
+      {
+        "from": "Reservas ME Marbella",
+        "from_raw": "Reservas ME Marbella <reservasmemarbella@melia.com>",
+        "subject": "Automatic reply: Family stay",
+        "snippet": "\ufeff \ufeff \ufeffEstimado Cliente, Gracias por su inter\u00e9s en el ME Marbella Es un placer informarle que hemos recibido su email correctamente y le responderemos a la mayor brevedad posible. El horario de reservas",
+        "id": "1a26ea91e5b7649f",
+        "thread_id": "1a26ea91e5b7649f",
+        "msg_count": 1,
+        "draft_id": "r-7202237284324995921"
+      },
+      {
         "from": "Jamie Lowe",
         "from_raw": "Jamie Lowe <jamie.lowe@sjpp.co.uk>",
         "subject": "Re Legal and General Applications",
         "snippet": "Hi Grace, Great news, thanks for letting me know. I&#39;ll let Legal and General know too. All the best Jamie Lowe (he/him) Director | Chartered Financial Planner True Self Wealth Ltd Book a meeting",
         "id": "1a25604724d81ef7",
         "thread_id": "1a1f9b376c250dd3",
+        "msg_count": 6
+      },
+      {
+        "from": "jordan swain",
+        "from_raw": "jordan swain <jordanswain23@gmail.com>",
+        "subject": "Filming scripts",
+        "snippet": "Hey Grace, I&#39;ve updated the folders there for you to have a look. Cheers, Jordan https://www.dropbox.com/scl/fo/oifez20wyf04sw3u48yva/ALEGzVvHBxLwqJ4EOYnRn-U?rlkey=3xfuf1k9vreg9b16y5wvvnn93&amp;st=",
+        "id": "1a26f3fa71238321",
+        "thread_id": "1a2315d204bc77ec",
         "msg_count": 6
       }
     ],
@@ -273,10 +301,9 @@
       "by_email": {
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
+        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
-        "sarah@nourishandnurtu.re": "2026-08-15",
-        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -368,10 +395,19 @@
   },
   "ghl": [
     {
+      "name": "Shani Steenson",
+      "channel": "Phone",
+      "message": "Hi, would it be possible to join for the 6 week programme in January.",
+      "age": "3h ago",
+      "unread": 1,
+      "conv_id": "OKiwFpK1BKrOkRS2g0hn",
+      "contact_id": "R30DFO9FjvwhEJDOLqWv"
+    },
+    {
       "name": "KIm Given",
       "channel": "Phone",
       "message": "Im bked in with u to have a chat on Tuesday???",
-      "age": "6h ago",
+      "age": "15h ago",
       "unread": 1,
       "conv_id": "WAIJhEm0iFUnopapIoCV",
       "contact_id": "TVNnOwhZ9yOJBhDvhHJn"
@@ -380,7 +416,7 @@
       "name": "Zara McCaughan",
       "channel": "Phone",
       "message": "How is parenthood? How is wee Banks doing? I'm sure he's getting so big and you can't believe how quickly the time is flying by \ud83e\udd79\ud83d\udc99 x",
-      "age": "8h ago",
+      "age": "17h ago",
       "unread": 2,
       "conv_id": "j6uSpfPFXUJwKQo0Lkvs",
       "contact_id": "KKd6yfEoXgp9LkdyqSC0"
@@ -389,7 +425,7 @@
       "name": "Jaci Mcfetridge",
       "channel": "Phone",
       "message": "Thanks for ur message- i thought i\u2019ve booked in on wed at 7.30pm?",
-      "age": "9h ago",
+      "age": "18h ago",
       "unread": 1,
       "conv_id": "HdX0gphs0Mg3WzJuGGNR",
       "contact_id": "lRXN09rMfaP7ptZ9zSHr"
@@ -398,7 +434,7 @@
       "name": "Nora Turkington",
       "channel": "Phone",
       "message": "\ud83d\udd25",
-      "age": "11h ago",
+      "age": "20h ago",
       "unread": 1,
       "conv_id": "zbZMUwvWIQb4wPdaKD6P",
       "contact_id": "HbPDrweeC1VENtypNXSs"
@@ -407,7 +443,7 @@
       "name": "Noeleen Black",
       "channel": "Phone",
       "message": "Yes i would love more information please. I thought i had scheduled a call for Tuesday morning??",
-      "age": "15h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "NPFzIdbU3AY2WsVu1RPH",
       "contact_id": "JvFL6gsq4fWH5GGAyT6U"
@@ -416,7 +452,7 @@
       "name": "Sheila Lundy",
       "channel": "Phone",
       "message": "Hi Grace - it\u2019s only two classes a week and I want to stay with three so I will just keep my existing membership. Thanks for the info. Sheila",
-      "age": "18h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "TcrxAet44Yh76BmcWhoo",
       "contact_id": "1ZtSC9s0CNF99mohCNbq"
@@ -425,7 +461,7 @@
       "name": "Therese Charles",
       "channel": "Phone",
       "message": "\ud83e\udd23\ud83e\udd23",
-      "age": "21h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "iGZ3DJkazP92OL2MXt4W",
       "contact_id": "Y5OFfsBThRlKHNZn8DcT"
@@ -434,7 +470,7 @@
       "name": "Sammie Mcmullan",
       "channel": "Phone",
       "message": "I was actually wondering if you guys do gym memberships or is it just programmes?\ud83e\udd70",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "4kqwBFiuFGZ6bYcNo0Wh",
       "contact_id": "cV5wKr9cTCKO6j5OPFQ2"
@@ -443,19 +479,10 @@
       "name": "Helen Basher Logan",
       "channel": "Phone",
       "message": "https://vm.tiktok.com/ZGd4CyBrR/",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 2,
       "conv_id": "eQqHZ8ajEmhlhRz78UMe",
       "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
-    },
-    {
-      "name": "Valerie Gibson",
-      "channel": "Phone",
-      "message": "Thank you hopefully see you on Tuesday morning",
-      "age": "1d ago",
-      "unread": 2,
-      "conv_id": "WPoyOit1QWSphp177OG5",
-      "contact_id": "xff7rYSG4k7dkai9ADmr"
     }
   ],
   "jumpstart": {
@@ -5638,7 +5665,7 @@
         "built": false
       }
     ],
-    "coo_evaluation": "# SOP Gap Analysis \u2013 The Forge Belfast\n\n## **Gaps \u2014 no SOP yet**\n\n- **Member onboarding** \u2013 no documented flow from signup \u2192 first class \u2192 habit formation (risk: inconsistent experience, early churn)\n- **Churn & cancellation** \u2013 no win-back protocol, exit interview process, or pause mechanics (money left on table)\n- **Member check-ins & retention touchpoints** \u2013 no cadence for engagement, NPS tracking, or at-risk flagging\n- **Coaching quality audit** \u2013 no observation framework, feedback loop, or performance standards enforcement\n- **Referral programme** \u2013 no mechanics, incentive structure, or tracking (organic growth uncaptured)\n- **GDPR & data privacy** \u2013 no member consent workflows, data retention, or breach protocol (compliance risk)\n- **Health & safety incident reporting** \u2013 no injury log, near-miss capture, or incident response (liability gap)\n- **Finance reconciliation & billing disputes** \u2013 no month-end close checklist, failed payment recovery, or refund SOP\n- **Complaints handling** \u2013 no escalation path, resolution timeline, or root cause capture\n- **Member milestone/goal tracking** \u2013 no progress review cadence or outcomes reporting (reduces perceived value)\n\n## **Needs updating**\n\n- **Weekly Key Coach Tasks** \u2013 add quality checklist integration, member feedback review loop, and development time allocation\n- **Coaching Development Roadmap** \u2013 specify assessment criteria, mentorship pairing, and progression timelines (currently vague)\n- **Class scheduling** \u2013 confirm backup coach protocols, cancellation notice rules, and member notification SOP\n- **Member communication templates** \u2013 audit for brand consistency, personalization data fields, and opt-out compliance\n- **Facilities cleaning** \u2013 add equipment maintenance log, deep-clean frequency, and hygiene audit sign-off\n- **New coach onboarding** \u2013 likely"
+    "coo_evaluation": "# SOP Gap Analysis & Build Plan \u2013 The Forge Belfast\n\n## **Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 no documented first-touch workflow (induction, goal-setting, payment setup, liability/health screening). Critical for retention signal.\n- **Member Checkins** \u2013 no scheduled touchpoint cadence (when, who, what to measure, escalation if disengagement detected).\n- **Cancellation & Churn** \u2013 no win-back protocol, exit interview process, or flag-and-rescue workflow. Currently reactive, not proactive.\n- **Referral Programme** \u2013 no incentive structure, tracking, or fulfilment SOP. Revenue leakage if word-of-mouth isn't systematised.\n- **Member Data Privacy & GDPR** \u2013 no documented consent capture, retention, deletion, or breach response. Legal/reputational risk.\n- **Weekly Key Coach Tasks** \u2013 no standardised weekly checklist (class prep, member feedback, attendance reporting, payroll data). Creates inconsistency.\n- **Coaching Development Roadmap** \u2013 no progression framework or upskilling pathway. Affects coach retention and class quality.\n- **Class Quality Audit Checklist** \u2013 no standardised observation tool for consistency and member experience benchmarking.\n- **Member Outcomes Tracking** \u2013 no process to log/report progress (body comp, strength, attendance streaks). Soft conversion blocker.\n- **Milestone Achievements** \u2013 no recognition/celebration SOP. Quick win for retention dopamine.\n- **30-Day Goals** \u2013 no structured intake or follow-up process tied to onboarding or checkins.\n- **Member Pause/Freeze** \u2013 no protocol for temporary suspension (duration limits, re-engagement trigger, billing hold).\n\n---\n\n## **Needs updating**\n\n- **Coaches SOPs (21/24)**"
   },
   "slack": {
     "configured": true,
@@ -5822,7 +5849,7 @@
     }
   },
   "kpi": {
-    "advice": "# THE FORGE \u2014 FRACTIONAL CFO REPORT\n\n## REVENUE \u2014 CRITICAL: PRICING & MEMBER VALUE EROSION\n\n\u2022 **Rev/member has collapsed 33% in 8 months (\u00a3145 \u2192 \u00a397).** You're adding members (121\u2192170, +40%) but revenue isn't scaling. Members are either downgrading plans or you're discounting to fill space post-relocation. **Action: audit your pricing tiers immediately.** If base membership is \u00a360\u201380/month, check how many are on intro rates or multi-month discounts that aren't rolling to standard. Freeze new discounts; grandfather existing ones only. Target: \u00a3130+ Rev/member within 60 days.\n\n\u2022 **September spike (\u00a322,016) then collapse to \u00a317,773\u2013\u00a316,468 (Oct\u2013Nov).** This is real churn, not sampling noise\u2014churn climbed 4.0%\u21921.3% in Nov but revenue fell \u00a35k month-on-month. **You're leaking high-value members.** Run a cohort analysis: which signup month has the worst 90-day retention? That's your onboarding weak spot (likely post-relocation integration chaos). Fix it before Q1 New Year renewals.\n\n\u2022 **Last 3 months average \u00a318,081 vs prior 3 months \u00a319,318 (\u22126.4%).** You're not growing; you're shrinking despite +17 net members. **Upsell is dead.** Introduce: (a) class packages (10-class punch cards at \u00a3120 = \u00a312/class vs drop-in rate); (b) PT add-on (\u00a325/session, target 15% of members); (c) nutrition plan upsell (\u00a330/month, recurring). Do not rely on base membership alone.\n\n---\n\n## EXPENSES \u2014 MUST-SEE COST STRUCTURE\n\n\u2022 **You're running a bigger space post-relocation (April data excluded, understood) but cost visibility is hidden.** You've given Revenue and bank flows, not P&L. **Immediate action: send me a full November P&L (rent, payroll, utilities, card fees, supplies).** I cannot advise on expense cuts without it. That said, typical gym cost of goods (card fees to Stripe/GoCardless) should be 2.5\u20133.5%; at \u00a316,468 November revenue, that's ~\u00a3410\u2013575. Flag if you're seeing 4%+ and renegotiate processor rates.\n\n\u2022 **Payroll is likely your largest cost.** With 170 members and 1 large studio, you probably run",
+    "advice": "# THE FORGE \u2014 FRACTIONAL CFO ANALYSIS & ACTION PLAN\n\n## REVENUE ANALYSIS: CRITICAL DECLINE \u2014 FIX PRICING & RETENTION URGENTLY\n\n**What's broken:**\n- Last 3 months (Sep\u2013Nov) averaging \u00a318,752; prior 3 (Jun\u2013Aug) averaged \u00a317,233 \u2014 *looks flat but masks a catastrophic per-member collapse*\n- **Rev/member dropped from \u00a3145 (Jul) \u2192 \u00a397 (Nov): -33% in 4 months.** You have 170 active members (highest ever) but extracting \u00a327 less revenue per head.\n- Churn was excellent Sep\u2013Nov (1.3\u20136.2%), so member acquisition worked \u2014 but you're monetising them at a loss vs your model.\n\n**Immediate revenue fixes:**\n1. **Audit your pricing tiers & payment mix NOW.** Your data suggests members are on heavily discounted plans, rolled-up payment failures, or free trial leakage into the roster. Cross TeamUp + GoCardless to identify: (a) what % are on intro/off-peak rates, (b) how many are delinquent/paid-up-late. If >15% are discounted or unpaid, you're leaving \u00a33\u20135k/month on the table.\n2. **Revert churn-driven discounting:** Sep\u2013Nov churn fell because you likely offered retention discounts. Reverse this for January renewal cohort \u2014 reinstate full price or tiered upsell (Strength+, Premium classes). Target \u00a3130\u2013140/member again (Jul\u2013Sep level).\n3. **Launch a PT/class-card upsell to your 170 members.** At \u00a397/member base, even 20% uptake of \u00a350/month PT packages = +\u00a31,700/month. Pilot Nov/Dec, roll out Jan.\n\n---\n\n## EXPENSE ANALYSIS: PAYROLL & OVERHEADS LIKELY UNDERSIZED \u2014 GROWTH INVESTMENT PHASE\n\n**What the data shows:**\n- No cash-out detail provided, but with 170 members and only \u00a316\u201322k revenue/month, your studio rent + 1\u20132 staff is likely eating 60\u201370% of gross.\n- Member growth (121 \u2192 170 since Apr) with *flat/declining* revenue = your costs scaled faster than pricing. Relocation was right call; pricing wasn't.\n\n**Expense priorities (not deep cuts \u2014 rightsizing):**\n4. **Confirm your fixed costs (rent, insurance, software).** If >\u00a310k/month, your contribution margin at current pricing is <\u00a3",
     "advice_source": "live"
   },
   "staff": {
@@ -5987,7 +6014,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's classes immediately**: Her 10 sessions (No Sweat Intro \u00d73, Elevate \u00d73, Circuits \u00d71, Mobility \u00d71) should be split between JoJo and Eilis. Eilis is ready for Elevate and Mobility; JoJo can cover No Sweat Intro and Circuits. This removes Grace from delivery.\n\n\u2022 **Rebalance JoJo's load**: At 123 sessions, JoJo is carrying the studio. Shift her non-technical classes (Strongevity, Full Body) to Eilis to free JoJo for Build: Lower and Upper, where she adds most value. Aim for JoJo at 80\u201390 sessions; Eilis at 110\u2013120.\n\n\u2022 **Move Eilis away from PT dominance**: Eilis is doing 48 PT sessions\u2014nearly half her load. Redirect new PT enquiries to JoJo or consider whether all 48 are truly required; some may be better served by structured group classes. This frees Eilis for more group delivery where she's strong.\n\n\u2022 **Strip out Body Composition scans from coaching time**: Neither JoJo (14) nor Eilis (9) should be doing InBody scans\u2014these are admin tasks. Assign them to front-of-house or create a dedicated 10-minute slot members book separately. Saves ~23 coaching hours per month.\n\n\u2022 **Lock JoJo on Tuesdays and high-skill classes only**: Protect her for Build programmes and Strongevity; hand Plate, No Sweat Intro, and Full Body to Eilis to build her confidence and distribute load fairly.\n\n\u2022 **Review PT pricing or model**: 48 PT slots for one coach in a women's-only studio suggests either strong",
+    "advice": "\u2022 **Redistribute Grace's remaining sessions immediately**: Her 10 sessions (mostly intros, Elevate, and Meet a Coach) should split to Eilis for No Sweat Intros and Mobility, and JoJo for Elevate. This removes Grace from the rota entirely and spreads low-skill sessions to available capacity.\n\n\u2022 **JoJo is over-loaded at 123 sessions**: She's carrying 14 body composition scans (admin task, not coaching) plus heavy PT load (13). Strip the scans out completely \u2014 assign them to Eilis as a quick, non-technical duty \u2014 and cap JoJo's PT at 8\u201310 to protect her head coach availability for class quality and team mentoring.\n\n\u2022 **Eilis is under-used and ready to grow**: At 100 sessions with 48 PTs, she has capacity. Move 5\u20138 of JoJo's PT clients to Eilis, give her all body comp scans (both Grace's and JoJo's: ~23 total), and add her to Plate and No Sweat Intro cover so she can shadow high-demand intros without taking Tuesday classes.\n\n\u2022 **Plate and Elevate have low attendance but consume coach time**: Consolidate or audit these classes. If Elevate is truly lower-skilled, let Eilis lead it; if Plate is niche, consider whether two coaches per week is necessary or if Eilis can solo-lead one slot.\n\n\u2022 **Build: Lower is JoJo-dependent (25 sessions)**: Assign one Lower slot per week to Eilis (outside Tuesdays) so members see variety and JoJo isn't a single point of failure for the most popular class format.",
     "period": "November 2026"
   },
   "asana": {
@@ -9298,7 +9325,7 @@
         ],
         "total_attended": 971
       },
-      "suggestion": "**For quiet studio gaps:**\n\n1. Add a paid \"open studio\" block on Thursday or Friday afternoons (your quietest days)\u2014members book a time slot to use the studio unsupervised or with a coach on standby. Captures demand without needing a full class commitment.\n\n2. Run a 30-min \"Mobility + Strength\" workshop on Saturday mornings before your quietest period\u2014targets the Build class regulars who might add it on, fills dead studio time, and tests whether a shorter format works for low-attendance slots.\n\n**For the quieter classes themselves:**\n\n3. Move **Engine** (30 attendees) to a Thursday or Friday slot instead of its current day\u2014it's being outcompeted on busy days. Pair it with a targeted invite to your cardio-focused Elevate members (147 attend that) as a \"progression\" option, emphasizing conditioning benefits they already value.",
+      "suggestion": "**For quiet studio gaps (between PTs and classes):**\n\n1. **Thursday & Friday open-gym blocks (60\u201390 min slots):** These are your quietest days with studio downtime. Charge a small drop-in fee (\u00a35\u20138) for unstructured gym access during dead hours\u2014captures members who want flexibility without committing to a full class, and softens the revenue dip mid-week.\n\n2. **Saturday morning paid PT surge pricing:** Saturday's quiet (257 attendees) but it's traditionally when people have time. Offer a \"Saturday PT block\" (e.g., 9\u201312pm with 3\u20134 discounted 30-min slots available) to redirect midweek overflow and make better use of studio space when foot traffic is lowest.\n\n**To lift the quietest classes (Barbelle, Capacity, Engine, Plate, Circuits):**\n\n3. **Reposition Barbelle & Engine as \"beginner-friendly\" or \"low-pressure\" alternatives:** These likely appeal to members intimidated by Build's popularity. Send targeted invites to new joiners and quieter-class regulars; consider a free trial week. For **Plate**, move it earlier in the day (commuter-friendly slot) or later (post-work wind-down) depending on current timing\u2014timing mismatch is often the cul",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -11531,119 +11558,119 @@
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "x",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "EXTERNAL: Refine our funnel landing pages to make it very clear what we offer, look at common questions",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Implement internal member feedback system (simple monthly form or post-class check-in)\n",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Write SOP's for membership members, personal training members, fuel forward, well75, strongevity. Every service should have a clear SOP.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Establish a consistent social media content calendar with 3\u20134 posts/week planned in advance",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Schedule regular videography sessions every 8 weeks with Jordan",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Revisit systemize automations for 6 week trial enquiries",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Finalise and document weekly action checklist for each role (JoJo, Eilis, Sarah) with KPIs they own",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Run team vision session \u2014 share the SSO, 90-day plan, and each person's lane clearly",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Audit workload distribution \u2014 identify who is over-stretched and rebalance over first 30 days",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Decrease costs by 10%",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Update Monthly finance KPI's",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Start Financial Forecasting",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Map profitability of each service (classes vs PT vs add-ons) \u2014 build a simple per-service P&L",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Audit all active systemize automations \u2014 remove duplicates, confirm enquiry-to-trial flow works end to end.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Pick 3 repetitive tasks and build an AI automation",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       },
       {
         "Action": "Start Cyber security for forge website",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue anchors \u2014 not your offerings**\nBefore listing services, map your top 3-5 revenue drivers by $ per month. (e.g., \"unlimited memberships generate \u00a38K, PT packages \u00a35K, classes \u00a32K\"). Build your menu around *these* first, then fill gaps. This forces you to highlight what actually pays the bills \u2014 coaches will sell differently when they see this.\n\n**2. Create two separate docs with one rule: coaches version must be a sales tool, members version must be a decision tool**\n- **Coaches version**: Price + margin visible, common objections addressed, upsell sequences shown (\"starter package \u2192 add class pass \u2192 add PT\"). Make it their cheat sheet.\n- **Members version**: Benefits-first language (\"Unlimited classes + 2 PT sessions = \u00a3X/month\"), no internal jargon. Use a simple comparison table.\n\n**3. Test pricing on 5 current members before finalizing**\nDon't assume. Ask 3-4 high-spenders and 1-2 price-sensitive members: \"Would you upgrade to this if it included X?\" This takes 30 mins and kills bad pricing before it launches.\n\n**4. Assign one coach to \"menu QA\" for one week**\nThey use the coaches version *actually selling* \u2014 trying to close 3 people. Flag what's missing, confusing, or kills conversions. Real friction shows up fast here.\n\n**5. Lock the menu into your booking system/website simultaneously**\nDon't create it in a doc, then delay integration. If it's not bookable/visible immediately, it won't drive revenue \u2014 it'll just be"
+        "advice": "# Service Menu Build \u2014 Execution Plan for Grace\n\n**1. Audit what you're ACTUALLY selling right now**\nWalk your gym floor today. Talk to 3 coaches and 3 random members separately \u2014 ask \"what do you think we offer?\" You'll likely get 5 different answers. Document the gaps. This is your reality baseline, not what you think you offer.\n\n**2. Price anchor from your best-performing offering**\nIdentify which service (class package, PT, challenge program, whatever) has the highest uptake AND retention. Use that price point as your control \u2014 build menu around it. Don't start from \"what should a squat session cost?\" Start from \"women are already paying \u00a3X for Y, so Z should sit here.\"\n\n**3. Create TWO menus, not one \u2014 and they look different**\n*Coaches' menu:* Service boundaries, what's included in their delivery (e.g., \"1:1 session = 50 mins, form check + 1 program tweak, no meal planning\"). Prevents scope creep.\n*Members' menu:* Benefits-led, not feature-led. Not \"6-week strength block.\" Instead: \"Get stronger in 6 weeks \u2014 includes 2 sessions weekly + form video library + 1 form check-in call.\"\n\n**4. Test pricing on 5 members first, not launch-wide**\nBefore the menu goes live, show it to your 5 most vocal members. Get their reaction to 2\u20133 price points. One will feel \"obviously right\" \u2014 that's your signal. Adjust before printing.\n\n**5. Lock it into your booking system the same day**\nVague menus stay vague."
       }
     ]
   },
