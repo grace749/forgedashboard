@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:01:02.493782+00:00",
+  "generated_at": "2026-12-13T21:20:59.740302+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4536,7 +4536,14 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [],
+    "unreplied_dms": [
+      {
+        "user_id": "U08UK7TATMJ",
+        "text": "There's no support on a weekend so I can't check but book on the site for today: <https://goteamup.com/p/894542-forge-female-fitness/|https://goteamup.com/p/894",
+        "hours": 1,
+        "name": "Christina faulkner"
+      }
+    ],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -10867,17 +10874,10 @@
         "total": "\u00a316.00",
         "items": [],
         "title": "T-Shirt Studio order"
-      },
-      {
-        "date": "2024-12-13",
-        "order_no": "",
-        "total": "\u00a314.50",
-        "items": [],
-        "title": "T-Shirt Studio order"
       }
     ],
-    "count": 88,
-    "total_spend": 9610.8,
+    "count": 87,
+    "total_spend": 9596.3,
     "matched_query": "from:contact@tshirtstudio.com newer_than:730d subject:\"Confirmation of your TShirt Studio order\""
   },
   "moves": [
