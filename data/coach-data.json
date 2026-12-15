@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:59:46.511212+00:00",
+  "generated_at": "2026-12-15T15:00:45.628384+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4508,13 +4508,13 @@
       {
         "user_id": "U0BAT6XKSLC",
         "text": "Hey Zara. Just wanted to reach out. TeamUp has automatically cancelled your membership because it couldn\u2019t process your December payment.\n\nIs everything ok? No ",
-        "hours": 20,
+        "hours": 23,
         "name": "Zara"
       },
       {
         "user_id": "U0AT9SVQRPV",
         "text": "No worries at all! ",
-        "hours": 13,
+        "hours": 16,
         "name": "Sorcha Gilmore"
       }
     ],
@@ -5411,6 +5411,10 @@
         "name": "Christine Calvin"
       },
       {
+        "id": 13516704,
+        "name": "Customer 13516704"
+      },
+      {
         "id": 7196665,
         "name": "Deborah Goss"
       },
@@ -5719,10 +5723,6 @@
         "name": "Sheila Lundy"
       },
       {
-        "id": 13516704,
-        "name": "Sinead Wilson"
-      },
-      {
         "id": 13119520,
         "name": "Siobhan Honeyford"
       },
@@ -5853,6 +5853,10 @@
         "name": "Cindy McIntyre"
       },
       {
+        "id": 13529711,
+        "name": "Customer 13529711"
+      },
+      {
         "id": 12283381,
         "name": "Fiona Hunter"
       },
@@ -5867,10 +5871,6 @@
       {
         "id": 7840911,
         "name": "Kathryn Greehy"
-      },
-      {
-        "id": 13529711,
-        "name": "Marjorie Moore"
       },
       {
         "id": 6086046,
@@ -6706,6 +6706,10 @@
             "name": "Christina Faulkner"
           },
           {
+            "id": 13516704,
+            "name": "Customer 13516704"
+          },
+          {
             "id": 7196665,
             "name": "Deborah Goss"
           },
@@ -6886,10 +6890,6 @@
             "name": "Sheila Lundy"
           },
           {
-            "id": 13516704,
-            "name": "Sinead Wilson"
-          },
-          {
             "id": 13119520,
             "name": "Siobhan Honeyford"
           },
@@ -6954,6 +6954,10 @@
           {
             "id": 12215372,
             "name": "Chrissie taggart"
+          },
+          {
+            "id": 13516704,
+            "name": "Customer 13516704"
           },
           {
             "id": 7196665,
@@ -7138,10 +7142,6 @@
           {
             "id": 13361715,
             "name": "Sheila Lundy"
-          },
-          {
-            "id": 13516704,
-            "name": "Sinead Wilson"
           },
           {
             "id": 13014573,
@@ -8196,7 +8196,7 @@
           "sessions": 78,
           "cap": 12,
           "avg_attending": 9.8,
-          "fill_rate": 82,
+          "fill_rate": 81,
           "status": "healthy"
         },
         {
@@ -8509,7 +8509,7 @@
       },
       {
         "month": "2026-12",
-        "active": 173,
+        "active": 172,
         "churn": 12.0,
         "by_type": {
           "Empower": 69,
@@ -8520,7 +8520,7 @@
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 3,
-          "6 Week Jumpstart": 9,
+          "6 Week Jumpstart": 8,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8712,11 +8712,6 @@
     ],
     "celebrations": {
       "first_week": [
-        {
-          "name": "Shani Steenson",
-          "days_in": 0,
-          "start_date": "2026-12-15"
-        },
         {
           "name": "Anne McKenna",
           "days_in": 6,
@@ -9140,6 +9135,15 @@
         "join_date": "2026-08-31",
         "membership": "Strongevity Membership",
         "class_count": 18,
+        "last_momentum": null
+      },
+      {
+        "id": 13516704,
+        "name": "Customer 13516704",
+        "email": "sinead.wilson33@gmail.com",
+        "join_date": "2026-11-23",
+        "membership": "Empower",
+        "class_count": 30,
         "last_momentum": null
       },
       {
@@ -10067,15 +10071,6 @@
         "join_date": "2026-11-24",
         "membership": "Strongevity Membership",
         "class_count": 4,
-        "last_momentum": null
-      },
-      {
-        "id": 13516704,
-        "name": "Sinead Wilson",
-        "email": "sinead.wilson33@gmail.com",
-        "join_date": "2026-11-23",
-        "membership": "Empower",
-        "class_count": 30,
         "last_momentum": null
       },
       {
