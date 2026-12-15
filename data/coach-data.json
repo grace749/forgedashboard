@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:01:07.114490+00:00",
+  "generated_at": "2026-12-15T11:59:46.511212+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -849,6 +849,30 @@
   },
   "inbody": {
     "scans": [
+      {
+        "name": "Noleen McMullan",
+        "last_scan": "2026-12-15",
+        "scan_count": 2,
+        "weight": 164.1,
+        "smm": 51.4,
+        "pbf": 43.0,
+        "bmi": 29.1,
+        "tbw": null,
+        "protein": null,
+        "mineral": null,
+        "vfa": null,
+        "inbody_age": null,
+        "weight_change": 0.9,
+        "smm_change": -1.7,
+        "pbf_change": 2.3,
+        "tbw_change": null,
+        "protein_change": null,
+        "mineral_change": null,
+        "vfa_change": null,
+        "next_due": "2027-01-26",
+        "days_to_due": 42,
+        "overdue": false
+      },
       {
         "name": "Coach Grace",
         "last_scan": "2026-12-12",
@@ -3802,30 +3826,6 @@
         "overdue": true
       },
       {
-        "name": "Noleen McMullan",
-        "last_scan": "2026-06-23",
-        "scan_count": 1,
-        "weight": 163.2,
-        "smm": 53.1,
-        "pbf": 40.7,
-        "bmi": 28.9,
-        "tbw": null,
-        "protein": null,
-        "mineral": null,
-        "vfa": null,
-        "inbody_age": null,
-        "weight_change": null,
-        "smm_change": null,
-        "pbf_change": null,
-        "tbw_change": null,
-        "protein_change": null,
-        "mineral_change": null,
-        "vfa_change": null,
-        "next_due": "2026-08-04",
-        "days_to_due": -133,
-        "overdue": true
-      },
-      {
         "name": "Victoria Thompson",
         "last_scan": "2026-06-23",
         "scan_count": 1,
@@ -4508,13 +4508,13 @@
       {
         "user_id": "U0BAT6XKSLC",
         "text": "Hey Zara. Just wanted to reach out. TeamUp has automatically cancelled your membership because it couldn\u2019t process your December payment.\n\nIs everything ok? No ",
-        "hours": 14,
+        "hours": 20,
         "name": "Zara"
       },
       {
         "user_id": "U0AT9SVQRPV",
         "text": "No worries at all! ",
-        "hours": 7,
+        "hours": 13,
         "name": "Sorcha Gilmore"
       }
     ],
@@ -4695,7 +4695,171 @@
       "anne": "U0CQ83AP0K1"
     }
   },
-  "staff": null,
+  "staff": {
+    "coaches": [
+      {
+        "name": "Coach JoJo",
+        "role": "Head Coach JoJo",
+        "picture": "https://teamupstatic.com/staff/87260-bedb6a9e-bcbc-4ef9-a5bf-5e1adca02686.png",
+        "sessions": 123,
+        "classes": [
+          {
+            "name": "Build: Lower",
+            "count": 25
+          },
+          {
+            "name": "Build: Upper",
+            "count": 24
+          },
+          {
+            "name": "Body Composition Scan",
+            "count": 14
+          },
+          {
+            "name": "Strongevity",
+            "count": 13
+          },
+          {
+            "name": "Personal Training",
+            "count": 13
+          },
+          {
+            "name": "Build: Full Body",
+            "count": 8
+          },
+          {
+            "name": "No Sweat Intro",
+            "count": 5
+          },
+          {
+            "name": "Circuits",
+            "count": 5
+          },
+          {
+            "name": "Engine",
+            "count": 4
+          },
+          {
+            "name": "Elevate",
+            "count": 3
+          },
+          {
+            "name": "Barbelle",
+            "count": 3
+          },
+          {
+            "name": "Meet a Coach",
+            "count": 2
+          },
+          {
+            "name": "Festive Makeup Tutorial",
+            "count": 1
+          },
+          {
+            "name": "Momentum Call",
+            "count": 1
+          },
+          {
+            "name": "Mobility",
+            "count": 1
+          },
+          {
+            "name": "Personal Training Sales Call",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Coach Eilis",
+        "role": "Coach Eilis",
+        "picture": "https://teamupstatic.com/staff/165817-b123e04e-ea00-4394-9a2f-2aa3bb47d28f.png",
+        "sessions": 100,
+        "classes": [
+          {
+            "name": "Personal Training",
+            "count": 48
+          },
+          {
+            "name": "Elevate",
+            "count": 10
+          },
+          {
+            "name": "Body Composition Scan",
+            "count": 9
+          },
+          {
+            "name": "Build: Full Body",
+            "count": 8
+          },
+          {
+            "name": "Plate",
+            "count": 7
+          },
+          {
+            "name": "No Sweat Intro",
+            "count": 7
+          },
+          {
+            "name": "Capacity",
+            "count": 4
+          },
+          {
+            "name": "Mobility",
+            "count": 4
+          },
+          {
+            "name": "Personal Training Sales Call",
+            "count": 1
+          },
+          {
+            "name": "Circuits",
+            "count": 1
+          },
+          {
+            "name": "Festive Makeup Tutorial",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Coach Grace",
+        "role": "Founder & Head Coach",
+        "picture": "https://teamupstatic.com/staff/66584-35f57fad-a65b-482c-a3d6-f6de9cb0e0a9.png",
+        "sessions": 10,
+        "classes": [
+          {
+            "name": "No Sweat Intro",
+            "count": 3
+          },
+          {
+            "name": "Elevate",
+            "count": 3
+          },
+          {
+            "name": "Meet a Coach",
+            "count": 2
+          },
+          {
+            "name": "Circuits",
+            "count": 1
+          },
+          {
+            "name": "Mobility",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Coach Sarah",
+        "role": "Nutrition & Mindset Coach Sarah",
+        "picture": "https://teamupstatic.com/staff/129597-04719d27-f312-4f69-83c5-654e7aac5e6a.png",
+        "sessions": 0,
+        "classes": []
+      }
+    ],
+    "advice": "\u2022 **JoJo is over-loaded at 123 sessions (excluding scans: 109 real coaching hours).** Redistribute Build: Lower and Build: Upper classes to Eilis to free JoJo for strategic/Head Coach duties. Eilis is ready for these technical but non-Tuesday slots.\n\n\u2022 **Eilis is under-used for group classes.** She's carrying 48 PT sessions but only 10 group classes. Shift her into more Build: Full Body, Plate, and Elevate to balance her timetable and reduce JoJo's class load\u2014this also builds her confidence and variety.\n\n\u2022 **Grace's 10 sessions need immediate handover.** Move her 3 Elevate classes to Eilis, 3 No Sweat Intros to Eilis (or rotate between both coaches), and cover her Meet a Coach and Mobility slots as admin/founder time, not coaching time.\n\n\u2022 **No Sweat Intro coverage is thin.** Currently split between Grace and Eilis (7 sessions each). Make this a shared rota between Eilis and JoJo so it's not dependent on one person and doesn't spike anyone's load.\n\n\u2022 **PT is concentrated with Eilis (48 sessions).** Review whether all 48 are truly 1:1 or if some could be small group sessions (e.g. pairs or trio packages). This will reduce her PT admin and free her for group classes where she's needed more.\n\n\u2022 **Aim for JoJo ~90 sessions/month (all group classes, strategic role), Eilis ~95\u2013105 sessions/month (balanced mix of group + PT).** Ignore Body Composition scans\u2014they're not real coaching load.",
+    "period": "November 2026"
+  },
   "asana": {
     "tasks_today": [
       {
@@ -5175,8 +5339,8 @@
     }
   },
   "teamup": {
-    "total_members": 162,
-    "recurring": 105,
+    "total_members": 163,
+    "recurring": 106,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5345,6 +5509,10 @@
       {
         "id": 13588363,
         "name": "Jennifer Reid"
+      },
+      {
+        "id": 14234793,
+        "name": "Jillian boyd"
       },
       {
         "id": 7235397,
@@ -5599,7 +5767,7 @@
         "name": "susan Henry"
       }
     ],
-    "trial": 8,
+    "trial": 9,
     "trial_members": [
       {
         "id": 14364367,
@@ -5632,9 +5800,13 @@
       {
         "id": 14221384,
         "name": "Pat Culbertson"
+      },
+      {
+        "id": 7079120,
+        "name": "Shani Steenson"
       }
     ],
-    "new_this_month": 71,
+    "new_this_month": 74,
     "cancellations_this_month": 8,
     "leaving_members": [
       {
@@ -6484,8 +6656,8 @@
     ],
     "cancelled_ytd": 62,
     "churn_rate": 5.2,
-    "avg_member_price": 136.55,
-    "monthly_recurring_revenue": 13928.0,
+    "avg_member_price": 136.52,
+    "monthly_recurring_revenue": 14062.0,
     "avg_tenure_months": 8.4,
     "cancelled_last_month": 2,
     "cancelled_members": [
@@ -7003,7 +7175,7 @@
       },
       {
         "name": "Elevate",
-        "count": 42,
+        "count": 43,
         "members": [
           {
             "id": 10803724,
@@ -7088,6 +7260,10 @@
           {
             "id": 12947742,
             "name": "Jayne Scott"
+          },
+          {
+            "id": 14234793,
+            "name": "Jillian boyd"
           },
           {
             "id": 9647702,
@@ -7347,7 +7523,7 @@
       },
       {
         "name": "6 Week Jumpstart",
-        "count": 8,
+        "count": 9,
         "members": [
           {
             "id": 14364367,
@@ -7380,6 +7556,10 @@
           {
             "id": 14221384,
             "name": "Pat Culbertson"
+          },
+          {
+            "id": 7079120,
+            "name": "Shani Steenson"
           }
         ]
       },
@@ -7591,7 +7771,7 @@
         "top_days": [
           {
             "day": "Tuesday",
-            "count": 710
+            "count": 731
           },
           {
             "day": "Monday",
@@ -7635,7 +7815,7 @@
         "top_classes": [
           {
             "name": "Build: Upper",
-            "count": 634
+            "count": 655
           },
           {
             "name": "Build: Lower",
@@ -7689,9 +7869,9 @@
             "day": "Tuesday",
             "time": "10am",
             "name": "Build: Upper",
-            "count": 113,
-            "sessions": 11,
-            "avg": 10.3,
+            "count": 122,
+            "sessions": 12,
+            "avg": 10.2,
             "label": "Tuesday 10am Build: Upper"
           },
           {
@@ -7702,6 +7882,15 @@
             "sessions": 11,
             "avg": 10.0,
             "label": "Friday 7pm Mobility"
+          },
+          {
+            "day": "Tuesday",
+            "time": "7am",
+            "name": "Build: Upper",
+            "count": 129,
+            "sessions": 13,
+            "avg": 9.9,
+            "label": "Tuesday 7am Build: Upper"
           },
           {
             "day": "Thursday",
@@ -7729,15 +7918,6 @@
             "sessions": 12,
             "avg": 9.8,
             "label": "Monday 10am Build: Lower"
-          },
-          {
-            "day": "Tuesday",
-            "time": "7am",
-            "name": "Build: Upper",
-            "count": 117,
-            "sessions": 12,
-            "avg": 9.8,
-            "label": "Tuesday 7am Build: Upper"
           }
         ],
         "bottom_slots": [
@@ -7796,17 +7976,17 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3029
+        "total_attended": 3050
       },
       "last_30_days": {
         "top_days": [
           {
-            "day": "Monday",
-            "count": 250
+            "day": "Tuesday",
+            "count": 254
           },
           {
-            "day": "Tuesday",
-            "count": 233
+            "day": "Monday",
+            "count": 250
           },
           {
             "day": "Wednesday",
@@ -7839,18 +8019,18 @@
             "count": 158
           },
           {
-            "day": "Tuesday",
-            "count": 233
+            "day": "Monday",
+            "count": 250
           }
         ],
         "top_classes": [
           {
-            "name": "Build: Lower",
-            "count": 223
+            "name": "Build: Upper",
+            "count": 243
           },
           {
-            "name": "Build: Upper",
-            "count": 222
+            "name": "Build: Lower",
+            "count": 223
           },
           {
             "name": "Build: Full Body",
@@ -7906,15 +8086,6 @@
             "label": "Monday 10am Build: Lower"
           },
           {
-            "day": "Tuesday",
-            "time": "10am",
-            "name": "Build: Upper",
-            "count": 32,
-            "sessions": 3,
-            "avg": 10.7,
-            "label": "Tuesday 10am Build: Upper"
-          },
-          {
             "day": "Thursday",
             "time": "6pm",
             "name": "Build: Full Body",
@@ -7934,21 +8105,30 @@
           },
           {
             "day": "Tuesday",
+            "time": "10am",
+            "name": "Build: Upper",
+            "count": 41,
+            "sessions": 4,
+            "avg": 10.2,
+            "label": "Tuesday 10am Build: Upper"
+          },
+          {
+            "day": "Tuesday",
+            "time": "7am",
+            "name": "Build: Upper",
+            "count": 50,
+            "sessions": 5,
+            "avg": 10.0,
+            "label": "Tuesday 7am Build: Upper"
+          },
+          {
+            "day": "Tuesday",
             "time": "8pm",
             "name": "Build: Upper",
             "count": 40,
             "sessions": 4,
             "avg": 10.0,
             "label": "Tuesday 8pm Build: Upper"
-          },
-          {
-            "day": "Tuesday",
-            "time": "5pm",
-            "name": "Build: Upper",
-            "count": 39,
-            "sessions": 4,
-            "avg": 9.8,
-            "label": "Tuesday 5pm Build: Upper"
           }
         ],
         "bottom_slots": [
@@ -8007,9 +8187,9 @@
             "label": "Thursday 7pm Engine"
           }
         ],
-        "total_attended": 967
+        "total_attended": 988
       },
-      "suggestion": "**For quiet studio time gaps:**\n\n1. Run a weekly 30-min \"Intro to Barbelle\" workshop on Thursday or Friday mornings \u2014 Barbelle has only 35 attendees in 90 days, suggesting people don't know what it is. A free taster session removes the barrier to trying it and can feed regular bookings.\n\n2. Add a paid open-gym or \"Strength Lab\" slot on Saturday afternoons (quietest day overall, 257 attendees). This captures members who want flexibility without committing to class structure, generates revenue from dead time, and builds weekend momentum.\n\n**For quieter classes themselves:**\n\n3. Move Engine to Tuesday morning or lunchtime \u2014 it's pulling only 80 attendees over 90 days, but Tuesday is your busiest day (764). Ride the foot traffic and pair it with a targeted email to \"Build\" class regulars (\"Try something metabolic\") to cross-pollinate your strength audience into conditioning.",
+      "suggestion": "**For quiet studio gaps:**\n\n1. **Add a 30-min \"Strength Circuits\" drop-in block on Thursday and Friday afternoons** \u2014 slot it between PT sessions to monetize dead time and create momentum before evening classes; brand it as a quick alternative to full Build classes for time-pressed members.\n\n2. **Launch a Saturday morning \"Barbell Basics\" workshop (45 mins, capped 8 people, \u00a38 add-on)** \u2014 teach technique on the least-attended day when studio is empty; builds confidence for Barbelle class and creates a natural funnel into that underperforming class.\n\n**For quieter classes:**\n\n3. **Move Engine to a Tuesday or Wednesday slot** (even 6:15pm or lunchtime) instead of its current day \u2014 it's being scheduled on a quiet day; pair with 2 weeks of targeted emails to Upper/Lower Build attendees (\"Try a cardio finisher class\") to cross-sell.\n\n4. **Rebrand Plate as a 20-min \"strength finisher\" add-on option (\u00a35)** offered at the end of Build classes on quiet days \u2014 treat it as an optional paid extension rather than a standalone class, reducing pressure on standalone attendance while capturing add-on revenue.",
       "capacity": [
         {
           "name": "Build: Upper",
@@ -8329,18 +8509,18 @@
       },
       {
         "month": "2026-12",
-        "active": 172,
-        "churn": 12.7,
+        "active": 173,
+        "churn": 12.0,
         "by_type": {
           "Empower": 69,
           "8 PT Sessions": 4,
           "4 PT Sessions": 10,
           "Evolve": 4,
-          "Elevate": 47,
+          "Elevate": 48,
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 3,
-          "6 Week Jumpstart": 8,
+          "6 Week Jumpstart": 9,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8533,12 +8713,22 @@
     "celebrations": {
       "first_week": [
         {
+          "name": "Shani Steenson",
+          "days_in": 0,
+          "start_date": "2026-12-15"
+        },
+        {
           "name": "Anne McKenna",
           "days_in": 6,
           "start_date": "2026-12-09"
         }
       ],
       "new_members": [
+        {
+          "name": "Jillian boyd",
+          "days_in": 0,
+          "start_date": "2026-12-15"
+        },
         {
           "name": "Deirdre Bones",
           "days_in": 8,
@@ -9256,6 +9446,15 @@
         "join_date": "2026-08-30",
         "membership": "Empower",
         "class_count": 62,
+        "last_momentum": null
+      },
+      {
+        "id": 14234793,
+        "name": "Jillian boyd",
+        "email": "jillianmcallister80@hotmail.com",
+        "join_date": "2026-11-13",
+        "membership": "Elevate",
+        "class_count": 14,
         "last_momentum": null
       },
       {
@@ -14286,6 +14485,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Tue 15 Dec",
+        "snippet": "Hi JoJo Nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
+        "id": "1a2787f1fc348256"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Mon 14 Dec",
         "snippet": "Hi JoJo, nothing due today, 1 overdue. Overdue Employment form filled out \u2014 11 days late \u00b7 from Grace Today Nothing due today. Tomorrow Nothing due tomorrow. Open the planner: https://claude.ai/",
         "id": "1a27358db8a8894e"
@@ -14331,12 +14536,6 @@
         "subject": "Fwd: Time for some reflection!",
         "snippet": "---------- Forwarded message --------- From: Deirdre Bones &lt;deirdrebones@live.co.uk&gt; Date: Tue, 8 Dec 2026 at 16:00 Subject: Re: Time for some reflection! To: grace@theforge.pt &lt;grace@theforg",
         "id": "1a25687a3a9edd12"
-      },
-      {
-        "from": "Grace Smith",
-        "subject": "Your Forge tasks \u2014 Tue 8 Dec",
-        "snippet": "JoJo \u2014 nothing due today, 1 overdue. Overdue Employment form filled out \u00b7 from Grace \u00b7 5 days late Today Nothing due. Tomorrow Nothing due. Open the planner: https://claude.ai/artifact/",
-        "id": "1a25472a7f1d6a38"
       }
     ],
     "important": [
