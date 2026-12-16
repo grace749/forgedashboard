@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:02:52.387708+00:00",
+  "generated_at": "2026-12-16T22:37:59.670077+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4508,13 +4508,13 @@
       {
         "user_id": "U0AT9SVQRPV",
         "text": "No worries at all! ",
-        "hours": 42,
+        "hours": 48,
         "name": "Sorcha Gilmore"
       },
       {
         "user_id": "U0BM0DDPYG7",
         "text": "Thanks Grace, I can't believe I've achieved 50 claases already.   \nJoJo has given me my tee this morning after class.  X",
-        "hours": 3,
+        "hours": 9,
         "name": "Elizabeth Greenaway"
       }
     ],
@@ -5815,7 +5815,7 @@
       }
     ],
     "new_this_month": 76,
-    "cancellations_this_month": 8,
+    "cancellations_this_month": 9,
     "leaving_members": [
       {
         "id": 12931950,
@@ -5828,6 +5828,10 @@
       {
         "id": 9388799,
         "name": "Joanne Hamill"
+      },
+      {
+        "id": 13209864,
+        "name": "Lesley Laverty"
       },
       {
         "id": 13542263,
@@ -6663,7 +6667,7 @@
       }
     ],
     "cancelled_ytd": 62,
-    "churn_rate": 5.1,
+    "churn_rate": 5.7,
     "avg_member_price": 136.52,
     "monthly_recurring_revenue": 14062.0,
     "avg_tenure_months": 8.4,
@@ -7795,7 +7799,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 538
+            "count": 552
           },
           {
             "day": "Friday",
@@ -7821,7 +7825,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 538
+            "count": 552
           },
           {
             "day": "Monday",
@@ -7839,7 +7843,7 @@
           },
           {
             "name": "Build: Full Body",
-            "count": 467
+            "count": 473
           },
           {
             "name": "Elevate",
@@ -7869,7 +7873,7 @@
           },
           {
             "name": "Plate",
-            "count": 175
+            "count": 183
           },
           {
             "name": "Circuits",
@@ -7965,15 +7969,6 @@
             "label": "Wednesday 5pm Build: Full Body"
           },
           {
-            "day": "Wednesday",
-            "time": "7pm",
-            "name": "Plate",
-            "count": 67,
-            "sessions": 12,
-            "avg": 5.6,
-            "label": "Wednesday 7pm Plate"
-          },
-          {
             "day": "Thursday",
             "time": "8pm",
             "name": "Barbelle",
@@ -7981,6 +7976,15 @@
             "sessions": 6,
             "avg": 5.8,
             "label": "Thursday 8pm Barbelle"
+          },
+          {
+            "day": "Wednesday",
+            "time": "7pm",
+            "name": "Plate",
+            "count": 75,
+            "sessions": 13,
+            "avg": 5.8,
+            "label": "Wednesday 7pm Plate"
           },
           {
             "day": "Thursday",
@@ -7992,7 +7996,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3055
+        "total_attended": 3069
       },
       "last_30_days": {
         "top_days": [
@@ -8006,7 +8010,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 180
+            "count": 194
           },
           {
             "day": "Thursday",
@@ -8032,7 +8036,7 @@
           },
           {
             "day": "Wednesday",
-            "count": 180
+            "count": 194
           },
           {
             "day": "Monday",
@@ -8050,7 +8054,7 @@
           },
           {
             "name": "Build: Full Body",
-            "count": 152
+            "count": 158
           },
           {
             "name": "Elevate",
@@ -8061,8 +8065,8 @@
             "count": 69
           },
           {
-            "name": "Mobility",
-            "count": 53
+            "name": "Plate",
+            "count": 60
           }
         ],
         "bottom_classes": [
@@ -8079,12 +8083,12 @@
             "count": 50
           },
           {
-            "name": "Plate",
-            "count": 52
-          },
-          {
             "name": "Mobility",
             "count": 53
+          },
+          {
+            "name": "Plate",
+            "count": 60
           },
           {
             "name": "Circuits",
@@ -8185,15 +8189,6 @@
             "label": "Wednesday 11am Strongevity"
           },
           {
-            "day": "Wednesday",
-            "time": "7pm",
-            "name": "Plate",
-            "count": 26,
-            "sessions": 4,
-            "avg": 6.5,
-            "label": "Wednesday 7pm Plate"
-          },
-          {
             "day": "Thursday",
             "time": "7pm",
             "name": "Engine",
@@ -8201,9 +8196,18 @@
             "sessions": 3,
             "avg": 6.7,
             "label": "Thursday 7pm Engine"
+          },
+          {
+            "day": "Wednesday",
+            "time": "7pm",
+            "name": "Plate",
+            "count": 34,
+            "sessions": 5,
+            "avg": 6.8,
+            "label": "Wednesday 7pm Plate"
           }
         ],
-        "total_attended": 1045
+        "total_attended": 1059
       },
       "suggestion": "**For quiet studio gaps:**\n\n1. **Add a 30-min \"open studio\" slot Thursday or Friday mornings** (your quietest days) \u2014 no instructor needed, just ambient music and equipment access for members who want flexibility between scheduled classes. Charge a small add-on fee or include free for members already attending that day.\n\n2. **Launch a Saturday \"Strength Basics\" workshop (60 min, capped at 8 people)** \u2014 run this as a paid micro-class targeting newer members who may feel intimidated by Build classes; use it to warm them into the main timetable and fill dead Saturday studio time.\n\n**For quieter classes themselves:**\n\n3. **Rebrand and timeslot swap \"Engine\" and \"Plate\"** \u2014 both are struggling badly (80 and 175 attendees in 90 days). Test moving Engine to Tuesday morning or lunchtime (your peak day) and promote it as \"cardio conditioning for strength athletes\"; Plate is lowest-energy so move it to a Thursday evening wind-down slot and market it as recovery for people doing Build classes earlier in the week.",
       "capacity": [
@@ -8525,7 +8529,7 @@
       },
       {
         "month": "2026-12",
-        "active": 174,
+        "active": 172,
         "churn": 12.0,
         "by_type": {
           "Empower": 69,
@@ -8536,7 +8540,7 @@
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 3,
-          "6 Week Jumpstart": 10,
+          "6 Week Jumpstart": 8,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
@@ -8684,13 +8688,6 @@
         "last_seen": "2026-11-30"
       },
       {
-        "id": 12947742,
-        "name": "Jayne Scott",
-        "membership": "Elevate",
-        "days_absent": 21,
-        "last_seen": "2026-11-25"
-      },
-      {
         "id": 11027616,
         "name": "Joan Stewart",
         "membership": "Strongevity Membership",
@@ -8724,15 +8721,17 @@
         "membership": "Strongevity",
         "days_absent": 44,
         "last_seen": "2026-11-02"
+      },
+      {
+        "id": 14248406,
+        "name": "Kay Blackburn",
+        "membership": "6 Week Jumpstart",
+        "days_absent": 32,
+        "last_seen": "2026-11-14"
       }
     ],
     "celebrations": {
       "first_week": [
-        {
-          "name": "Noeleen Black",
-          "days_in": 1,
-          "start_date": "2026-12-15"
-        },
         {
           "name": "Anne McKenna",
           "days_in": 7,
