@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:00:52.624966+00:00",
+  "generated_at": "2026-12-18T19:44:55.288883+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7771,11 +7771,11 @@
             "count": 552
           },
           {
-            "day": "Thursday",
-            "count": 423
+            "day": "Friday",
+            "count": 444
           },
           {
-            "day": "Friday",
+            "day": "Thursday",
             "count": 423
           }
         ],
@@ -7785,12 +7785,12 @@
             "count": 257
           },
           {
-            "day": "Friday",
+            "day": "Thursday",
             "count": 423
           },
           {
-            "day": "Thursday",
-            "count": 423
+            "day": "Friday",
+            "count": 444
           },
           {
             "day": "Wednesday",
@@ -7824,7 +7824,7 @@
           },
           {
             "name": "Mobility",
-            "count": 202
+            "count": 214
           }
         ],
         "bottom_classes": [
@@ -7846,11 +7846,11 @@
           },
           {
             "name": "Circuits",
-            "count": 198
+            "count": 207
           },
           {
             "name": "Mobility",
-            "count": 202
+            "count": 214
           }
         ],
         "top_slots": [
@@ -7871,6 +7871,15 @@
             "sessions": 12,
             "avg": 10.0,
             "label": "Thursday 7am Build: Full Body"
+          },
+          {
+            "day": "Friday",
+            "time": "7pm",
+            "name": "Mobility",
+            "count": 110,
+            "sessions": 11,
+            "avg": 10.0,
+            "label": "Friday 7pm Mobility"
           },
           {
             "day": "Wednesday",
@@ -7898,15 +7907,6 @@
             "sessions": 12,
             "avg": 9.8,
             "label": "Monday 10am Build: Lower"
-          },
-          {
-            "day": "Friday",
-            "time": "7pm",
-            "name": "Mobility",
-            "count": 98,
-            "sessions": 10,
-            "avg": 9.8,
-            "label": "Friday 7pm Mobility"
           }
         ],
         "bottom_slots": [
@@ -7965,7 +7965,7 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3055
+        "total_attended": 3076
       },
       "last_30_days": {
         "top_days": [
@@ -7987,7 +7987,7 @@
           },
           {
             "day": "Friday",
-            "count": 136
+            "count": 157
           }
         ],
         "bottom_days": [
@@ -7997,7 +7997,7 @@
           },
           {
             "day": "Friday",
-            "count": 136
+            "count": 157
           },
           {
             "day": "Thursday",
@@ -8031,11 +8031,11 @@
           },
           {
             "name": "Circuits",
-            "count": 69
+            "count": 78
           },
           {
-            "name": "Plate",
-            "count": 67
+            "name": "Mobility",
+            "count": 74
           }
         ],
         "bottom_classes": [
@@ -8060,8 +8060,8 @@
             "count": 36
           },
           {
-            "name": "Mobility",
-            "count": 62
+            "name": "Plate",
+            "count": 67
           }
         ],
         "top_slots": [
@@ -8075,6 +8075,15 @@
             "label": "Monday 10am Build: Lower"
           },
           {
+            "day": "Friday",
+            "time": "7pm",
+            "name": "Mobility",
+            "count": 43,
+            "sessions": 4,
+            "avg": 10.8,
+            "label": "Friday 7pm Mobility"
+          },
+          {
             "day": "Monday",
             "time": "5pm",
             "name": "Build: Lower",
@@ -8082,15 +8091,6 @@
             "sessions": 4,
             "avg": 10.5,
             "label": "Monday 5pm Build: Lower"
-          },
-          {
-            "day": "Friday",
-            "time": "7pm",
-            "name": "Mobility",
-            "count": 31,
-            "sessions": 3,
-            "avg": 10.3,
-            "label": "Friday 7pm Mobility"
           },
           {
             "day": "Thursday",
@@ -8176,7 +8176,7 @@
             "label": "Monday 7pm Build: Lower"
           }
         ],
-        "total_attended": 991
+        "total_attended": 1012
       },
       "suggestion": "**For quiet studio time:**\n\n1. **Launch a \"Friday Power Hour\" open-gym block (5\u20136pm)** \u2014 Friday is consistently quiet; offer unsupervised gym access at a small premium (\u00a35\u20138) to capture members who want flexibility without a full class commitment, especially those who can't make Mon\u2013Wed peaks.\n\n2. **Run a 30-min \"Barbell Basics\" workshop (Thursday mornings, 10\u201310:30am)** \u2014 Barbelle is severely underperforming (11 attendees in 30 days); use the gap before lunch classes to teach form and confidence-building for new lifters in a low-pressure format, then invite them to the full Barbelle class.\n\n**For quieter classes:**\n\n3. **Move Engine to Tuesday 6\u20136:30pm and pair it with a \"Recovery + Mobility\" drop-in slot (6:30\u20137pm)** \u2014 Engine is weak (24 in 30 days); Tuesday is your busiest day, so members finishing Build classes might add a cardio burst. The recovery slot gives them a reason to stay longer and captures demand you know exists on your peak day.",
       "capacity": [
@@ -8200,7 +8200,7 @@
           "name": "Circuits",
           "sessions": 27,
           "cap": 12,
-          "avg_attending": 8.8,
+          "avg_attending": 8.7,
           "fill_rate": 73,
           "status": "attention"
         },
@@ -8531,13 +8531,6 @@
         "last_seen": "2026-12-02"
       },
       {
-        "id": 13595083,
-        "name": "Angela Dobbin",
-        "membership": "4 PT Sessions",
-        "days_absent": 16,
-        "last_seen": "2026-12-02"
-      },
-      {
         "id": 13487762,
         "name": "BERNADETTE MCLAUGHLIN",
         "membership": "Strongevity Membership",
@@ -8664,13 +8657,6 @@
         "last_seen": "2026-11-26"
       },
       {
-        "id": 12199003,
-        "name": "Joules Williamson",
-        "membership": "4 PT Sessions",
-        "days_absent": 14,
-        "last_seen": "2026-12-04"
-      },
-      {
         "id": 13618093,
         "name": "Joyce Lyons",
         "membership": "Strongevity",
@@ -8697,6 +8683,20 @@
         "membership": "Strongevity Membership",
         "days_absent": 18,
         "last_seen": "2026-11-30"
+      },
+      {
+        "id": 11212636,
+        "name": "Lesley Greehy",
+        "membership": "4 PT Sessions",
+        "days_absent": 14,
+        "last_seen": "2026-12-04"
+      },
+      {
+        "id": 13209864,
+        "name": "Lesley Laverty",
+        "membership": "Empower",
+        "days_absent": 14,
+        "last_seen": "2026-12-04"
       }
     ],
     "celebrations": {
