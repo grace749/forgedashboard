@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:31:36.048714+00:00",
+  "generated_at": "2026-12-18T15:00:52.624966+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4504,14 +4504,7 @@
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [
-      {
-        "user_id": "U0BM0DDPYG7",
-        "text": "Thanks Grace, I can't believe I've achieved 50 claases already.   \nJoJo has given me my tee this morning after class.  X",
-        "hours": 47,
-        "name": "Elizabeth Greenaway"
-      }
-    ],
+    "unreplied_dms": [],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -14484,6 +14477,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Invitation: The Dairy - lunch reservation (4 guests) @ Sat 19 Dec 2026 11:45am - 1pm (GMT) (Coach JoJo)",
+        "snippet": "The Dairy \u2013 lunch reservation (4 guests) Reservation at The Dairy (Glenarm), ref BNMTQZ63 Guests: 4 \u2013 Standard Indoor Reservation Table needed back by 1:00pm; booking may be cancelled if 15+ minutes",
+        "id": "1a28950c57a72602"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Tue 15 Dec",
         "snippet": "Hi JoJo Nothing due today \u2014 clear run. Open the planner: https://claude.ai/artifact/WCkQU7qeeentUdteFp16qd",
         "id": "1a2787f1fc348256"
@@ -14513,7 +14512,14 @@
         "id": "1a2690c0af369a21"
       }
     ],
-    "important": [],
-    "urgent_count": 5
+    "important": [
+      {
+        "from": "Grace Smith",
+        "subject": "Invitation: The Dairy - lunch reservation (4 guests) @ Sat 19 Dec 2026 11:45am - 1pm (GMT) (Coach JoJo)",
+        "snippet": "The Dairy \u2013 lunch reservation (4 guests) Reservation at The Dairy (Glenarm), ref BNMTQZ63 Guests: 4 \u2013 Standard Indoor Reservation Table needed back by 1:00pm; booking may be cancel",
+        "id": "1a28950c57a72602"
+      }
+    ],
+    "urgent_count": 6
   }
 }
