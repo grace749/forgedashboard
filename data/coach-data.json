@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:00:45.068208+00:00",
+  "generated_at": "2026-12-22T20:51:02.651074+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4480,19 +4480,19 @@
       {
         "user_id": "U0BM0DDPYG7",
         "text": "Thanks Grace, I didn't think of not going by September's scores so thank you x",
-        "hours": 2,
+        "hours": 8,
         "name": "Elizabeth Greenaway"
       },
       {
         "user_id": "U0BLXE1KQQH",
         "text": "No it doesn't go on teamup. I\u2019ll do a video on how to book it on my calendar ",
-        "hours": 2,
+        "hours": 8,
         "name": "Julie Lapaz"
       },
       {
         "user_id": "U0A3A52738U",
         "text": "Perfect ill get it tonight x thank you i",
-        "hours": 1,
+        "hours": 7,
         "name": "sarah jayne"
       }
     ],
@@ -7816,7 +7816,7 @@
         "top_days": [
           {
             "day": "Tuesday",
-            "count": 737
+            "count": 768
           },
           {
             "day": "Monday",
@@ -7897,16 +7897,16 @@
             "count": 51
           },
           {
+            "name": "Sleigh the Day",
+            "count": 54
+          },
+          {
             "name": "Engine",
             "count": 76
           },
           {
             "name": "Plate",
             "count": 183
-          },
-          {
-            "name": "Circuits",
-            "count": 207
           }
         ],
         "top_slots": [
@@ -8021,17 +8021,17 @@
             "label": "Thursday 10am Elevate"
           }
         ],
-        "total_attended": 3032
+        "total_attended": 3063
       },
       "last_30_days": {
         "top_days": [
           {
-            "day": "Monday",
-            "count": 245
+            "day": "Tuesday",
+            "count": 274
           },
           {
-            "day": "Tuesday",
-            "count": 243
+            "day": "Monday",
+            "count": 245
           },
           {
             "day": "Wednesday",
@@ -8064,8 +8064,8 @@
             "count": 150
           },
           {
-            "day": "Tuesday",
-            "count": 243
+            "day": "Monday",
+            "count": 245
           }
         ],
         "top_classes": [
@@ -8108,16 +8108,16 @@
             "count": 20
           },
           {
-            "name": "Sleigh the Day",
-            "count": 23
-          },
-          {
             "name": "Strongevity",
             "count": 30
           },
           {
             "name": "Festive Fun",
             "count": 50
+          },
+          {
+            "name": "Sleigh the Day",
+            "count": 54
           }
         ],
         "top_slots": [
@@ -8232,7 +8232,7 @@
             "label": "Saturday 9am Elevate"
           }
         ],
-        "total_attended": 971
+        "total_attended": 1002
       },
       "suggestion": "**Fill quiet studio gaps:**\n\n1. **Open-gym blocks on Thursday/Friday afternoons** \u2014 slot 90-minute unstructured gym access between PT sessions at off-peak times; charge \u00a35-8 per person or bundle with membership to give members flexible training options when classes aren't running.\n\n2. **Saturday morning workshop series** \u2014 use the quiet Saturday slot (245 attendees) for 45-minute paid add-ons like \"Barbell Technique Clinic\" or \"Mobility Deep Dive\" (\u00a310-15) right before or after an existing class; targets members already coming in and fills dead studio time.\n\n**Lift the quieter classes:**\n\n3. **Rebrand and reposition Engine and Barbelle** \u2014 these are drastically underattended (17 and 11 in last 30 days); either move them to Tuesday/Monday prime time slots, or trial a \"Intro to Barbelle\" beginner session at a different time with targeted email invites to members who've done Build classes but not tried barbell-specific work; consider a 2-week \"Bring a Friend Free\" promotion.",
       "capacity": [
@@ -8253,19 +8253,19 @@
           "status": "healthy"
         },
         {
-          "name": "Sleigh the Day",
-          "sessions": 6,
-          "cap": 12,
-          "avg_attending": 9.7,
-          "fill_rate": 81,
-          "status": "healthy"
-        },
-        {
           "name": "Build: Lower",
           "sessions": 60,
           "cap": 12,
           "avg_attending": 9.6,
           "fill_rate": 80,
+          "status": "healthy"
+        },
+        {
+          "name": "Sleigh the Day",
+          "sessions": 6,
+          "cap": 12,
+          "avg_attending": 9.5,
+          "fill_rate": 79,
           "status": "healthy"
         },
         {
@@ -8679,13 +8679,6 @@
         "last_seen": "2026-11-21"
       },
       {
-        "id": 14231263,
-        "name": "Deirdre Bones",
-        "membership": "Unlimited Christmas Class Pack",
-        "days_absent": 13,
-        "last_seen": "2026-12-09"
-      },
-      {
         "id": 13488742,
         "name": "Diane Thomson",
         "membership": "Strongevity Membership",
@@ -8768,6 +8761,13 @@
         "membership": "Strongevity Membership",
         "days_absent": 22,
         "last_seen": "2026-11-30"
+      },
+      {
+        "id": 11212636,
+        "name": "Lesley Greehy",
+        "membership": "4 PT Sessions",
+        "days_absent": 18,
+        "last_seen": "2026-12-04"
       }
     ],
     "celebrations": {
