@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:01:18.911328+00:00",
+  "generated_at": "2026-12-27T15:00:42.327868+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -141,9 +141,9 @@
         "jenn.reid@hotmail.co.uk": "2026-12-20",
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "eiliskearns@hotmail.co.uk": "2026-08-15",
-        "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
+        "kathleen.simpson2210@gmail.com": "2026-08-15",
+        "eiliskearns@hotmail.co.uk": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -234,10 +234,19 @@
   },
   "ghl": [
     {
+      "name": "Anne McKenna",
+      "channel": "Phone",
+      "message": "That's great Grace, many thanks for sorting this so quickly. Enjoy yr break!",
+      "age": "0h ago",
+      "unread": 1,
+      "conv_id": "0aUu9bP68clo3D0vEadl",
+      "contact_id": "7QYtsmVpyo1Tb0509f0g"
+    },
+    {
       "name": "Helen Basher Logan",
       "channel": "Phone",
       "message": "Thank you .",
-      "age": "1h ago",
+      "age": "3h ago",
       "unread": 1,
       "conv_id": "eQqHZ8ajEmhlhRz78UMe",
       "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
@@ -255,7 +264,7 @@
       "name": "Sybil M Langford-Donaghy",
       "channel": "Phone",
       "message": "\ud83d\ude0d",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "YwqRcIAoKMLmK4a7Ch3d",
       "contact_id": "FVDrlSYdoRLmaCuZJ1vL"
@@ -264,7 +273,7 @@
       "name": "Debs",
       "channel": "Phone",
       "message": "https://www.instagram.com/reel/DcgokXZsE9-/",
-      "age": "1d ago",
+      "age": "2d ago",
       "unread": 1,
       "conv_id": "BjbZbRY393SNDSLgL90X",
       "contact_id": "X7XKFJ3NoYG9rDANdXB3"
@@ -277,15 +286,6 @@
       "unread": 1,
       "conv_id": "SSmsaXAmGesXC4DA1BV3",
       "contact_id": "xa3rPNDLcMKM9VtjK91V"
-    },
-    {
-      "name": "Eilis Kearns",
-      "channel": "Phone",
-      "message": "Aww thanks so much grace hope you have a lovely Christmas too, gift cards will be put to great use \ud83e\udd29\ud83e\udd29",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "kXcNeQ0vlfPmqLR9O6BD",
-      "contact_id": "SL5iEZ30xiRwJF12kd5S"
     }
   ],
   "jumpstart": {
@@ -4741,18 +4741,664 @@
     "total": 153,
     "configured": true
   },
-  "sop": null,
+  "sop": {
+    "sections": [
+      {
+        "name": "General",
+        "items": [
+          {
+            "task": "Instagram DM & Lead Followup",
+            "type": "Marketing",
+            "sop": "Instagram DM SOP",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "Walk-Ins",
+            "type": "General",
+            "sop": "Walk-Ins SOP",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Jumpstart Sales Calls",
+            "type": "Marketing",
+            "sop": "Jumpstart Sales Call SOP",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Schedule PT Sales Calls",
+            "type": "Marketing",
+            "sop": "Schedule PT Sales Call",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Personal Training Sales Call & Post Call Msg",
+            "type": "Marketing",
+            "sop": "PT Sales Call & Follow Message",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Personal Training Questions SOP",
+            "type": "Marketing",
+            "sop": "1:1 Personal Training Questions SOP",
+            "owner": "GS / JH",
+            "built": true
+          },
+          {
+            "task": "Strongevity Member Payment Guide",
+            "type": "Clients",
+            "sop": "Strongevity Payment Booking SOP",
+            "owner": "GS / JH",
+            "built": true
+          },
+          {
+            "task": "Virtual Assistant SOP Hub",
+            "type": "Facilities",
+            "sop": "VA SOP Hub",
+            "owner": "",
+            "built": true
+          },
+          {
+            "task": "Prospect Tracker",
+            "type": "Marketing",
+            "sop": "Forge Prospect Tracker",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "No Sweat Intro",
+            "type": "Clients",
+            "sop": "NO SWEAT INTRO SOP",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Trial Tracker Walkthrough",
+            "type": "Clients",
+            "sop": "Trial Tracker SOP",
+            "owner": "EK",
+            "built": true
+          },
+          {
+            "task": "Trials Tracker Sheet",
+            "type": "Clients",
+            "sop": "Trial Tracker",
+            "owner": "EK",
+            "built": true
+          },
+          {
+            "task": "Trial to Full Member Conversion",
+            "type": "Clients",
+            "sop": "Trial to Full Member Conversion",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Slack - Trial to Full Member",
+            "type": "Clients",
+            "sop": "Slack - Trial to Full Member",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Trial to Full Member Pack",
+            "type": "Clients",
+            "sop": "Full Member Swag Bag",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Full Member Welcome Pack SOP",
+            "type": "Clients",
+            "sop": "Full Member Welcome Pack",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Personal Training Membership Policy",
+            "type": "Clients",
+            "sop": "PT Membership Policy",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "New PT Guide",
+            "type": "Clients",
+            "sop": "SOP: New PT Member Induction",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Personal Training Guide",
+            "type": "Coaches",
+            "sop": "Personal Training Clients SOP",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "How to create Recurring reservations for PT Clients",
+            "type": "Clients",
+            "sop": "Reservations for PTs.mp4",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "How to create PT sessions on Teamup",
+            "type": "Clients",
+            "sop": "One off PT Sessions Video Guide",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Edit PT Sessions",
+            "type": "Clients",
+            "sop": "Change PT Sessions & update coaches.mp4",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Personal Training Tracker JoJo",
+            "type": "Clients",
+            "sop": "PT Members - JoJo",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Personal Training Tracker Eilis",
+            "type": "Clients",
+            "sop": "PT Members - Eilis",
+            "owner": "EK",
+            "built": true
+          },
+          {
+            "task": "All Services SOP",
+            "type": "Facilities",
+            "sop": "Forge Female Fitness \u2014 Internal Service Menu",
+            "owner": "ALL",
+            "built": true
+          },
+          {
+            "task": "Key Programme Resources",
+            "type": "Facilities",
+            "sop": "Key Programmes",
+            "owner": "ALL",
+            "built": true
+          },
+          {
+            "task": "Holidays & Switches",
+            "type": "Coaches",
+            "sop": "Coach Holidays & Switches",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Weekly Key Coach Tasks",
+            "type": "Coaches",
+            "sop": "",
+            "owner": "All",
+            "built": false
+          },
+          {
+            "task": "Quarterly Projects",
+            "type": "Coaches",
+            "sop": "Quarterly Projects 2027",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Coaching Uniform",
+            "type": "Coaches",
+            "sop": "Forge Coaching Uniform",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Forge Values",
+            "type": "Coaches",
+            "sop": "Forge Values",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Forge Culture",
+            "type": "Coaches",
+            "sop": "Culture at Forge SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "The Language of Coaching",
+            "type": "Coaches",
+            "sop": "The Language of Coaching \u2013 Nick Winkelman Conference Notes",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Great Coaching Questions",
+            "type": "Coaches",
+            "sop": "Great Coaching Questions SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Client Communication",
+            "type": "Coaches",
+            "sop": "Client Communication SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Service Principles",
+            "type": "Coaches",
+            "sop": "Service Principles SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Communication Principles",
+            "type": "Coaches",
+            "sop": "Communication Principles SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Always & Never Guide",
+            "type": "Coaches",
+            "sop": "Always & Never SOP",
+            "owner": "All",
+            "built": true
+          },
+          {
+            "task": "Coaching Development Roadmap",
+            "type": "Coaches",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          },
+          {
+            "task": "Class Quality Audit Checklist",
+            "type": "Coaches",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          },
+          {
+            "task": "Head Coach Peformance Review",
+            "type": "Coaches",
+            "sop": "Canva Link for Head Coaches",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "Coach Performance Review",
+            "type": "Coaches",
+            "sop": "Canva Link for Coaches to print out",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "Evaluation Sheet for Head Coaches",
+            "type": "Coaches",
+            "sop": "Canva Link to Evaluation sheet for Head Coaches",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "Performance Review FAQ",
+            "type": "Coaches",
+            "sop": "Performance Review & Class Audit FAQ",
+            "owner": "GS / JH / EK",
+            "built": true
+          },
+          {
+            "task": "How to frame Feedback",
+            "type": "Coaches",
+            "sop": "Forge Feedback Cheat Sheet",
+            "owner": "GS / JH",
+            "built": true
+          },
+          {
+            "task": "Coaches Quarterly Audit",
+            "type": "Coaches",
+            "sop": "Coach Audit Template",
+            "owner": "GS / JH / EK",
+            "built": true
+          },
+          {
+            "task": "Coach Annual Review",
+            "type": "Coaches",
+            "sop": "Coach Annual Review Template",
+            "owner": "GS / JH / EK",
+            "built": true
+          },
+          {
+            "task": "Cleaning",
+            "type": "Facilities",
+            "sop": "Forge Cleaning Checklist",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Studio Open and Close",
+            "type": "Facilities",
+            "sop": "Forge Open/Close Checklist",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Remove member from class",
+            "type": "Clients",
+            "sop": "Remove Member from Class.mp4",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Ordering T-Shirts",
+            "type": "Facilities",
+            "sop": "Ordering Clothing SOP",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Clothes Stock Tracker",
+            "type": "Facilities",
+            "sop": "Clothing & Supplies Stock Tracker",
+            "owner": "JH / EK",
+            "built": true
+          },
+          {
+            "task": "Supplies Stock Tracker",
+            "type": "Facilities",
+            "sop": "Clothing & Supplies Stock Tracker",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Classes Membership Policy",
+            "type": "Clients",
+            "sop": "Class Member Membership Policy",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Update Member Mastersheet Tracker",
+            "type": "Clients",
+            "sop": "Forge Master Member Tracker",
+            "owner": "GS",
+            "built": true
+          },
+          {
+            "task": "Member Onboarding",
+            "type": "Clients",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          },
+          {
+            "task": "Member Checkins",
+            "type": "Clients",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          },
+          {
+            "task": "Member Pause, Cancellation & Churn",
+            "type": "Clients",
+            "sop": "",
+            "owner": "GS",
+            "built": false
+          },
+          {
+            "task": "Milestone Achievements",
+            "type": "Clients",
+            "sop": "",
+            "owner": "JH / GS",
+            "built": false
+          },
+          {
+            "task": "Referral Programme",
+            "type": "Clients",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          },
+          {
+            "task": "Member Milestone Tees",
+            "type": "Clients",
+            "sop": "Milestone Tees Tracker",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Member data privacy & GDPR",
+            "type": "Clients",
+            "sop": "",
+            "owner": "ALL",
+            "built": false
+          },
+          {
+            "task": "No Social Members",
+            "type": "Clients",
+            "sop": "No Social Members",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Weekly Client Wins (SLACK)",
+            "type": "Clients",
+            "sop": "Weekly Wins SOP",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Member Complaints or Conflict",
+            "type": "Coaches",
+            "sop": "Handling Conflict SOP",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "How to create reservations for the same class for a member",
+            "type": "Clients",
+            "sop": "Create recurring class reservation",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Add Medical Issues onto Strongevity Member teamup profiles",
+            "type": "Clients",
+            "sop": "Add Medical Issues for Strongevity Members on Teamup",
+            "owner": "GS /JH",
+            "built": true
+          },
+          {
+            "task": "Add Medical Issues onto 6 Week Jumpstart Member teamup profiles",
+            "type": "Clients",
+            "sop": "Add medical issues - 6 Week Jumpstart.pdf",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "InBody Scan Comparison Report",
+            "type": "Clients",
+            "sop": "InBody Scan Comparison SOP.pdf",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "30 Day Goals",
+            "type": "Clients",
+            "sop": "",
+            "owner": "",
+            "built": false
+          },
+          {
+            "task": "Member of the Month Announcement",
+            "type": "Clients",
+            "sop": "Consistency Queen SOP  Canva Template",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Momentum Sessions",
+            "type": "Clients",
+            "sop": "Momentum Session SOP   Book Momentum Call Teamup.mp4",
+            "owner": "JH",
+            "built": true
+          },
+          {
+            "task": "Forge InBody 270 Member Guide",
+            "type": "Clients",
+            "sop": "Forge InBody 270 Info.pdf",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "Forge InBody Coaches Guide",
+            "type": "Coaches",
+            "sop": "Forge InBody 270 SOP",
+            "owner": "GS /JH / EK",
+            "built": true
+          },
+          {
+            "task": "InBody Admin Dashboard",
+            "type": "Clients",
+            "sop": "InBody Admin Dashboard SOP",
+            "owner": "GS /JH",
+            "built": true
+          },
+          {
+            "task": "Member Outcomes",
+            "type": "Clients",
+            "sop": "",
+            "owner": "GS /JH / EK",
+            "built": false
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "total": 76,
+      "built": 65,
+      "not_built": 11,
+      "pct_built": 86,
+      "by_type": [
+        {
+          "type": "Clients",
+          "total": 37,
+          "built": 29
+        },
+        {
+          "type": "Coaches",
+          "total": 24,
+          "built": 21
+        },
+        {
+          "type": "Facilities",
+          "total": 8,
+          "built": 8
+        },
+        {
+          "type": "General",
+          "total": 1,
+          "built": 1
+        },
+        {
+          "type": "Marketing",
+          "total": 6,
+          "built": 6
+        }
+      ]
+    },
+    "not_built_list": [
+      {
+        "task": "Weekly Key Coach Tasks",
+        "type": "Coaches",
+        "sop": "",
+        "owner": "All",
+        "built": false
+      },
+      {
+        "task": "Coaching Development Roadmap",
+        "type": "Coaches",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      },
+      {
+        "task": "Class Quality Audit Checklist",
+        "type": "Coaches",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      },
+      {
+        "task": "Member Onboarding",
+        "type": "Clients",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      },
+      {
+        "task": "Member Checkins",
+        "type": "Clients",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      },
+      {
+        "task": "Member Pause, Cancellation & Churn",
+        "type": "Clients",
+        "sop": "",
+        "owner": "GS",
+        "built": false
+      },
+      {
+        "task": "Milestone Achievements",
+        "type": "Clients",
+        "sop": "",
+        "owner": "JH / GS",
+        "built": false
+      },
+      {
+        "task": "Referral Programme",
+        "type": "Clients",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      },
+      {
+        "task": "Member data privacy & GDPR",
+        "type": "Clients",
+        "sop": "",
+        "owner": "ALL",
+        "built": false
+      },
+      {
+        "task": "30 Day Goals",
+        "type": "Clients",
+        "sop": "",
+        "owner": "",
+        "built": false
+      },
+      {
+        "task": "Member Outcomes",
+        "type": "Clients",
+        "sop": "",
+        "owner": "GS /JH / EK",
+        "built": false
+      }
+    ],
+    "coo_evaluation": "**Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 no documented first-touch-to-first-class sequence (induction safety, goal-setting, payment setup, app orientation). This directly impacts retention; poor onboarding kills month-2 churn.\n- **Member Checklins** \u2013 no cadence or trigger for proactive outreach (day 7, day 30, post-first-class, post-pause return). Retention lives here.\n- **Cancellation & Churn** \u2013 no documented win-back sequence, exit-interview process, or pause-to-cancel escalation path. You're losing revenue without data.\n- **Pause management** \u2013 no SOP on pause approval, communication, or re-engagement trigger. Pauses often become silent cancellations.\n- **Referral Programme** \u2013 no mechanics, tracking, or reward fulfilment documented. Marketing spend won't work without internal process to deliver the promise.\n- **Member data privacy & GDPR** \u2013 critical gap for a UK gym. No documented data handling, consent capture, retention, deletion, or breach protocol. Legal and reputational risk.\n- **30 Day Goals** \u2013 no process to set, track, or review member goals at intake or touchpoint. Coaching impact is unmeasured.\n- **Member Outcomes** \u2013 no feedback loop from coach to member or member-to-business on results (before/after metrics, testimonials, case studies). You can't market what you don't measure.\n- **Complaints & Incident Reporting** \u2013 no documented escalation, documentation, or resolution SOP. Health & safety + member satisfaction blind spot.\n- **Finance reconciliation** \u2013 no SOP on daily class payments, failed transactions, refunds, or monthly P&L close. Gaps here hide leaks.\n\n---\n\n**Needs updating**\n\n- **Weekly Key Coach"
+  },
   "slack": {
     "configured": true,
     "team_id": "T05MXJ4HH8X",
-    "unreplied_dms": [
-      {
-        "user_id": "U0AG2GW7DCM",
-        "text": "Grace, what a year you have had - absolutely amazing &amp; brilliant. Every picture shows you with a big smile of contentment &amp; happiness; all very well des",
-        "hours": 48,
-        "name": "Wee Woman"
-      }
-    ],
+    "unreplied_dms": [],
     "mentions": [],
     "users": {
       "head coach jojo": "U05MXJC8QNB",
@@ -5579,8 +6225,8 @@
     }
   },
   "teamup": {
-    "total_members": 164,
-    "recurring": 105,
+    "total_members": 165,
+    "recurring": 106,
     "recurring_members": [
       {
         "id": 10803724,
@@ -5777,6 +6423,10 @@
       {
         "id": 14050247,
         "name": "Johanna Lapsley"
+      },
+      {
+        "id": 14185563,
+        "name": "Julia Millar"
       },
       {
         "id": 12338245,
@@ -6030,7 +6680,7 @@
         "name": "Shani Steenson"
       }
     ],
-    "new_this_month": 81,
+    "new_this_month": 82,
     "cancellations_this_month": 10,
     "leaving_members": [
       {
@@ -6892,8 +7542,8 @@
     ],
     "cancelled_ytd": 63,
     "churn_rate": 6.5,
-    "avg_member_price": 137.14,
-    "monthly_recurring_revenue": 13988.0,
+    "avg_member_price": 137.11,
+    "monthly_recurring_revenue": 14122.0,
     "avg_tenure_months": 8.3,
     "cancelled_last_month": 2,
     "cancelled_members": [
@@ -7415,7 +8065,7 @@
       },
       {
         "name": "Elevate",
-        "count": 41,
+        "count": 42,
         "members": [
           {
             "id": 10803724,
@@ -7516,6 +8166,10 @@
           {
             "id": 14050247,
             "name": "Johanna Lapsley"
+          },
+          {
+            "id": 14185563,
+            "name": "Julia Millar"
           },
           {
             "id": 13122563,
@@ -8804,14 +9458,14 @@
       },
       {
         "month": "2026-12",
-        "active": 170,
+        "active": 171,
         "churn": 8.8,
         "by_type": {
           "Empower": 70,
           "8 PT Sessions": 4,
           "4 PT Sessions": 10,
           "Evolve": 4,
-          "Elevate": 49,
+          "Elevate": 50,
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
           "Strongevity": 3,
@@ -9008,6 +9662,11 @@
     "celebrations": {
       "first_week": [],
       "new_members": [
+        {
+          "name": "Julia Millar",
+          "days_in": 0,
+          "start_date": "2026-12-27"
+        },
         {
           "name": "Jillian boyd",
           "days_in": 12,
@@ -9794,6 +10453,15 @@
         "join_date": "2026-11-30",
         "membership": "Strongevity",
         "class_count": 7,
+        "last_momentum": null
+      },
+      {
+        "id": 14185563,
+        "name": "Julia Millar",
+        "email": "juliamillar68@hotmail.com",
+        "join_date": "2026-12-27",
+        "membership": "Elevate",
+        "class_count": 17,
         "last_momentum": null
       },
       {
