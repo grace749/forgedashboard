@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:00:42.327868+00:00",
+  "generated_at": "2026-12-27T19:45:32.536753+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,9 +7,9 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-12-27",
-    "event_count": 10,
-    "urgent_count": 0,
-    "enquiry_count": 1,
+    "event_count": 12,
+    "urgent_count": 2,
+    "enquiry_count": 2,
     "calendar": [
       {
         "title": "Forge Studio Closed",
@@ -101,6 +101,19 @@
         "source": "teamup"
       },
       {
+        "title": "Dude x PG1",
+        "time": "2:00pm",
+        "start_raw": "2026-12-28T14:00:00Z",
+        "day": "Tomorrow",
+        "attendees": [
+          "sarah@nourishandnurtu.re",
+          "danielle_boyd_3@hotmail.com"
+        ],
+        "description": "",
+        "location": "",
+        "prep": "Confirm Louise's arrival time, review her fitness background, prep welcoming intro spiel."
+      },
+      {
         "title": "NO SWEAT INTRO: Coach Grace and Louise McCracken",
         "time": "9:30am",
         "start_raw": "2026-12-29T09:30:00Z",
@@ -108,7 +121,7 @@
         "attendees": [],
         "description": "No Sweat Intro / Meet a Coach with Louise McCracken (lousie.mccracken62@gmail.com), booked via TeamUp. Studio tour, class walkthrough, 6-week plan, InBody baseline scan.\n\nTeamUp class page: https://go",
         "location": "Forge Female Fitness, Unit 7, Taggarts Yard, 18 Meetinghouse Street, Ballymoney BT53 6JN",
-        "prep": "Confirm Louise's arrival time, review her fitness background, prep welcoming intro spiel."
+        "prep": ""
       },
       {
         "title": "\ud83d\udcde Call: Noleen McKillop",
@@ -121,9 +134,42 @@
         "description": "Booked discovery call",
         "location": "",
         "prep": "Review their enquiry; have trial offer, pricing and class times ready."
+      },
+      {
+        "title": "\ud83d\udcde Call: Julia Millar",
+        "time": "2:00pm",
+        "start_raw": "2026-12-30T14:00:00",
+        "day": "Wednesday",
+        "attendees": [
+          "Julia Millar"
+        ],
+        "description": "Booked discovery call",
+        "location": "",
+        "prep": "Review their enquiry; have trial offer, pricing and class times ready."
       }
     ],
-    "urgent": [],
+    "urgent": [
+      {
+        "from": "Dan Aguilera",
+        "from_raw": "Dan Aguilera <enquiries@mail.hub-fit.com>",
+        "subject": "The quiet week",
+        "snippet": "What do you want next year to give you? Hi Grace, This is the one week of the year most gym owners actually get to think. The gym&#39;s quieter. The phone&#39;s quieter. And somewhere between the",
+        "id": "1a2b8e14dd8741cc",
+        "thread_id": "1a2b8e14dd8741cc",
+        "msg_count": 1,
+        "draft_id": "r6459937353411115296"
+      },
+      {
+        "from": "Sarah Lacey",
+        "from_raw": "Sarah Lacey <sarah@nourishandnurtu.re>",
+        "subject": "Accepted: Dude x PG1 @ Mon Dec 28, 2026 2pm - 3:30pm (GMT) (grace@theforge.pt)",
+        "snippet": "Dude x PG1 Sarah Lacey has accepted this invitation. When Monday Dec 28, 2026 \u22c5 2pm \u2013 3:30pm (British Time) Guests grace@theforge.pt - organizer Sarah Lacey danielle_boyd_3@hotmail.com View all guest",
+        "id": "1a2b84d9528e7799",
+        "thread_id": "1a2b84d9528e7799",
+        "msg_count": 1,
+        "draft_id": "r-3284522906145658591"
+      }
+    ],
     "important": [],
     "enquiries": [
       {
@@ -134,6 +180,15 @@
         "snippet": "Booked a call for Wednesday 12:30pm \u2014 potential member",
         "age": "",
         "unread": 0
+      },
+      {
+        "name": "Julia Millar",
+        "channel": "Booked call",
+        "subject": "\ud83d\udcde Booked a call \u00b7 Wednesday 2:00pm",
+        "path": "\ud83d\udcde Booked a call \u00b7 Wednesday 2:00pm",
+        "snippet": "Booked a call for Wednesday 2:00pm \u2014 potential member",
+        "age": "",
+        "unread": 0
       }
     ],
     "checkins": {
@@ -141,9 +196,9 @@
         "jenn.reid@hotmail.co.uk": "2026-12-20",
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "sarah@nourishandnurtu.re": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
         "eiliskearns@hotmail.co.uk": "2026-08-15",
+        "sarah@nourishandnurtu.re": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -234,10 +289,28 @@
   },
   "ghl": [
     {
+      "name": "Jacqueline Johnston",
+      "channel": "Phone",
+      "message": "Wee question, is it \u00a3199 , then a further \u00a310 per session afterwards?",
+      "age": "0h ago",
+      "unread": 1,
+      "conv_id": "PQNx1ZXw25vaw9ATvLwq",
+      "contact_id": "zhruXAyDnlmCKjNclvvR"
+    },
+    {
+      "name": "Jo",
+      "channel": "Phone",
+      "message": "And how did they know this",
+      "age": "1h ago",
+      "unread": 2,
+      "conv_id": "SSmsaXAmGesXC4DA1BV3",
+      "contact_id": "xa3rPNDLcMKM9VtjK91V"
+    },
+    {
       "name": "Anne McKenna",
       "channel": "Phone",
       "message": "That's great Grace, many thanks for sorting this so quickly. Enjoy yr break!",
-      "age": "0h ago",
+      "age": "5h ago",
       "unread": 1,
       "conv_id": "0aUu9bP68clo3D0vEadl",
       "contact_id": "7QYtsmVpyo1Tb0509f0g"
@@ -246,7 +319,7 @@
       "name": "Helen Basher Logan",
       "channel": "Phone",
       "message": "Thank you .",
-      "age": "3h ago",
+      "age": "7h ago",
       "unread": 1,
       "conv_id": "eQqHZ8ajEmhlhRz78UMe",
       "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
@@ -277,15 +350,6 @@
       "unread": 1,
       "conv_id": "BjbZbRY393SNDSLgL90X",
       "contact_id": "X7XKFJ3NoYG9rDANdXB3"
-    },
-    {
-      "name": "Jo",
-      "channel": "Phone",
-      "message": "Exactly and that\u2019s how it should be cause it impacts the people it\u2019s needs too",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "SSmsaXAmGesXC4DA1BV3",
-      "contact_id": "xa3rPNDLcMKM9VtjK91V"
     }
   ],
   "jumpstart": {
