@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:00:52.270110+00:00",
+  "generated_at": "2026-12-28T15:00:49.050924+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,9 +7,9 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-12-28",
-    "event_count": 15,
-    "urgent_count": 0,
-    "enquiry_count": 2,
+    "event_count": 17,
+    "urgent_count": 1,
+    "enquiry_count": 3,
     "calendar": [
       {
         "title": "Forge Studio Closed",
@@ -70,16 +70,6 @@
         "source": "teamup"
       },
       {
-        "title": "Post Google Profile Update (Forge)",
-        "time": "12:00pm",
-        "start_raw": "2026-12-28T12:00:00Z",
-        "day": "Today",
-        "attendees": [],
-        "description": "",
-        "location": "",
-        "prep": ""
-      },
-      {
         "title": "No Sweat Intro",
         "time": "12:30pm",
         "start_raw": "2026-12-28T12:30:00Z",
@@ -101,7 +91,7 @@
         ],
         "description": "",
         "location": "",
-        "prep": "Update Google Business Profile with current Forge info, photos, hours, services."
+        "prep": ""
       },
       {
         "title": "Jumpstart Call - Jacqueline",
@@ -111,7 +101,7 @@
         "attendees": [],
         "description": "6 Week Jumpstart call with Jacqueline. Phone/WhatsApp: +44 7961 577818. She finishes work at 7pm and confirmed 7:30pm by WhatsApp.",
         "location": "",
-        "prep": "Confirm Louise's arrival time, review her fitness background, prep welcoming intro spiel."
+        "prep": "Confirm Jacqueline's contact details and have programme notes ready."
       },
       {
         "title": "NO SWEAT INTRO: Coach Grace and Louise McCracken",
@@ -121,7 +111,41 @@
         "attendees": [],
         "description": "No Sweat Intro / Meet a Coach with Louise McCracken (lousie.mccracken62@gmail.com), booked via TeamUp. Studio tour, class walkthrough, 6-week plan, InBody baseline scan.\n\nTeamUp class page: https://go",
         "location": "Forge Female Fitness, Unit 7, Taggarts Yard, 18 Meetinghouse Street, Ballymoney BT53 6JN",
+        "prep": "Prepare intro outline and confirm Louise's attendance via email."
+      },
+      {
+        "title": "Mum & Kids x Bmoney",
+        "time": "12:00pm",
+        "start_raw": "2026-12-29T12:00:00Z",
+        "day": "Tomorrow",
+        "attendees": [
+          "danielle_boyd_3@hotmail.com"
+        ],
+        "description": "",
+        "location": "Ballymoney, UK",
         "prep": ""
+      },
+      {
+        "title": "\ud83d\udcde Call: Hi Crooks",
+        "time": "10:00am",
+        "start_raw": "2026-12-30T10:00:00",
+        "day": "Wednesday",
+        "attendees": [
+          "Hi Crooks"
+        ],
+        "description": "Booked discovery call",
+        "location": "",
+        "prep": "Review their enquiry; have trial offer, pricing and class times ready."
+      },
+      {
+        "title": "STRONGEVITY: Coach Grace and Hi Crooks",
+        "time": "10:00am",
+        "start_raw": "2026-12-30T10:00:00Z",
+        "day": "Wednesday",
+        "attendees": [],
+        "description": "Strongevity (60+) call with Hi Crooks (Strongevity interest form submitted under the name Phil Crooks).\nEmail: hilarycrooks@ymail.com\nMobile: 07710 608806\n\nAdded automatically from email: https://mail",
+        "location": "07710 608806",
+        "prep": "Review Hi Crooks' interest form before call."
       },
       {
         "title": "\ud83d\udcde Call: Noleen McKillop",
@@ -143,7 +167,7 @@
         "attendees": [],
         "description": "Physio appointment with Ms Kaitlin Saunders at Physiotherapy Associates.\nClinic phone: 02890 839110\n24 hours' notice needed to cancel or change (\u00a320 fee otherwise). Fill in the consent form before the",
         "location": "Physiotherapy Associates, 161 Antrim Road, Newtownabbey",
-        "prep": ""
+        "prep": "Confirm appointment time and bring any medical history documents."
       },
       {
         "title": "Padel match \u2013 Padel Society",
@@ -153,7 +177,7 @@
         "attendees": [],
         "description": "Court: (Covered) Moy Auto Services Court 4\nPaid: \u00a39.35\nClub phone: +44 7732106216\n\nAdded automatically from Playtomic booking email\nhttps://mail.google.com/mail/?authuser=grace@theforge.pt#all/thread-",
         "location": "Padel Society, Muckamore Cricket and Lawn Tennis Club, Antrim BT41 1QS",
-        "prep": ""
+        "prep": "Confirm court booking and arrival time with Padel Society."
       },
       {
         "title": "\ud83d\udcde Call: Julia Millar",
@@ -180,9 +204,29 @@
         "prep": ""
       }
     ],
-    "urgent": [],
+    "urgent": [
+      {
+        "from": "Danielle Boyd",
+        "from_raw": "Danielle Boyd <danielle_boyd_3@hotmail.com>",
+        "subject": "Accepted: Mum & Kids x Bmoney",
+        "snippet": "",
+        "id": "1a2bca012f66be70",
+        "thread_id": "1a2bca012f66be70",
+        "msg_count": 1,
+        "draft_id": "r1868972288667479890"
+      }
+    ],
     "important": [],
     "enquiries": [
+      {
+        "name": "Hi Crooks",
+        "channel": "Booked call",
+        "subject": "\ud83d\udcde Booked a call \u00b7 Wednesday 10:00am",
+        "path": "\ud83d\udcde Booked a call \u00b7 Wednesday 10:00am",
+        "snippet": "Booked a call for Wednesday 10:00am \u2014 potential member",
+        "age": "",
+        "unread": 0
+      },
       {
         "name": "Noleen McKillop",
         "channel": "Booked call",
@@ -207,9 +251,9 @@
         "jenn.reid@hotmail.co.uk": "2026-12-20",
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
+        "sarah@nourishandnurtu.re": "2026-08-15",
         "kathleen.simpson2210@gmail.com": "2026-08-15",
         "eiliskearns@hotmail.co.uk": "2026-08-15",
-        "sarah@nourishandnurtu.re": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -255,13 +299,9 @@
         "sharonkirk2012@gmail.com": "2025-12-21",
         "sarahgaston16@gmail.com": "2025-12-11",
         "joannehenry28@btinternet.com": "2025-12-07",
-        "catherinemarygavin@gmail.com": "2025-12-07",
-        "lorilou4214@yahoo.co.uk": "2025-11-23",
-        "eiliskearns13@gmail.com": "2025-11-23",
-        "rosiemcclen@icloud.com": "2025-11-23",
-        "hilaryachristie@outlook.com": "2025-11-23"
+        "catherinemarygavin@gmail.com": "2025-12-07"
       },
-      "count": 56
+      "count": 52
     },
     "goals": {
       "by_email": {
@@ -300,10 +340,37 @@
   },
   "ghl": [
     {
+      "name": "Successive",
+      "channel": "Phone",
+      "message": "Hey mate, Nathan here from Successive! Hope business is going well.\n\nWe\u2019re opening up five spaces for new businesses to come on board for a January New Year offer with our social media management pack",
+      "age": "1h ago",
+      "unread": 1,
+      "conv_id": "I4Q7Fqx4db54LWhzx1RZ",
+      "contact_id": "4VHrr0NFgfIS6uUiNTWe"
+    },
+    {
+      "name": "Mary Millar",
+      "channel": "Phone",
+      "message": "I want to know more I have paid the 80 pounds for jan class can you tell me what day and time they start please ",
+      "age": "3h ago",
+      "unread": 1,
+      "conv_id": "tpf1xwEhoydWmfMKxam6",
+      "contact_id": "VXBK5s6tT7hd6K8EP9Ts"
+    },
+    {
+      "name": "Margaret Craig",
+      "channel": "Phone",
+      "message": "Sorry I haven\u2019t replied I have been really busy with Christmas & the kids.What date does it start as I\u2019m not free on 7th so I wouldn\u2019t want to miss the first day if I was to join?",
+      "age": "6h ago",
+      "unread": 1,
+      "conv_id": "3bOgqnMqUlU0chtpEAeE",
+      "contact_id": "AnjczWNMUKVAJmTwkC2C"
+    },
+    {
       "name": "Lorna McAllister",
       "channel": "Phone",
       "message": "Call",
-      "age": "7h ago",
+      "age": "16h ago",
       "unread": 1,
       "conv_id": "jidZmgoEOCqBSM6F08zE",
       "contact_id": "irS0Wbs8XeNwXYHES9J1"
@@ -312,25 +379,16 @@
       "name": "Ashley Topping",
       "channel": "Phone",
       "message": "Hi Grace. I might have to leave it this time but thank you",
-      "age": "7h ago",
+      "age": "16h ago",
       "unread": 1,
       "conv_id": "CxeDBvnuKmOAbY14cMON",
       "contact_id": "VHnHTk4RY7L5vpeQbSHb"
     },
     {
-      "name": "Jo",
-      "channel": "Phone",
-      "message": "And how did they know this",
-      "age": "11h ago",
-      "unread": 2,
-      "conv_id": "SSmsaXAmGesXC4DA1BV3",
-      "contact_id": "xa3rPNDLcMKM9VtjK91V"
-    },
-    {
       "name": "Anne McKenna",
       "channel": "Phone",
       "message": "That's great Grace, many thanks for sorting this so quickly. Enjoy yr break!",
-      "age": "15h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "0aUu9bP68clo3D0vEadl",
       "contact_id": "7QYtsmVpyo1Tb0509f0g"
@@ -339,28 +397,10 @@
       "name": "Helen Basher Logan",
       "channel": "Phone",
       "message": "Thank you .",
-      "age": "18h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "eQqHZ8ajEmhlhRz78UMe",
       "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
-    },
-    {
-      "name": "Sybil M Langford-Donaghy",
-      "channel": "Phone",
-      "message": "\ud83d\ude0d",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "YwqRcIAoKMLmK4a7Ch3d",
-      "contact_id": "FVDrlSYdoRLmaCuZJ1vL"
-    },
-    {
-      "name": "Debs",
-      "channel": "Phone",
-      "message": "https://www.instagram.com/reel/DcgokXZsE9-/",
-      "age": "2d ago",
-      "unread": 1,
-      "conv_id": "BjbZbRY393SNDSLgL90X",
-      "contact_id": "X7XKFJ3NoYG9rDANdXB3"
     }
   ],
   "jumpstart": {
@@ -5468,7 +5508,7 @@
         "built": false
       }
     ],
-    "coo_evaluation": "**Gaps \u2014 no SOP yet**\n\n- **Member Onboarding** \u2013 no documented first-touch-to-first-class sequence (induction safety, goal-setting, payment setup, app orientation). This directly impacts retention; poor onboarding kills month-2 churn.\n- **Member Checklins** \u2013 no cadence or trigger for proactive outreach (day 7, day 30, post-first-class, post-pause return). Retention lives here.\n- **Cancellation & Churn** \u2013 no documented win-back sequence, exit-interview process, or pause-to-cancel escalation path. You're losing revenue without data.\n- **Pause management** \u2013 no SOP on pause approval, communication, or re-engagement trigger. Pauses often become silent cancellations.\n- **Referral Programme** \u2013 no mechanics, tracking, or reward fulfilment documented. Marketing spend won't work without internal process to deliver the promise.\n- **Member data privacy & GDPR** \u2013 critical gap for a UK gym. No documented data handling, consent capture, retention, deletion, or breach protocol. Legal and reputational risk.\n- **30 Day Goals** \u2013 no process to set, track, or review member goals at intake or touchpoint. Coaching impact is unmeasured.\n- **Member Outcomes** \u2013 no feedback loop from coach to member or member-to-business on results (before/after metrics, testimonials, case studies). You can't market what you don't measure.\n- **Complaints & Incident Reporting** \u2013 no documented escalation, documentation, or resolution SOP. Health & safety + member satisfaction blind spot.\n- **Finance reconciliation** \u2013 no SOP on daily class payments, failed transactions, refunds, or monthly P&L close. Gaps here hide leaks.\n\n---\n\n**Needs updating**\n\n- **Weekly Key Coach"
+    "coo_evaluation": "# **Gaps \u2014 no SOP yet**\n\n- **Member Onboarding**: First 7 days experience undefined\u2014induction call, gym tour, intro class booking, goal-setting conversation, payment setup all ad-hoc. High churn risk in week 1.\n- **Member Check-ins & Retention Cadence**: No documented touchpoint schedule (30/60/90 day); unclear who owns proactive outreach; win-back campaigns not systematised.\n- **Pause/Cancellation Workflow**: No standard response to pause requests; no data capture on reason; no retention offer protocol; churn predictors not tracked.\n- **Coaching Development & Progression**: No clarity on coach upskilling, feedback cycles, performance benchmarks, or path to senior/specialist roles. Talent stagnation risk.\n- **Class Quality Audit & Member Outcomes Tracking**: No formal observation protocol; no mechanism to link attendance/effort to measurable progress (strength, consistency, mindset); coaching inconsistency undetected.\n- **Referral Programme Operations**: Incentive structure exists but no fulfilment SOP, tracking mechanism, or communication protocol with referrer/referee.\n- **Member Data Privacy & GDPR**: No documented data handling, storage, deletion, consent capture, or breach protocol\u2014compliance and legal exposure.\n- **Milestone & Achievement Recognition**: No trigger-based system for celebrating wins (1-month streak, PB, consistency badges); missed retention/engagement levers.\n\n---\n\n# **Needs updating**\n\n- **Coach SOPs (21/24)**: Weekly Key Coach Tasks is listed as missing\u2014critical gap. Existing coaching SOPs likely lack specifics on session prep, member feedback standards, and performance conversation frequency.\n- **Client SOPs (29/37)**: Heavy gaps here (8 missing from 37). Current SOPs likely focus on billing/admin; retention/progression"
   },
   "slack": {
     "configured": true,
@@ -5653,7 +5693,7 @@
     }
   },
   "kpi": {
-    "advice": "# THE FORGE \u2014 FRACTIONAL CFO REVIEW\n\n## REVENUE TREND & IMMEDIATE CONCERN\n**Last 3 months (Sep\u2013Nov 2026) vs prior 3 (Jun\u2013Aug): revenue DOWN 17% (\u00a354k \u2192 \u00a356.3k), member count stable but Rev/member COLLAPSED from \u00a3139 to \u00a3102\u2014a 27% drop in yield per person. Jan 2027 shows \u00a30: this is a data gap, not a failure, but billing must be verified live.**\n\nChurn improved sharply (6.2% \u2192 1.3%), so retention is working\u2014the problem is pricing/product mix, not leakage.\n\n---\n\n## (1) INCREASE REVENUE\n\n- **Reinstate class-level pricing audit now.** You have 161 members paying \u00a3102 per head per month average\u2014down from \u00a3146 in July. Cross-check: are peak/premium classes (morning, lunchtime) underpriced vs off-peak? Run a 3-tier pricing test on your top 20% attendance classes; lift them 15\u201320% (e.g. \u00a315\u2192\u00a317 drop-in, premium membership tier +\u00a38/month). Target: restore Rev/member to \u00a3130+ within 60 days.\n\n- **Launch a November/December upsell sprint.** Churn at 1.3% is excellent; now sell add-ons to the 161 stayers: PT packages (\u00a340\u201360/session, 10-pack upfront), nutrition coaching (\u00a350/month), branded kit. Minimum target: 8\u201312 members \u00d7 \u00a335/month average = \u00a3280\u2013420 new MRR by end-Dec.\n\n- **Fill the 06:00\u201309:00 and 17:30\u201319:00 slots with class-pass or day-rate members.** If those slots run <60% utilization, they're dead revenue. Offer 4-week flex passes (\u00a345) with auto-renew and book-or-forfeit rules to drive consistent footfall. Measure: daily attendance in quiet slots; aim for 70%+ within 8 weeks.\n\n- **Relaunch a corporate/team membership offer.** At 161 members, local Belfast firms (10\u201350 staff) are untapped. Offer a 5-person team rate at \u00a3110/head/month (10% discount vs individual), minimum 12-month. Even 1\u20132 corporate teams = \u00a3600\u20131,200 MRR and stickier churn.\n\n---\n\n## (2) REDUCE EXPENSES\n\n- **Payroll and",
+    "advice": "# THE FORGE \u2014 FRACTIONAL CFO REPORT\n\n## TREND ANALYSIS\n**Last 3 months (Sep\u2013Nov 2026) vs prior 3 (Jun\u2013Aug):**\n- Revenue down 23% (\u00a322,016 \u2192 \u00a316,468)\n- Active members flat (158\u2013161) but **Rev/member collapsed 27%** (\u00a3139 \u2192 \u00a3102)\n- Churn improved sharply (6.2% \u2192 1.3%) \u2014 good \u2014 but new member acquisition stalled\n- **Jan 2027 showing \u00a30 revenue is a red flag: data gap, payment processing issue, or admin error \u2014 investigate immediately**\n\n---\n\n## 1. INCREASE REVENUE\n\n\u2022 **Fix the Rev/member cliff.** You're down from \u00a3146/member (Jul) to \u00a3102/member (Nov). This is **not** churn; it's pricing or class mix. Audit: are members downgrading to lower tiers? Are paid class add-ons (PT, nutrition, challenges) declining? Run a cohort analysis by membership tier and upsell recovery campaign. Target: restore to \u00a3130+/member by Feb.\n\n\u2022 **Plug new member acquisition.** You have 161 active members but Sep peak was 158; growth has stalled despite low churn. Launch a **Q1 referral incentive** (e.g. \u00a325 credit for referrer + referee) and audit your intake funnel \u2014 trial-to-sign conversion, free class booking rates. Set a target: +15 members by end Feb.\n\n\u2022 **Introduce tiered pricing or class add-ons.** If core membership is \u00a370\u201390/month, layer in: **Peak-time premium** (\u00a310/month extra for unlimited peak slots), **Small-group coaching** (\u00a3150/month, 4-week block), **Monthly challenges** (\u00a325). Sep's \u00a322k revenue on 158 members suggests you had higher-margin payers then \u2014 replicate that offer structure.\n\n---\n\n## 2. REDUCE EXPENSES\n\n\u2022 **Identify cash leakage.** You've not provided P&L detail, but Nov revenue of \u00a316,468 on 161 members must support payroll, studio rent, equipment, and utilities. **Request full November P&L immediately.** Red flag: if rent or staff costs exceed 60% of revenue, the studio model is underwater. Post-relocation you should be more efficient \u2014 verify landlord terms and head-count vs. timetable demand.\n\n\u2022 **Right-size off-peak class staffing.** With 161 members, audit class attendance by time-slot. If 06:00",
     "advice_source": "live"
   },
   "staff": {
@@ -5818,7 +5858,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Move Grace's Elevate and No Sweat Intro to Eilis** \u2014 Eilis already runs these class types and has capacity; Grace's 6 sessions here can shift cleanly. This removes Grace from delivery entirely.\n\n\u2022 **Redistribute JoJo's PT load (13 sessions) to Eilis** \u2014 JoJo is carrying 123 sessions total and is the only reliable cover for Tuesdays' technical classes. Eilis has headroom (100 sessions) and already does 48 PTs; moving 8\u201310 of JoJo's PT clients to Eilis frees JoJo for Build class consistency and reduces single-coach dependency.\n\n\u2022 **Lock Eilis into one consistent Build class per week** \u2014 Eilis currently does only 8 Build: Full Body sessions across the month. Adding one standing weekly slot (e.g. Thursday morning Build) gives members routine access to Eilis and spreads Build delivery beyond JoJo, who ran 57 Build sessions alone.\n\n\u2022 **Assign Circuits and Mobility to Eilis (or guest coach)** \u2014 Grace's 2 niche sessions (Circuits, Mobility) are low-volume but orphaned. Either add them to Eilis's roster or bring in a third coach for variety; don't leave them to ad-hoc coverage.\n\n\u2022 **Ignore Body Composition scans in workload planning** \u2014 JoJo and Eilis logged 23 scans combined; these are admin tasks, not coaching load. Remove them from timetable thinking so the real class and PT numbers drive scheduling.",
+    "advice": "\u2022 **Redistribute Grace's remaining delivery:** Her 10 sessions (No Sweat Intro \u00d73, Elevate \u00d73, Meet a Coach \u00d72, Circuits \u00d71, Mobility \u00d71) should move to Eilis and JoJo. Eilis can take the Elevate and Mobility classes; JoJo can cover No Sweat Intro and Circuits. This removes Grace from the timetable entirely.\n\n\u2022 **Reduce JoJo's class load strategically:** JoJo is carrying 123 sessions (mostly Build classes) while also doing 13 PT sessions. Shift some Build: Lower and Build: Upper classes to Eilis to free JoJo for higher-value PT work and to prevent burnout on the head coach.\n\n\u2022 **Build Eilis into full-body and strength classes:** Eilis is strong in PT (48 sessions) but under-used in group classes. Add her to Build: Full Body and Plate sessions to broaden her skillset and take pressure off JoJo. This also creates backup cover if JoJo is unavailable.\n\n\u2022 **Don't rely on one coach for technical Tuesdays:** JoJo leads Tuesday delivery. Cross-train Eilis on one Tuesday slot per month (non-technical class like Elevate or Circuits) so there's emergency cover and JoJo isn't a single point of failure.\n\n\u2022 **Strip out Body Composition Scans from PT scheduling:** The 14 (JoJo) and 9 (Eilis) InBody scans shouldn't count as coaching load. Schedule these as separate admin slots or batch them, freeing ~23 hours of perceived workload for actual coaching and PT.\n\n\u2022 **Monitor PT balance:** Eilis is carrying 48 PT sessions to JoJo's 13. If demand",
     "period": "November 2026"
   },
   "asana": {
@@ -6300,7 +6340,7 @@
     }
   },
   "teamup": {
-    "total_members": 164,
+    "total_members": 165,
     "recurring": 106,
     "recurring_members": [
       {
@@ -6751,7 +6791,7 @@
         "name": "Shani Steenson"
       }
     ],
-    "new_this_month": 81,
+    "new_this_month": 82,
     "cancellations_this_month": 10,
     "leaving_members": [
       {
@@ -8533,6 +8573,32 @@
         ]
       },
       {
+        "name": "Strongevity",
+        "count": 5,
+        "members": [
+          {
+            "id": 11546736,
+            "name": "Claire Leeke"
+          },
+          {
+            "id": 13516588,
+            "name": "Enda ARRELL"
+          },
+          {
+            "id": 900564,
+            "name": "Grace Smith"
+          },
+          {
+            "id": 13618093,
+            "name": "Joyce Lyons"
+          },
+          {
+            "id": 6086046,
+            "name": "Rose McGill"
+          }
+        ]
+      },
+      {
         "name": "6 Week Jumpstart",
         "count": 5,
         "members": [
@@ -8599,28 +8665,6 @@
           {
             "id": 12294488,
             "name": "Sybil M Donaghy"
-          }
-        ]
-      },
-      {
-        "name": "Strongevity",
-        "count": 4,
-        "members": [
-          {
-            "id": 11546736,
-            "name": "Claire Leeke"
-          },
-          {
-            "id": 900564,
-            "name": "Grace Smith"
-          },
-          {
-            "id": 13618093,
-            "name": "Joyce Lyons"
-          },
-          {
-            "id": 6086046,
-            "name": "Rose McGill"
           }
         ]
       },
@@ -9190,7 +9234,7 @@
         ],
         "total_attended": 892
       },
-      "suggestion": "**For quiet studio time (Friday/Saturday/Thursday gaps):**\n\n1. Launch a Friday lunchtime \"Build Express\" \u2014 30-min drop-in strength circuit (6\u20138 women) at a lower price point than full classes, targeting office workers nearby who can't commit to full schedules. Test 2\u20133 weeks to build habit.\n\n2. Run a Saturday morning \"Open Gym + Coach on Floor\" block (90 mins) where women can self-train with a staff member available for form checks or mini-coaching bursts \u2014 lower commitment than classes, fills the quiet period, and often converts to regular class bookings.\n\n**For quieter classes (Barbelle, Engine, Capacity):**\n\n1. Move Barbelle to Tuesday evening (your busiest day) and pair with a targeted invite to Build: Lower/Upper attendees who've shown strength interest \u2014 test for 4 weeks, then evaluate if time shift + familiar audience lifts it.\n\n2. Rebrand Engine as a 4-week challenge block (\"Engine: Build Cardio Stamina\") with milestone tracking and a small group feel (cap at 10), invite Elevate regulars, and position as a stepping stone to higher intensity \u2014 creates narrative and peer accountability.",
+      "suggestion": "**For quiet studio time (Thursday/Friday/Saturday gaps):**\n\n1. **Add a Saturday morning \"Open Gym + Coach on Floor\" slot (30-45 mins before or after your quietest classes).** Members can drop in for unstructured lifting with a coach available for form checks\u2014low-cost to run, fills dead space, and builds Saturday attendance momentum that feeds into quieter weekday classes.\n\n2. **Launch a Friday lunchtime \"Strength Basics Workshop\" (20 mins, free or \u00a33).** Target newer members intimidated by Build classes with a quick technique clinic on deadlifts or squats\u2014removes barriers to your most popular classes and creates a natural funnel into Build: Upper/Lower.\n\n**For the quieter classes themselves:**\n\n3. **Rebrand and time-shift \"Barbelle\" and \"Engine\" to Thursday evenings (after work) with a \"strength-cardio pairing\" promo\u2014buy one, \u00a35 off the other.** These niche classes likely appeal to the same goal-driven members; bundling removes the \"should I try this unknown class?\" friction, and Thursday needs volume. Offer the first visit free to Build class regulars.",
       "capacity": [
         {
           "name": "Festive Fun",
@@ -9525,7 +9569,7 @@
       },
       {
         "month": "2026-12",
-        "active": 170,
+        "active": 171,
         "churn": 8.8,
         "by_type": {
           "Empower": 70,
@@ -9535,7 +9579,7 @@
           "Elevate": 50,
           "Empower PAID IN FULL": 5,
           "Elevate PAID IN FULL": 2,
-          "Strongevity": 3,
+          "Strongevity": 4,
           "6 Week Jumpstart": 2,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
@@ -10276,6 +10320,15 @@
         "membership": "Empower",
         "class_count": 199,
         "last_momentum": "2026-12-02"
+      },
+      {
+        "id": 13516588,
+        "name": "Enda ARRELL",
+        "email": "enda.arrell065@btinternet.com",
+        "join_date": "2026-12-28",
+        "membership": "Strongevity",
+        "class_count": 15,
+        "last_momentum": null
       },
       {
         "id": 13862590,
@@ -11441,119 +11494,119 @@
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "x",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "EXTERNAL: Refine our funnel landing pages to make it very clear what we offer, look at common questions",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Implement internal member feedback system (simple monthly form or post-class check-in)\n",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Write SOP's for membership members, personal training members, fuel forward, well75, strongevity. Every service should have a clear SOP.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Establish a consistent social media content calendar with 3\u20134 posts/week planned in advance",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Schedule regular videography sessions every 8 weeks with Jordan",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Revisit systemize automations for 6 week trial enquiries",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Finalise and document weekly action checklist for each role (JoJo, Eilis, Sarah) with KPIs they own",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Run team vision session \u2014 share the SSO, 90-day plan, and each person's lane clearly",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Audit workload distribution \u2014 identify who is over-stretched and rebalance over first 30 days",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Decrease costs by 10%",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Update Monthly finance KPI's",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Start Financial Forecasting",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Map profitability of each service (classes vs PT vs add-ons) \u2014 build a simple per-service P&L",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Audit all active systemize automations \u2014 remove duplicates, confirm enquiry-to-trial flow works end to end.",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Pick 3 repetitive tasks and build an AI automation",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       },
       {
         "Action": "Start Cyber security for forge website",
         "Owner": "Grace",
         "Deadline": "July 31st",
         "Done": "",
-        "advice": "# Service Menu Execution for The Forge\n\n**Get it done this week:**\n\n\u2022 **Audit what you're actually delivering NOW** \u2014 have your top 2-3 coaches log every service/offering they deliver for one week (class types, PT sessions, challenges, nutrition advice, app access, etc.). You probably offer more than you think. This is your honest baseline, not what you *plan* to offer.\n\n\u2022 **Price anchor to local competitors + your positioning** \u2014 spend 90 minutes checking 3-4 Belfast gyms + premium women's fitness brands (ClassPass, Peloton pricing). Don't undercut; position The Forge as premium (you've got exclusivity). Your pricing tells members you're serious.\n\n\u2022 **Build TWO menus: front-of-house (simple member-facing) + back-of-house (detailed coach guide)**\n  - Member menu: 4-6 tier options max (e.g., \"Unlimited Classes,\" \"Classes + 2 PT Sessions/month,\" \"Premium + Nutrition Coaching\"). Clear price, clear what's included, one sentence benefit per tier.\n  - Coach menu: exact class duration, equipment needed, member modifications, pricing logic so they can answer \"why\" when questioned.\n\n\u2022 **Lock it into your booking system THIS WEEK** \u2014 if you're using Mindbody, Zen Planner, or even a spreadsheet, update it now. Ambiguity kills sales. Members and coaches need to see the same thing.\n\n\u2022 **Share the internal menu with coaches in a 15-min huddle** \u2014 let them flag gaps or confusion. One round of feedback. Done.\n\nWhat system are you currently using to manage bookings/pricing?"
+        "advice": "# Service Menu Execution for The Forge\n\n**1. Start with your revenue sheet, not a blank page**\nPull last 3 months of transactions. What are members *actually* paying for? (Classes, PT, packages, add-ons?) List everything\u2014even the informal stuff. This is your real menu. Many gyms create imaginary offerings instead of systematizing what already works.\n\n**2. Segment into two separate documents with different languages**\n- **Member menu**: Benefits-focused, outcome language (\"Transform your strength in 12 weeks\"), pricing upfront, clear comparison (why pick Package B over A?)\n- **Coach menu**: Operational detail, margins, upsell logic, what each service requires (space, equipment, pre-sales info). Coaches need to know *why* they're selling it.\n\n**3. Stress-test pricing against your costs immediately**\nFor each offering, calculate: labour cost + facility overhead + materials = minimum price. If PT is \u00a335/hour but you pay coaches \u00a320/hour + rent/utilities = you're drowning. Price it now or cut it. No wiggle room.\n\n**4. Create a 1-page decision tree coaches use daily**\n\"Member wants to lose weight\" \u2192 Offer *this* package first, then this upsell. Sound salesly? Yes. But it removes guessing and creates consistency in what women hear about The Forge. Coaches stop improvising.\n\n**5. Make it live within 48 hours in ONE place**\nDon't perfect it. Post the member menu on your website, in-gym, and in your booking system today. The coach menu goes in a shared document. You'll iterate as you learn\u2014but it has to be *real*"
       }
     ]
   },
