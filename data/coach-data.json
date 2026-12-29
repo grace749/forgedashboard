@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:00:58.947453+00:00",
+  "generated_at": "2026-12-29T14:54:02.894933+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -4803,7 +4803,7 @@
         "classes": []
       }
     ],
-    "advice": "\u2022 **Redistribute Grace's remaining delivery:** Her 10 sessions (No Sweat Intro \u00d73, Elevate \u00d73, Meet a Coach \u00d72, Circuits \u00d71, Mobility \u00d71) should move to Eilis and JoJo. Eilis can take the Elevate and Mobility classes; JoJo can cover No Sweat Intro and Circuits. This removes Grace from the timetable entirely.\n\n\u2022 **Reduce JoJo's class load strategically:** JoJo is carrying 123 sessions (mostly Build classes) while also doing 13 PT sessions. Shift some Build: Lower and Build: Upper classes to Eilis to free JoJo for higher-value PT work and to prevent burnout on the head coach.\n\n\u2022 **Build Eilis into full-body and strength classes:** Eilis is strong in PT (48 sessions) but under-used in group classes. Add her to Build: Full Body and Plate sessions to broaden her skillset and take pressure off JoJo. This also creates backup cover if JoJo is unavailable.\n\n\u2022 **Don't rely on one coach for technical Tuesdays:** JoJo leads Tuesday delivery. Cross-train Eilis on one Tuesday slot per month (non-technical class like Elevate or Circuits) so there's emergency cover and JoJo isn't a single point of failure.\n\n\u2022 **Strip out Body Composition Scans from PT scheduling:** The 14 (JoJo) and 9 (Eilis) InBody scans shouldn't count as coaching load. Schedule these as separate admin slots or batch them, freeing ~23 hours of perceived workload for actual coaching and PT.\n\n\u2022 **Monitor PT balance:** Eilis is carrying 48 PT sessions to JoJo's 13. If demand",
+    "advice": "\u2022 **Redistribute Grace's classes immediately**: Her 10 sessions (Elevate \u00d73, No Sweat Intro \u00d73, Circuits, Mobility, Meet a Coach, etc.) need splitting between JoJo and Eilis. Eilis should take the Elevate and No Sweat Intro slots; JoJo handles Circuits and Mobility. This frees Grace entirely and spreads load fairly.\n\n\u2022 **Rebalance Eilis away from PT dependency**: Eilis is carrying 48 PT sessions\u2014nearly half her month. Cap her at 25\u201330 PT slots and move the rest to JoJo (who currently has only 13). Both coaches should share PT roughly equally to prevent burnout and create scheduling flexibility.\n\n\u2022 **Ignore Body Composition Scans in timetable logic**: JoJo's 14 scans and Eilis's 9 aren't real coaching work. Remove them from capacity planning\u2014any coach or admin can do them. This clarifies true class and PT load.\n\n\u2022 **Plug the Elevate and No Sweat Intro gap**: Right now Grace runs these; Eilis has only token Elevate sessions. Build Eilis up as the second Elevate/beginner-focused coach so the studio isn't reliant on one person if someone is sick or on leave.\n\n\u2022 **Shift JoJo's focus back to Build classes**: JoJo is stretched across six programme types. Consolidate her as the Build specialist (Lower, Upper, Full Body) and reduce her Strongevity load by moving one or two slots to Eilis once Eilis confidence grows. This clarifies roles and steadies member experience.",
     "period": "November 2026"
   },
   "asana": {
@@ -8179,7 +8179,7 @@
         ],
         "total_attended": 870
       },
-      "suggestion": "**For quiet studio time (Thursday/Friday/Saturday gaps):**\n\n1. **Add a Saturday morning \"Open Gym + Coach on Floor\" slot (30-45 mins before or after your quietest classes).** Members can drop in for unstructured lifting with a coach available for form checks\u2014low-cost to run, fills dead space, and builds Saturday attendance momentum that feeds into quieter weekday classes.\n\n2. **Launch a Friday lunchtime \"Strength Basics Workshop\" (20 mins, free or \u00a33).** Target newer members intimidated by Build classes with a quick technique clinic on deadlifts or squats\u2014removes barriers to your most popular classes and creates a natural funnel into Build: Upper/Lower.\n\n**For the quieter classes themselves:**\n\n3. **Rebrand and time-shift \"Barbelle\" and \"Engine\" to Thursday evenings (after work) with a \"strength-cardio pairing\" promo\u2014buy one, \u00a35 off the other.** These niche classes likely appeal to the same goal-driven members; bundling removes the \"should I try this unknown class?\" friction, and Thursday needs volume. Offer the first visit free to Build class regulars.",
+      "suggestion": "**For quiet studio gaps between PT and classes:**\n\n1. **Launch a Friday lunchtime open-gym slot (12:00\u201313:00).** Friday is your quietest day and that midday window likely has studio downtime. Charge a small drop-in fee; it'll capture members who can't make evening classes and build momentum into the weekend.\n\n2. **Add a Saturday morning paid PT block (08:00\u201310:00).** Saturday is drastically quiet (225 vs. Tuesday's 722). Offer 2\u20133 stacked PT slots back-to-back to fill dead studio time and give PTs weekend work.\n\n**For the quieter classes themselves:**\n\n3. **Move Barbelle and Strongevity to Tuesday or Wednesday mornings (7:00\u20138:00 AM slot before work).** Your quiet classes skew specialized/niche\u2014they need your busy-day foot traffic, not Friday/Thursday slots. Pair with a one-week free trial for existing members to trial-run the new time and build habit.",
       "capacity": [
         {
           "name": "Festive Fun",
@@ -14557,6 +14557,12 @@
     "urgent": [
       {
         "from": "Grace Smith",
+        "subject": "Your Forge tasks \u2014 Tue 29 Dec",
+        "snippet": "Hi JoJo, 1 overdue, nothing due today or tomorrow. Overdue Cost and Menu for ZINC, 12 days late (was due Thu 17 Dec) \u00b7 from Grace Today Nothing due. Tomorrow Nothing due. Open the planner: https://",
+        "id": "1a2c09847a62865d"
+      },
+      {
+        "from": "Grace Smith",
         "subject": "Your Forge tasks \u2014 Mon 28 Dec",
         "snippet": "Hi JoJo \u2014 0 due today, 1 overdue. Overdue Cost and Menu for ZINC \u2014 11 days late \u00b7 from Grace Today Nothing due today. Tomorrow Nothing due tomorrow. Open the planner: https://claude.ai/artifact/",
         "id": "1a2bb71f158fff3c"
@@ -14581,6 +14587,6 @@
       }
     ],
     "important": [],
-    "urgent_count": 4
+    "urgent_count": 5
   }
 }
