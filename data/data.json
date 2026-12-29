@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:00:57.885702+00:00",
+  "generated_at": "2026-12-29T21:49:33.994904+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -8,7 +8,7 @@
   "brief": {
     "date": "2026-12-29",
     "event_count": 10,
-    "urgent_count": 0,
+    "urgent_count": 1,
     "enquiry_count": 3,
     "calendar": [
       {
@@ -126,7 +126,18 @@
         "prep": "Confirm appointment; bring any physio progress notes since last visit."
       }
     ],
-    "urgent": [],
+    "urgent": [
+      {
+        "from": "Lisa Moir",
+        "from_raw": "Lisa Moir <lmoir94@hotmail.co.uk>",
+        "subject": "Forge Coaching Application",
+        "snippet": "Hi Grace That&#39;s fantastic news! Thank you so much for getting in touch! I hope you all had a lovely Christmas too. I really enjoyed meeting you both at the interview and I&#39;m delighted to have",
+        "id": "1a2c275f94e729fb",
+        "thread_id": "1a2c12c4f598f362",
+        "msg_count": 2,
+        "draft_id": "r2814703763433496133"
+      }
+    ],
     "important": [
       {
         "from": "HMRC help and support",
@@ -169,9 +180,9 @@
         "jenn.reid@hotmail.co.uk": "2026-12-20",
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
         "eiliskearns@hotmail.co.uk": "2026-08-15",
+        "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -258,10 +269,28 @@
   },
   "ghl": [
     {
+      "name": "Jo",
+      "channel": "Phone",
+      "message": "How far we off",
+      "age": "0h ago",
+      "unread": 1,
+      "conv_id": "SSmsaXAmGesXC4DA1BV3",
+      "contact_id": "xa3rPNDLcMKM9VtjK91V"
+    },
+    {
+      "name": "Jacqueline Johnston",
+      "channel": "Phone",
+      "message": "Hi no I think im good for now thanks.",
+      "age": "2h ago",
+      "unread": 1,
+      "conv_id": "PQNx1ZXw25vaw9ATvLwq",
+      "contact_id": "zhruXAyDnlmCKjNclvvR"
+    },
+    {
       "name": "Janette Cummings",
       "channel": "Phone",
       "message": "I'm out shopping with my daughter  who's back from Australia for a few weeks.",
-      "age": "3h ago",
+      "age": "9h ago",
       "unread": 1,
       "conv_id": "CZEUFlUZjiwl7EVgDjIN",
       "contact_id": "afaUAiapVHfu0xyyO8eT"
@@ -270,7 +299,7 @@
       "name": "Heather Mcmillan",
       "channel": "Phone",
       "message": "Im looking bit of gentle exercise and strengthen myself a bit ive arthritis knees etc but im also trying to reduce cholesterol as well .....",
-      "age": "6h ago",
+      "age": "13h ago",
       "unread": 1,
       "conv_id": "LB8MNkehqlsPZ989SLvY",
       "contact_id": "smzILcx2eRCHe5iq4IxB"
@@ -279,7 +308,7 @@
       "name": "everymomentanopportunity",
       "channel": "Phone",
       "message": "\ud83d\udd25",
-      "age": "6h ago",
+      "age": "13h ago",
       "unread": 0,
       "conv_id": "bCO1UnwwejQ3wgV2B5KB",
       "contact_id": "VjwHTdCoNMXKrbzPdSx0"
@@ -288,7 +317,7 @@
       "name": "Victoria Leonard",
       "channel": "Phone",
       "message": "Yes thanks Grace",
-      "age": "15h ago",
+      "age": "22h ago",
       "unread": 1,
       "conv_id": "rutb4Vk5KSwxBEgV5Z26",
       "contact_id": "qLIH397snh8sUI77GA7Y"
@@ -301,15 +330,6 @@
       "unread": 0,
       "conv_id": "I4Q7Fqx4db54LWhzx1RZ",
       "contact_id": "4VHrr0NFgfIS6uUiNTWe"
-    },
-    {
-      "name": "Margaret Craig",
-      "channel": "Phone",
-      "message": "Sorry I haven\u2019t replied I have been really busy with Christmas & the kids.What date does it start as I\u2019m not free on 7th so I wouldn\u2019t want to miss the first day if I was to join?",
-      "age": "1d ago",
-      "unread": 1,
-      "conv_id": "3bOgqnMqUlU0chtpEAeE",
-      "contact_id": "AnjczWNMUKVAJmTwkC2C"
     }
   ],
   "jumpstart": {
@@ -6250,8 +6270,8 @@
     }
   },
   "teamup": {
-    "total_members": 166,
-    "recurring": 106,
+    "total_members": 167,
+    "recurring": 107,
     "recurring_members": [
       {
         "id": 10803724,
@@ -6490,6 +6510,10 @@
         "name": "Laura Doherty"
       },
       {
+        "id": 13177624,
+        "name": "Laura Douglas"
+      },
+      {
         "id": 13332194,
         "name": "Laura McGarry"
       },
@@ -6705,7 +6729,7 @@
         "name": "Shani Steenson"
       }
     ],
-    "new_this_month": 83,
+    "new_this_month": 84,
     "cancellations_this_month": 9,
     "leaving_members": [
       {
@@ -6832,11 +6856,6 @@
           {
             "name": "Liz Houston",
             "membership": "4 PT Sessions",
-            "end": "2026-12-02"
-          },
-          {
-            "name": "Laura Douglas",
-            "membership": "Empower",
             "end": "2026-12-02"
           },
           {
@@ -7129,11 +7148,6 @@
           {
             "name": "Liz Houston",
             "membership": "4 PT Sessions",
-            "end": "2026-12-02"
-          },
-          {
-            "name": "Laura Douglas",
-            "membership": "Empower",
             "end": "2026-12-02"
           },
           {
@@ -7561,11 +7575,11 @@
         ]
       }
     ],
-    "cancelled_ytd": 63,
-    "churn_rate": 5.8,
-    "avg_member_price": 136.94,
-    "monthly_recurring_revenue": 13968.0,
-    "avg_tenure_months": 8.3,
+    "cancelled_ytd": 62,
+    "churn_rate": 5.7,
+    "avg_member_price": 137.11,
+    "monthly_recurring_revenue": 14122.0,
+    "avg_tenure_months": 8.4,
     "cancelled_last_month": 2,
     "cancelled_members": [
       {
@@ -7582,7 +7596,7 @@
     "breakdown": [
       {
         "name": "Empower",
-        "count": 62,
+        "count": 63,
         "members": [
           {
             "id": 7110690,
@@ -7707,6 +7721,10 @@
           {
             "id": 4772999,
             "name": "Kirsty Dunn"
+          },
+          {
+            "id": 13177624,
+            "name": "Laura Douglas"
           },
           {
             "id": 13209864,
@@ -8479,6 +8497,36 @@
         ]
       },
       {
+        "name": "Strongevity",
+        "count": 6,
+        "members": [
+          {
+            "id": 11546736,
+            "name": "Claire Leeke"
+          },
+          {
+            "id": 13516588,
+            "name": "Enda ARRELL"
+          },
+          {
+            "id": 900564,
+            "name": "Grace Smith"
+          },
+          {
+            "id": 14471179,
+            "name": "Iris Rountree"
+          },
+          {
+            "id": 13618093,
+            "name": "Joyce Lyons"
+          },
+          {
+            "id": 6086046,
+            "name": "Rose McGill"
+          }
+        ]
+      },
+      {
         "name": "6 Week Jumpstart",
         "count": 6,
         "members": [
@@ -8505,32 +8553,6 @@
           {
             "id": 7079120,
             "name": "Shani Steenson"
-          }
-        ]
-      },
-      {
-        "name": "Strongevity",
-        "count": 5,
-        "members": [
-          {
-            "id": 11546736,
-            "name": "Claire Leeke"
-          },
-          {
-            "id": 13516588,
-            "name": "Enda ARRELL"
-          },
-          {
-            "id": 900564,
-            "name": "Grace Smith"
-          },
-          {
-            "id": 13618093,
-            "name": "Joyce Lyons"
-          },
-          {
-            "id": 6086046,
-            "name": "Rose McGill"
           }
         ]
       },
@@ -8687,16 +8709,6 @@
           {
             "id": 13849543,
             "name": "Breanna Gaston"
-          }
-        ]
-      },
-      {
-        "name": "4 Session Block",
-        "count": 1,
-        "members": [
-          {
-            "id": 11029358,
-            "name": "Rosemary Kennedy"
           }
         ]
       },
@@ -9480,7 +9492,7 @@
       {
         "month": "2026-12",
         "active": 171,
-        "churn": 8.9,
+        "churn": 8.2,
         "by_type": {
           "Empower": 70,
           "8 PT Sessions": 4,
@@ -9489,14 +9501,13 @@
           "Elevate": 50,
           "Empower PAID IN FULL": 4,
           "Elevate PAID IN FULL": 2,
-          "Strongevity": 4,
+          "Strongevity": 5,
           "6 Week Jumpstart": 2,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
           "1:2 Personal Training (With Friend/Family Member)": 1,
           "Off-Peak": 2,
           "Unlimited Christmas Class Pack": 60,
-          "4 Session Block": 1,
           "6 Week Menopause Programme": 1,
           "Inbody Scan Pack": 11,
           "2 Sessions": 1
@@ -9750,6 +9761,13 @@
           "months": 6,
           "days_until": -3,
           "start_date": "2026-06-26"
+        },
+        {
+          "name": "Laura Douglas",
+          "label": "6 months",
+          "months": 6,
+          "days_until": 4,
+          "start_date": "2026-07-03"
         },
         {
           "name": "Mae Brown",
@@ -10390,6 +10408,15 @@
         "last_momentum": null
       },
       {
+        "id": 14471179,
+        "name": "Iris Rountree",
+        "email": "irisrountree@gmail.com",
+        "join_date": "2026-12-29",
+        "membership": "Strongevity",
+        "class_count": 0,
+        "last_momentum": null
+      },
+      {
         "id": 12754228,
         "name": "Jackie Elliott",
         "email": "jackieelliott@btinternet.com",
@@ -10612,6 +10639,15 @@
         "join_date": "2026-06-17",
         "membership": "Elevate",
         "class_count": 68,
+        "last_momentum": null
+      },
+      {
+        "id": 13177624,
+        "name": "Laura Douglas",
+        "email": "lbd2112@gmail.com",
+        "join_date": "2026-07-03",
+        "membership": "Empower",
+        "class_count": 72,
         "last_momentum": null
       },
       {
@@ -10945,15 +10981,6 @@
         "join_date": "2022-10-17",
         "membership": "Strongevity",
         "class_count": 216,
-        "last_momentum": null
-      },
-      {
-        "id": 11029358,
-        "name": "Rosemary Kennedy",
-        "email": "rosemary_kennedy@yahoo.com",
-        "join_date": "2026-12-17",
-        "membership": "4 Session Block",
-        "class_count": 137,
         "last_momentum": null
       },
       {
