@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:00:41.127957+00:00",
+  "generated_at": "2026-12-31T21:23:34.908705+00:00",
   "apps_script_url": "https://script.google.com/macros/s/AKfycbyhNVZqF-DnYmPIMJd9I3KgBP_F-fwAAnXgh1fQhPUtS5a3witberyikUP1EEHEck30/exec",
   "asana_script_url": "https://script.google.com/macros/s/AKfycbxHD2Y8cSFWSuCVzoahzEbun1g9NjVi8jqpjk6DRdO3zvrLs4kG25cAPrdki0EvSx3t/exec",
   "atrisk_url": "https://script.google.com/macros/s/AKfycbzPIcRa3UBEgfNW-0LQVyb7EtU2MiZSAXGleqJJCLdmUQYKbjY72Yz0t-H1Oq6pRofXCQ/exec",
@@ -7,8 +7,8 @@
   "report_url": "https://script.google.com/macros/s/AKfycbwEv2onZsKD0VL3Hx9Dc-mtl9sl9xpvdoRBCccHIdJbTDC_82f8_rOuEcqVxxu8_CpGuA/exec",
   "brief": {
     "date": "2026-12-31",
-    "event_count": 3,
-    "urgent_count": 0,
+    "event_count": 5,
+    "urgent_count": 1,
     "enquiry_count": 0,
     "calendar": [
       {
@@ -36,6 +36,18 @@
         "prep": "Bring insurance card and list of current symptoms/injuries for Kaitlin."
       },
       {
+        "title": "Ards Boyd\u2019s",
+        "time": "all day",
+        "start_raw": "2027-01-01",
+        "day": "Tomorrow",
+        "attendees": [
+          "danielle_boyd_3@hotmail.com"
+        ],
+        "description": "",
+        "location": "",
+        "prep": "Bring insurance card and list of current symptoms/injuries for Kaitlin."
+      },
+      {
         "title": "Strongevity call with Julie McClean",
         "time": "10:30am",
         "start_raw": "2027-01-01T10:30:00Z",
@@ -43,10 +55,33 @@
         "attendees": [],
         "description": "Strongevity call\nPhone: +44 7771 921418",
         "location": "",
-        "prep": "Bring insurance card and list of current symptoms/injuries for Kaitlin."
+        "prep": "Pull TeamUp attendance data for all members this month; draft post content."
+      },
+      {
+        "title": "Meet mum lunch",
+        "time": "11:00am",
+        "start_raw": "2027-01-02T11:00:00Z",
+        "day": "Saturday",
+        "attendees": [
+          "danielle_boyd_3@hotmail.com"
+        ],
+        "description": "",
+        "location": "",
+        "prep": "Prepare questions/agenda items for Julie; have phone number ready."
       }
     ],
-    "urgent": [],
+    "urgent": [
+      {
+        "from": "Allison, Erin (Entrepreneur Accelerator Manager)",
+        "from_raw": "\"Allison, Erin (Entrepreneur Accelerator Manager)\" <Erin.Allison@natwest.com>",
+        "subject": "CEO.Her 2027 \u2013 Let's Make It Our Best Year Yet!",
+        "snippet": "Hello lovely ladies, What a brilliant year 2026 was for CEO.Her! From lunches with new connections, inspiring conversations and a few celebrations along the way, it&#39;s been wonderful bringing so",
+        "id": "1a2cc1afe2b6e2d6",
+        "thread_id": "1a2cc1a8d4351302",
+        "msg_count": 2,
+        "draft_id": "r-6942382713375427241"
+      }
+    ],
     "important": [
       {
         "from": "HMRC help and support",
@@ -67,9 +102,9 @@
         "jenn.reid@hotmail.co.uk": "2026-12-20",
         "emmaglen2@aol.com": "2026-11-12",
         "lesley.laverty123@gmail.com": "2026-10-20",
-        "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarah@nourishandnurtu.re": "2026-08-15",
         "eiliskearns@hotmail.co.uk": "2026-08-15",
+        "kathleen.simpson2210@gmail.com": "2026-08-15",
         "sarabenetti2013@gmail.com": "2026-08-13",
         "conniegerrow101@hotmail.com": "2026-06-29",
         "melissatraynor@live.ie": "2026-06-21",
@@ -156,28 +191,46 @@
   },
   "ghl": [
     {
+      "name": "Iris Rountree",
+      "channel": "Phone",
+      "message": "Thank you Grace",
+      "age": "3h ago",
+      "unread": 1,
+      "conv_id": "uOgHxth504p5FOvSKvln",
+      "contact_id": "nmAVuNKlbjwk1aDyEaPY"
+    },
+    {
+      "name": "Helen Basher Logan",
+      "channel": "Phone",
+      "message": "Thank you .",
+      "age": "3h ago",
+      "unread": 2,
+      "conv_id": "eQqHZ8ajEmhlhRz78UMe",
+      "contact_id": "Lr2nH2gQkF8i2reVhHwZ"
+    },
+    {
       "name": "Margaret Clark",
       "channel": "Phone",
-      "message": "Hi Grace, Margaret Clark here. I'm trying to pay for the Tuesday morning sessions but the site keeps telling me that cookie settings need to be enabled. I've enabled them but still can't make a paymen",
-      "age": "2h ago",
+      "message": "Yes that's fine Grace thanks",
+      "age": "5h ago",
       "unread": 1,
       "conv_id": "eyB4kw0xSo9naWGc6PZw",
       "contact_id": "ermA1nSLuEG4palssWjX"
     },
     {
-      "name": "Rosie Brown",
+      "name": "Joyce Lyons",
       "channel": "Phone",
-      "message": "Have you any sessions in February",
-      "age": "7h ago",
+      "message": "Happy new year,\nEvery blessing for 2027",
+      "age": "5h ago",
       "unread": 1,
-      "conv_id": "J7U9PQqVDb05smeMawXz",
-      "contact_id": "L9C4SxZHtEb55Tx2kSeD"
+      "conv_id": "HHcjLw5BprnEBeLP0OtW",
+      "contact_id": "uupoZJPUXvaWC3Hd8AAf"
     },
     {
       "name": "Julie McClean",
       "channel": "Phone",
       "message": "Perfect. Thanks.",
-      "age": "18h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "4wTzma5fJGTuC7uSyEPl",
       "contact_id": "9ZsQuKM44YCbak6iRBIC"
@@ -186,7 +239,7 @@
       "name": "Sandra sherrard",
       "channel": "Phone",
       "message": "Thanks Grace, Thursday would work well for me too. See you / Jo Jo next year on Thursday 7th Jan. \ud83d\ude00   Sandra",
-      "age": "19h ago",
+      "age": "1d ago",
       "unread": 1,
       "conv_id": "7d6y9FPcl9MwJA3WnJgE",
       "contact_id": "qFBzvBIEszyK1JD5E1fb"
@@ -6148,7 +6201,7 @@
     }
   },
   "teamup": {
-    "total_members": 166,
+    "total_members": 165,
     "recurring": 104,
     "recurring_members": [
       {
@@ -6595,7 +6648,7 @@
         "name": "Shani Steenson"
       }
     ],
-    "new_this_month": 84,
+    "new_this_month": 83,
     "cancellations_this_month": 9,
     "leaving_members": [
       {
@@ -8363,36 +8416,6 @@
         ]
       },
       {
-        "name": "Strongevity",
-        "count": 6,
-        "members": [
-          {
-            "id": 11546736,
-            "name": "Claire Leeke"
-          },
-          {
-            "id": 13516588,
-            "name": "Enda ARRELL"
-          },
-          {
-            "id": 900564,
-            "name": "Grace Smith"
-          },
-          {
-            "id": 14471179,
-            "name": "Iris Rountree"
-          },
-          {
-            "id": 13618093,
-            "name": "Joyce Lyons"
-          },
-          {
-            "id": 6086046,
-            "name": "Rose McGill"
-          }
-        ]
-      },
-      {
         "name": "6 Week Jumpstart",
         "count": 6,
         "members": [
@@ -8419,6 +8442,32 @@
           {
             "id": 7079120,
             "name": "Shani Steenson"
+          }
+        ]
+      },
+      {
+        "name": "Strongevity",
+        "count": 5,
+        "members": [
+          {
+            "id": 11546736,
+            "name": "Claire Leeke"
+          },
+          {
+            "id": 13516588,
+            "name": "Enda ARRELL"
+          },
+          {
+            "id": 900564,
+            "name": "Grace Smith"
+          },
+          {
+            "id": 13618093,
+            "name": "Joyce Lyons"
+          },
+          {
+            "id": 6086046,
+            "name": "Rose McGill"
           }
         ]
       },
@@ -9361,7 +9410,7 @@
       },
       {
         "month": "2026-12",
-        "active": 171,
+        "active": 170,
         "churn": 8.2,
         "by_type": {
           "Empower": 70,
@@ -9371,7 +9420,7 @@
           "Elevate": 50,
           "Empower PAID IN FULL": 4,
           "Elevate PAID IN FULL": 2,
-          "Strongevity": 5,
+          "Strongevity": 4,
           "6 Week Jumpstart": 2,
           "Strongevity Membership": 19,
           "4 Class Pass": 1,
@@ -10239,15 +10288,6 @@
         "join_date": "2025-01-26",
         "membership": "Elevate",
         "class_count": 203,
-        "last_momentum": null
-      },
-      {
-        "id": 14471179,
-        "name": "Iris Rountree",
-        "email": "irisrountree@gmail.com",
-        "join_date": "2026-12-29",
-        "membership": "Strongevity",
-        "class_count": 0,
         "last_momentum": null
       },
       {
